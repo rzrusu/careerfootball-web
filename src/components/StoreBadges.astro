@@ -1,0 +1,45 @@
+---
+import { APP_STORE_URL, PLAY_STORE_URL } from '../consts';
+
+interface Props {
+  size?: 'lg' | 'sm';
+  class?: string;
+}
+
+const { size = 'lg', class: className } = Astro.props;
+const lg = size === 'lg';
+
+const stores = [
+  { href: APP_STORE_URL, top: 'Download on the', name: 'App Store', icon: 'apple', label: 'Download Pro Footballer Life on the App Store' },
+  { href: PLAY_STORE_URL, top: 'Get it on', name: 'Google Play', icon: 'play', label: 'Get Pro Footballer Life on Google Play' },
+];
+---
+
+<div class:list={['flex flex-wrap gap-3', lg && 'lg:gap-4', className]}>
+  {stores.map((store) => (
+    <a
+      href={store.href}
+      target="_blank"
+      rel="noopener"
+      aria-label={store.label}
+      class:list={['btn btn-dark gap-3 text-left border border-white/20', lg ? 'pl-4 pr-5 py-2.5 lg:pl-5 lg:pr-7 lg:py-3.5' : 'pl-4 pr-5 py-2.5']}
+    >
+      {store.icon === 'apple' ? (
+        <svg class:list={['shrink-0', lg ? 'w-6 h-6 lg:w-8 lg:h-8' : 'w-6 h-6']} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701" />
+        </svg>
+      ) : (
+        <svg class:list={['shrink-0', lg ? 'w-6 h-6 lg:w-8 lg:h-8' : 'w-6 h-6']} viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M2.5 1.2 12.6 12 2.5 22.8c-.3-.2-.5-.6-.5-1.1V2.3c0-.5.2-.9.5-1.1Z" fill="#00c3ff" />
+          <path d="M2.5 1.2c.4-.3 1-.3 1.6 0l12.4 7.1-3.9 3.7Z" fill="#00e676" />
+          <path d="M2.5 22.8 12.6 12l3.9 3.7-12.4 7.1c-.6.3-1.2.3-1.6 0Z" fill="#ff3a44" />
+          <path d="m16.5 8.3 4.1 2.4c1 .6 1 2 0 2.6l-4.1 2.4-3.9-3.7Z" fill="#ffc107" />
+        </svg>
+      )}
+      <span class="flex flex-col leading-none">
+        <span class:list={['font-semibold text-white/80', lg ? 'text-[10px] lg:text-xs' : 'text-[10px]']}>{store.top}</span>
+        <span class:list={['mt-1 font-black', lg ? 'text-lg lg:text-[22px]' : 'text-[17px]']}>{store.name}</span>
+      </span>
+    </a>
+  ))}
+</div>

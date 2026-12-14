@@ -7,7 +7,7 @@ import Button from '../components/Button.astro';
 import Nav from '../components/Nav.astro';
 import Phone from '../components/Phone.astro';
 import PostCard from '../components/PostCard.astro';
-import { DISCORD_URL } from '../consts';
+import StoreBadges from '../components/StoreBadges.astro';
 import matchEngine from '../assets/site/store/match-engine.webp';
 import matchOneTwo from '../assets/site/store/match-one-two.webp';
 import goal from '../assets/site/store/goal.webp';
@@ -74,14 +74,13 @@ const confetti = [
 ];
 
 const faqs = [
-  ['When does the game come out?', "We're planning to release in the first quarter of 2027. We'll announce the exact date by email and on Discord."],
-  ['Can I play it before launch?', "Hopefully! We'll invite players from our waitlist to test the game before release. Join it above to be in with a chance."],
-  ['Which devices can I play on?', "It's coming to iOS and Android."],
+  ['Where can I get it?', "It's out now on the App Store for iPhone and on Google Play for Android phones."],
   ['How much does it cost?', 'Nothing. The core game is free to play, and always will be.'],
-  ['Do I need to buy anything?', 'No. Purchases are optional and never needed to enjoy the full base game.'],
-  ['Are there ads?', 'Yes, but a one-off purchase turns them off for good.'],
+  ['Do I need to buy anything?', 'No. Purchases are optional and never needed to enjoy the full game. You can never buy XP or in-game money.'],
+  ['Are there ads?', 'Never during matches. You can watch an optional ad for a small boost, and a one-off purchase removes the rest for good.'],
   ['Do I need an internet connection?', 'No. You only need one for optional extras like leaderboards.'],
-  ['Which languages will it support?', "The game will launch in several languages. We'll share the full list closer to release."],
+  ['I bought something on an old phone. How do I get it back?', 'Open the Store in the game and tap Restore Purchases, signed in with the same Apple ID or Google account you used to buy it.'],
+  ['I found a bug. How do I report it?', 'Email us at hello@halflantern.com or post it on our Discord. Tell us which phone you use and which version of the game you have.'],
 ];
 
 const heroSizes = '(min-width: 1024px) 270px, 190px';
@@ -95,14 +94,12 @@ const lead = 'text-[17px] lg:text-xl font-medium leading-[1.45]';
     <div class="relative max-w-[1200px] mx-auto mt-[76px] lg:mt-16 grid lg:grid-cols-[648px_1fr] gap-9 lg:gap-8 items-center">
       <div class="relative z-10 flex flex-col gap-6 lg:gap-8">
         <div class="flex flex-col gap-2.5 lg:gap-3.5">
-          <p class="text-[13px] lg:text-base font-extrabold uppercase tracking-[0.08em] text-[#ffd140]">Coming Soon for Mobile Devices</p>
+          <p class="text-[13px] lg:text-base font-extrabold uppercase tracking-[0.08em] text-[#ffd140]">Out Now on iOS and Android</p>
           <h1 class="text-[44px] lg:text-[82px] font-black text-white leading-[0.96] [text-shadow:0_3px_18px_rgba(5,23,59,.55)]">From Prospect<br />to Legend.</h1>
         </div>
         <p class="text-[17px] lg:text-[21px] font-medium text-[#ccd4de] leading-[1.35] [text-shadow:0_1px_8px_rgba(5,23,59,.6)]">{description}</p>
-        <div class="flex flex-col lg:flex-row gap-3.5 lg:gap-4">
-          <Button href={DISCORD_URL}>Join Discord</Button>
-          <Button href="#signup" variant="secondary">Get Early Access</Button>
-        </div>
+        <StoreBadges />
+        <p class="-mt-2 lg:-mt-4 text-[15px] lg:text-base font-bold text-white/75">Free to play. No ads during matches.</p>
         <dl class="flex items-center gap-[18px] lg:gap-8 pt-1.5 lg:pt-3 text-white">
           {stats.map(([n, l], i) => (
             <>
@@ -326,18 +323,23 @@ const lead = 'text-[17px] lg:text-xl font-medium leading-[1.45]';
     </div>
   </section>
 
-  <section id="signup" class="bg-gradient-to-br from-[#2a8bff] to-[#0a2e7a] px-4 py-14 lg:py-24 scroll-mt-4">
+  <section id="download" class="bg-gradient-to-br from-[#2a8bff] to-[#0a2e7a] px-4 py-14 lg:py-24 scroll-mt-4">
     <div class="max-w-[640px] mx-auto">
-      <div class="text-center flex flex-col gap-3.5 lg:gap-[18px]">
-        <p class:list={[eyebrow, 'text-[#ffd23f]']}>Early Access</p>
-        <h2 class="text-[38px] lg:text-[56px] font-black text-white leading-[1.02]">Play It Before Anyone Else</h2>
-        <p class:list={[lead, 'text-[#d6e4fb]']}>Join the waitlist to test the game before it comes out. We'll invite players in to try early versions, and what you tell us will shape the final game. You'll also hear the moment it launches.</p>
+      <div class="text-center flex flex-col items-center gap-3.5 lg:gap-[18px]">
+        <p class:list={[eyebrow, 'text-[#ffd23f]']}>Out Now</p>
+        <h2 class="text-[38px] lg:text-[56px] font-black text-white leading-[1.02]">Start Your Career Today</h2>
+        <p class:list={[lead, 'text-[#d6e4fb]']}>Pro Footballer Life is free on iPhone and Android. Create your player, impress the scouts at your trial and see how far you can go.</p>
+        <StoreBadges class="justify-center mt-3 lg:mt-4" />
       </div>
-      <form id="signup-form" action="https://app.kit.com/forms/10145967/subscriptions" method="post" class="mt-8 lg:mt-10 flex flex-col gap-4">
+      <div class="mt-12 lg:mt-16 pt-10 lg:pt-12 border-t border-white/20 text-center">
+        <h3 class="text-2xl lg:text-[30px] font-black text-white">Get the News by Email</h3>
+        <p class="mt-2 text-[15px] lg:text-[17px] font-medium text-[#d6e4fb]">Hear about updates and new features as soon as they land.</p>
+      </div>
+      <form id="signup-form" action="https://app.kit.com/forms/10145967/subscriptions" method="post" class="mt-6 flex flex-col gap-4">
         <div class="flex flex-col sm:flex-row gap-3">
           <label for="signup-email" class="sr-only">Email address</label>
           <input id="signup-email" name="email_address" type="email" required autocomplete="email" placeholder="Your email address" class="flex-1 min-w-0 rounded-2xl px-5 py-4 text-lg font-medium text-[#1a1a1a] placeholder:text-[#7c7f88] outline-none focus-visible:ring-4 focus-visible:ring-[#ffd23f]" />
-          <button type="submit" class="btn btn-secondary px-8 py-4 text-lg whitespace-nowrap disabled:opacity-70">Join the Waitlist</button>
+          <button type="submit" class="btn btn-secondary px-8 py-4 text-lg whitespace-nowrap disabled:opacity-70">Sign Up</button>
         </div>
         <p class="text-[13px] lg:text-sm font-medium text-white/75 leading-[1.45]">We'll only email you about Pro Footballer Life, and you can unsubscribe at any time. See our <a href="/privacy-policy#mailing-list" class="underline">privacy policy</a>.</p>
         <p id="signup-status" role="status" aria-live="polite" class="empty:hidden rounded-2xl bg-white/15 px-5 py-4 font-bold text-white"></p>

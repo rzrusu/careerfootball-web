@@ -2,9 +2,9 @@
 import { getCollection, render } from 'astro:content';
 import { Image, getImage } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
-import Button from '../../components/Button.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import PostCard from '../../components/PostCard.astro';
+import StoreBadges from '../../components/StoreBadges.astro';
 import { DISCORD_URL } from '../../consts';
 
 export async function getStaticPaths() {
@@ -66,9 +66,10 @@ const ogImage = cover && {
           </nav>
         )}
         <div class="flex flex-col gap-2 rounded-[18px] bg-[#0a1838] p-5">
-          <p class="text-xl font-black text-white leading-[1.1]">Follow the Development</p>
-          <p class="mb-2 text-[15px] font-medium text-[#c4cfe2]">Hear about the beta first.</p>
-          <Button href={DISCORD_URL} class="px-4 py-3 text-[15px]">Join Discord</Button>
+          <p class="text-xl font-black text-white leading-[1.1]">Get the Game</p>
+          <p class="mb-2 text-[15px] font-medium text-[#c4cfe2]">Free on iPhone and Android.</p>
+          <StoreBadges size="sm" />
+          <a href={DISCORD_URL} class="mt-2 text-[15px] font-bold text-[#c4cfe2] hover:text-white">Join us on Discord →</a>
         </div>
       </aside>
     </div>
