@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHeader from '../components/PageHeader.astro';
+import StoreBadges from '../components/StoreBadges.astro';
+import { APP_STORE_URL, PLAY_STORE_URL } from '../consts';
+---
+
+<Base title="Download" description="Get Pro Footballer Life on the App Store or Google Play." noindex>
+  <!-- Sends phones straight to their store; anything else stays here and picks a badge -->
+  <script slot="head" is:inline define:vars={{ APP_STORE_URL, PLAY_STORE_URL }}>
+    const ua = navigator.userAgent;
+    // iPadOS reports itself as a Mac, so a touch-screen "Mac" counts as iOS
+    const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    const android = /Android/i.test(ua);
+    if (ios) location.replace(APP_STORE_URL);
+    else if (android) location.replace(PLAY_STORE_URL);
+  </script>
+
+  <PageHeader title="Get the Game" subtitle="Pro Footballer Life is out now on iPhone, iPad and Android.">
+    <StoreBadges class="justify-center mt-4" />
+  </PageHeader>
+</Base>
