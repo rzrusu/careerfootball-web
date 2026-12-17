@@ -19,6 +19,8 @@
 
 html {
   scroll-behavior: smooth;
+  /* Footer colour: on pages shorter than the window, the footer runs to the bottom edge */
+  background: #0b0b10;
 }
 
 .highlight {
