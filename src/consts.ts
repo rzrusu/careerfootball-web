@@ -1,4 +1,4 @@
-export const DISCORD_URL = 'https://discord.gg/hwDFc2S94Y';
+export const DISCORD_URL = 'https://discord.gg/7QTK3waj42';
 
 export const APP_STORE_ID = '6829703280';
 export const APP_STORE_URL = `https://apps.apple.com/app/id${APP_STORE_ID}`;

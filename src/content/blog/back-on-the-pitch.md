@@ -53,6 +53,6 @@ The world your career plays out in has grown a lot. There are now more than 50 l
 
 We're still working towards release, and we don't have a date to share yet. When we do, you'll hear it from us first. We'll be posting more often from now on, and our Discord is the best place to follow along, share your ideas and hear about the beta.
 
-[Join Us on Discord](https://discord.gg/hwDFc2S94Y)
+[Join Us on Discord](https://discord.gg/7QTK3waj42)
 
 Thanks for sticking with us. We can't wait for you to play it.

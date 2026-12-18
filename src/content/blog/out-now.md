@@ -54,6 +54,6 @@ This is launch day, not the finish line. We'll keep improving the game, and what
 
 And if you're enjoying it, a rating or review on the App Store or Google Play makes a huge difference to a small team like ours.
 
-[Join Us on Discord](https://discord.gg/hwDFc2S94Y)
+[Join Us on Discord](https://discord.gg/7QTK3waj42)
 
 See you on the pitch.
