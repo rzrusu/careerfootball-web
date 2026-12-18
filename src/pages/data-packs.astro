@@ -1,0 +1,81 @@
+---
+import Base from '../layouts/Base.astro';
+import Container from '../components/Container.astro';
+import PageHeader from '../components/PageHeader.astro';
+import { DISCORD_URL } from '../consts';
+
+// Made with tool/export_data_pack_template.py in the game repo. Make it again
+// when clubs or leagues are added or renamed.
+const TEMPLATE = '/data-packs/pro-footballer-life-pack-template.json';
+
+const h2 = 'text-2xl font-semibold text-[#1F1F1F] mt-10';
+const code = 'font-mono text-[15px] bg-[#f3f5f8] rounded px-1.5 py-0.5';
+
+const example = `{
+  "format": 1,
+  "id": "my-pack",
+  "name": "My Pack",
+  "author": "Your Name",
+  "version": "1.0",
+  "clubs": {
+    "eng_prem_c3": {
+      "name": "Full Club Name",
+      "shortName": "Short Name",
+      "logo": "logos/eng_prem_c3.png"
+    }
+  },
+  "competitions": {
+    "eng_prem": { "name": "League Name" }
+  }
+}`;
+---
+
+<Base title="Data Packs" description="Make a data pack for Pro Footballer Life: change club names, short names, logos and league names in your own game.">
+  <PageHeader title="Data Packs" subtitle="Change club names, short names, logos and league names in your own game.">
+    <div class="mt-3 lg:mt-4 flex flex-wrap justify-center gap-3 lg:gap-4">
+      <a href={TEMPLATE} download class="btn btn-primary gap-2.5 px-7 py-4 text-lg">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14" /></svg>
+        Download the Template
+      </a>
+    </div>
+    <p class="text-[13px] lg:text-sm font-medium text-white/70">JSON file with every club and league in the game.</p>
+  </PageHeader>
+
+  <div class="w-full max-w-3xl mx-auto px-4 py-12 md:py-16 space-y-8">
+    <Container>
+      <div class="text-[#4D4D4D] space-y-6">
+        <h2 class="text-2xl font-semibold text-[#1F1F1F] mt-6">What Is a Data Pack?</h2>
+        <p>A data pack is a file that changes the names of clubs and leagues in your own copy of the game, and can add club logos. It only changes names and logos. Your matches, ratings and saves stay the same.</p>
+        <p>You load a pack yourself, on your own phone. The game comes with its own names and does not include any packs.</p>
+
+        <h2 class={h2}>Make a Pack</h2>
+        <ol class="list-decimal ml-6 space-y-3">
+          <li><a class="underline" href={TEMPLATE} download>Download the template</a>. It lists every club and league with its id and the name it has now.</li>
+          <li>Open it in a text editor, like Notepad, TextEdit or VS Code.</li>
+          <li>At the top, give your pack its own <code class={code}>id</code> and <code class={code}>name</code>, and put your name in <code class={code}>author</code>.</li>
+          <li>Change the names you want. <strong>Never change the ids</strong> (like <code class={code}>eng_prem_c3</code>): the game uses them to find each club. Delete the clubs you don't change, and they keep the game's names. The <code class={code}>city</code> and <code class={code}>league</code> lines only help you find clubs, and the game ignores them.</li>
+          <li>Logos are optional. Put square images in a folder called <code class={code}>logos</code> next to the file, and write the path on the club's <code class={code}>logo</code> line, like <code class={code}>logos/eng_prem_c3.png</code>.</li>
+          <li>Name the file <code class={code}>pack.json</code>. With logos, zip <code class={code}>pack.json</code> and the <code class={code}>logos</code> folder together. Without logos, <code class={code}>pack.json</code> on its own is enough.</li>
+          <li>In the game, open <strong>Settings &gt; Data Packs &gt; Import Pack</strong> and pick your file. Check a few clubs to see that it worked.</li>
+        </ol>
+
+        <h2 class={h2}>Example</h2>
+        <p>A club can have a full name, a short name and a logo. A club written as <code class={code}>"eng_prem_c4": "Club Name"</code> changes only its name.</p>
+        <pre class="font-mono text-[14px] leading-relaxed bg-[#f3f5f8] rounded-xl p-4 overflow-x-auto"><code>{example}</code></pre>
+
+        <h2 class={h2}>Rules for Pack Files</h2>
+        <ul class="list-disc ml-6 space-y-2">
+          <li>A pack is a <code class={code}>pack.json</code> file, or a <code class={code}>.zip</code> with only <code class={code}>pack.json</code> and logo images in it.</li>
+          <li>Logos must be PNG, JPEG or WebP, at most 2 MB and 4096 pixels on a side. The game makes them smaller when you import them.</li>
+          <li>Club names can be up to 40 characters, short names 20 and league names 48. Longer names are cut.</li>
+          <li>A pack can be up to 64 MB, with at most 4,000 files in the zip.</li>
+          <li>One pack is in use at a time. Importing a pack with the same <code class={code}>id</code> replaces the old one.</li>
+          <li>News, mail and posts that were already written keep the old names.</li>
+        </ul>
+
+        <h2 class={h2}>Share Your Pack</h2>
+        <p>Players share packs in the data-packs channel on our <a class="underline" href={DISCORD_URL} target="_blank" rel="noopener">Discord</a>. We don't check, host or approve any pack, and Pro Footballer Life is not linked to any club, league, player or brand. Only share names and logos you have the right to use.</p>
+      </div>
+    </Container>
+  </div>
+</Base>

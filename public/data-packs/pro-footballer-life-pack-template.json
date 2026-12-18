@@ -1,0 +1,6332 @@
+{
+  "format": 1,
+  "id": "my-pack",
+  "name": "My Pack",
+  "author": "",
+  "version": "1.0",
+  "clubs": {
+    "eng_prem_c3": {
+      "name": "North London Reds",
+      "shortName": "NL Reds",
+      "logo": "",
+      "city": "London",
+      "league": "The Prem"
+    },
+    "eng_prem_c8": {
+      "name": "Birmingham Lions",
+      "shortName": "Brum Lions",
+      "logo": "",
+      "city": "Birmingham",
+      "league": "The Prem"
+    },
+    "eng_prem_c15": {
+      "name": "Bournemouth",
+      "shortName": "Bournemouth",
+      "logo": "",
+      "city": "Bournemouth",
+      "league": "The Prem"
+    },
+    "eng_prem_c11": {
+      "name": "Hounslow",
+      "shortName": "Hounslow",
+      "logo": "",
+      "city": "London",
+      "league": "The Prem"
+    },
+    "eng_prem_c9": {
+      "name": "Brighton & Hove",
+      "shortName": "Brighton",
+      "logo": "",
+      "city": "Brighton",
+      "league": "The Prem"
+    },
+    "eng_prem_c2": {
+      "name": "West London Blues",
+      "shortName": "WL Blues",
+      "logo": "",
+      "city": "London",
+      "league": "The Prem"
+    },
+    "eng_champ_c6": {
+      "name": "Coventry",
+      "shortName": "Coventry",
+      "logo": "",
+      "city": "Coventry",
+      "league": "The Prem"
+    },
+    "eng_prem_c13": {
+      "name": "Croydon",
+      "shortName": "Croydon",
+      "logo": "",
+      "city": "London",
+      "league": "The Prem"
+    },
+    "eng_prem_c17": {
+      "name": "Merseyside Blues",
+      "shortName": "Mersey Blues",
+      "logo": "",
+      "city": "Liverpool",
+      "league": "The Prem"
+    },
+    "eng_prem_c12": {
+      "name": "Hammersmith",
+      "shortName": "Hammersmith",
+      "logo": "",
+      "city": "London",
+      "league": "The Prem"
+    },
+    "eng_champ_c10": {
+      "name": "Hull",
+      "shortName": "Hull",
+      "logo": "",
+      "city": "Hull",
+      "league": "The Prem"
+    },
+    "eng_prem_c19": {
+      "name": "Ipswich",
+      "shortName": "Ipswich",
+      "logo": "",
+      "city": "Ipswich",
+      "league": "The Prem"
+    },
+    "eng_champ_c1": {
+      "name": "Leeds",
+      "shortName": "Leeds",
+      "logo": "",
+      "city": "Leeds",
+      "league": "The Prem"
+    },
+    "eng_prem_c4": {
+      "name": "Liverpool",
+      "shortName": "Liverpool",
+      "logo": "",
+      "city": "Liverpool",
+      "league": "The Prem"
+    },
+    "eng_prem_c5": {
+      "name": "Manchester Blues",
+      "shortName": "Man Blues",
+      "logo": "",
+      "city": "Manchester",
+      "league": "The Prem"
+    },
+    "eng_prem_c1": {
+      "name": "Manchester Reds",
+      "shortName": "Man Reds",
+      "logo": "",
+      "city": "Manchester",
+      "league": "The Prem"
+    },
+    "eng_prem_c7": {
+      "name": "Newcastle",
+      "shortName": "Newcastle",
+      "logo": "",
+      "city": "Newcastle upon Tyne",
+      "league": "The Prem"
+    },
+    "eng_prem_c16": {
+      "name": "Nottingham Reds",
+      "shortName": "Notts Reds",
+      "logo": "",
+      "city": "Nottingham",
+      "league": "The Prem"
+    },
+    "eng_champ_c7": {
+      "name": "Sunderland",
+      "shortName": "Sunderland",
+      "logo": "",
+      "city": "Sunderland",
+      "league": "The Prem"
+    },
+    "eng_prem_c6": {
+      "name": "North London Whites",
+      "shortName": "NL Whites",
+      "logo": "",
+      "city": "London",
+      "league": "The Prem"
+    },
+    "eng_l1_c1": {
+      "name": "Birmingham",
+      "shortName": "Birmingham",
+      "logo": "",
+      "city": "Birmingham",
+      "league": "The Champ"
+    },
+    "eng_champ_c15": {
+      "name": "Blackburn",
+      "shortName": "Blackburn",
+      "logo": "",
+      "city": "Blackburn",
+      "league": "The Champ"
+    },
+    "eng_l1_c5": {
+      "name": "Bolton",
+      "shortName": "Bolton",
+      "logo": "",
+      "city": "Bolton",
+      "league": "The Champ"
+    },
+    "eng_champ_c9": {
+      "name": "Bristol",
+      "shortName": "Bristol",
+      "logo": "",
+      "city": "Bristol",
+      "league": "The Champ"
+    },
+    "eng_champ_c2": {
+      "name": "Burnley",
+      "shortName": "Burnley",
+      "logo": "",
+      "city": "Burnley",
+      "league": "The Champ"
+    },
+    "eng_champ_c18": {
+      "name": "Cardiff",
+      "shortName": "Cardiff",
+      "logo": "",
+      "city": "Cardiff",
+      "league": "The Champ"
+    },
+    "eng_l1_c3": {
+      "name": "Greenwich",
+      "shortName": "Greenwich",
+      "logo": "",
+      "city": "London",
+      "league": "The Champ"
+    },
+    "eng_champ_c23": {
+      "name": "Derby",
+      "shortName": "Derby",
+      "logo": "",
+      "city": "Derby",
+      "league": "The Champ"
+    },
+    "eng_l1_c8": {
+      "name": "Lincoln",
+      "shortName": "Lincoln",
+      "logo": "",
+      "city": "Lincoln",
+      "league": "The Champ"
+    },
+    "eng_champ_c5": {
+      "name": "Middlesbrough",
+      "shortName": "Boro",
+      "logo": "",
+      "city": "Middlesbrough",
+      "league": "The Champ"
+    },
+    "eng_champ_c14": {
+      "name": "Bermondsey",
+      "shortName": "Bermondsey",
+      "logo": "",
+      "city": "London",
+      "league": "The Champ"
+    },
+    "eng_champ_c4": {
+      "name": "Norwich",
+      "shortName": "Norwich",
+      "logo": "",
+      "city": "Norwich",
+      "league": "The Champ"
+    },
+    "eng_champ_c20": {
+      "name": "Portsmouth",
+      "shortName": "Portsmouth",
+      "logo": "",
+      "city": "Portsmouth",
+      "league": "The Champ"
+    },
+    "eng_champ_c22": {
+      "name": "Preston",
+      "shortName": "Preston",
+      "logo": "",
+      "city": "Preston",
+      "league": "The Champ"
+    },
+    "eng_champ_c21": {
+      "name": "Shepherd's Bush",
+      "shortName": "Shep. Bush",
+      "logo": "",
+      "city": "London",
+      "league": "The Champ"
+    },
+    "eng_champ_c3": {
+      "name": "Sheffield Reds",
+      "shortName": "Sheff Reds",
+      "logo": "",
+      "city": "Sheffield",
+      "league": "The Champ"
+    },
+    "eng_prem_c20": {
+      "name": "Southampton",
+      "shortName": "Southampton",
+      "logo": "",
+      "city": "Southampton",
+      "league": "The Champ"
+    },
+    "eng_champ_c11": {
+      "name": "Stoke",
+      "shortName": "Stoke",
+      "logo": "",
+      "city": "Stoke-on-Trent",
+      "league": "The Champ"
+    },
+    "eng_champ_c12": {
+      "name": "Swansea",
+      "shortName": "Swansea",
+      "logo": "",
+      "city": "Swansea",
+      "league": "The Champ"
+    },
+    "eng_champ_c13": {
+      "name": "Watford",
+      "shortName": "Watford",
+      "logo": "",
+      "city": "Watford",
+      "league": "The Champ"
+    },
+    "eng_champ_c8": {
+      "name": "West Bromwich",
+      "shortName": "West Brom",
+      "logo": "",
+      "city": "West Bromwich",
+      "league": "The Champ"
+    },
+    "eng_prem_c10": {
+      "name": "East London",
+      "shortName": "East London",
+      "logo": "",
+      "city": "London",
+      "league": "The Champ"
+    },
+    "eng_prem_c14": {
+      "name": "Wolverhampton",
+      "shortName": "Wolverhampton",
+      "logo": "",
+      "city": "Wolverhampton",
+      "league": "The Champ"
+    },
+    "eng_l1_c2": {
+      "name": "Wrexham",
+      "shortName": "Wrexham",
+      "logo": "",
+      "city": "Wrexham",
+      "league": "The Champ"
+    },
+    "eng_afc_wimbledon": {
+      "name": "Wimbledon",
+      "shortName": "Wimbledon",
+      "logo": "",
+      "city": "London",
+      "league": "Div One"
+    },
+    "eng_l1_c7": {
+      "name": "Barnsley",
+      "shortName": "Barnsley",
+      "logo": "",
+      "city": "Barnsley",
+      "league": "Div One"
+    },
+    "eng_l1_c10": {
+      "name": "Blackpool",
+      "shortName": "Blackpool",
+      "logo": "",
+      "city": "Blackpool",
+      "league": "Div One"
+    },
+    "eng_l1_c20": {
+      "name": "Bradford",
+      "shortName": "Bradford",
+      "logo": "",
+      "city": "Bradford",
+      "league": "Div One"
+    },
+    "eng_l2_c6": {
+      "name": "Bromley",
+      "shortName": "Bromley",
+      "logo": "",
+      "city": "London",
+      "league": "Div One"
+    },
+    "eng_l1_c21": {
+      "name": "Burton",
+      "shortName": "Burton",
+      "logo": "",
+      "city": "Burton upon Trent",
+      "league": "Div One"
+    },
+    "eng_l1_c22": {
+      "name": "Cambridge",
+      "shortName": "Cambridge",
+      "logo": "",
+      "city": "Cambridge",
+      "league": "Div One"
+    },
+    "eng_l2_c21": {
+      "name": "Doncaster",
+      "shortName": "Doncaster",
+      "logo": "",
+      "city": "Doncaster",
+      "league": "Div One"
+    },
+    "eng_l1_c6": {
+      "name": "Huddersfield",
+      "shortName": "Huddersfield",
+      "logo": "",
+      "city": "Huddersfield",
+      "league": "Div One"
+    },
+    "eng_prem_c18": {
+      "name": "Leicester",
+      "shortName": "Leicester",
+      "logo": "",
+      "city": "Leicester",
+      "league": "Div One"
+    },
+    "eng_l1_c11": {
+      "name": "Leyton",
+      "shortName": "Leyton",
+      "logo": "",
+      "city": "London",
+      "league": "Div One"
+    },
+    "eng_champ_c17": {
+      "name": "Luton",
+      "shortName": "Luton",
+      "logo": "",
+      "city": "Luton",
+      "league": "Div One"
+    },
+    "eng_l1_c16": {
+      "name": "Mansfield",
+      "shortName": "Mansfield",
+      "logo": "",
+      "city": "Mansfield",
+      "league": "Div One"
+    },
+    "eng_l2_c22": {
+      "name": "Milton Keynes",
+      "shortName": "MK",
+      "logo": "",
+      "city": "Milton Keynes",
+      "league": "Div One"
+    },
+    "eng_l2_c14": {
+      "name": "Notts Town",
+      "shortName": "Notts Town",
+      "logo": "",
+      "city": "Nottingham",
+      "league": "Div One"
+    },
+    "eng_champ_c19": {
+      "name": "Oxford",
+      "shortName": "Oxford",
+      "logo": "",
+      "city": "Oxford",
+      "league": "Div One"
+    },
+    "eng_l1_c13": {
+      "name": "Peterborough",
+      "shortName": "Peterborough",
+      "logo": "",
+      "city": "Peterborough",
+      "league": "Div One"
+    },
+    "eng_champ_c16": {
+      "name": "Plymouth",
+      "shortName": "Plymouth",
+      "logo": "",
+      "city": "Plymouth",
+      "league": "Div One"
+    },
+    "eng_l1_c17": {
+      "name": "Reading",
+      "shortName": "Reading",
+      "logo": "",
+      "city": "Reading",
+      "league": "Div One"
+    },
+    "eng_champ_c24": {
+      "name": "Sheffield Blues",
+      "shortName": "Sheff Blues",
+      "logo": "",
+      "city": "Sheffield",
+      "league": "Div One"
+    },
+    "eng_l1_c9": {
+      "name": "Stevenage",
+      "shortName": "Stevenage",
+      "logo": "",
+      "city": "Stevenage",
+      "league": "Div One"
+    },
+    "eng_l1_c4": {
+      "name": "Stockport",
+      "shortName": "Stockport",
+      "logo": "",
+      "city": "Stockport",
+      "league": "Div One"
+    },
+    "eng_l1_c19": {
+      "name": "Wigan",
+      "shortName": "Wigan",
+      "logo": "",
+      "city": "Wigan",
+      "league": "Div One"
+    },
+    "eng_l1_c15": {
+      "name": "Wycombe",
+      "shortName": "Wycombe",
+      "logo": "",
+      "city": "High Wycombe",
+      "league": "Div One"
+    },
+    "eng_l2_c17": {
+      "name": "Accrington",
+      "shortName": "Accrington",
+      "logo": "",
+      "city": "Accrington",
+      "league": "Div Two"
+    },
+    "eng_barnet": {
+      "name": "Barnet",
+      "shortName": "Barnet",
+      "logo": "",
+      "city": "London",
+      "league": "Div Two"
+    },
+    "eng_l2_c19": {
+      "name": "Bristol Blues",
+      "shortName": "Bristol Blues",
+      "logo": "",
+      "city": "Bristol",
+      "league": "Div Two"
+    },
+    "eng_l2_c9": {
+      "name": "Cheltenham",
+      "shortName": "Cheltenham",
+      "logo": "",
+      "city": "Cheltenham",
+      "league": "Div Two"
+    },
+    "eng_l2_c4": {
+      "name": "Chesterfield",
+      "shortName": "Chesterfield",
+      "logo": "",
+      "city": "Chesterfield",
+      "league": "Div Two"
+    },
+    "eng_l2_c5": {
+      "name": "Colchester",
+      "shortName": "Colchester",
+      "logo": "",
+      "city": "Colchester",
+      "league": "Div Two"
+    },
+    "eng_l1_c23": {
+      "name": "Crawley",
+      "shortName": "Crawley",
+      "logo": "",
+      "city": "Crawley",
+      "league": "Div Two"
+    },
+    "eng_l2_c8": {
+      "name": "Crewe",
+      "shortName": "Crewe",
+      "logo": "",
+      "city": "Crewe",
+      "league": "Div Two"
+    },
+    "eng_l1_c12": {
+      "name": "Exeter",
+      "shortName": "Exeter",
+      "logo": "",
+      "city": "Exeter",
+      "league": "Div Two"
+    },
+    "eng_l2_c10": {
+      "name": "Fleetwood",
+      "shortName": "Fleetwood",
+      "logo": "",
+      "city": "Fleetwood",
+      "league": "Div Two"
+    },
+    "eng_l2_c3": {
+      "name": "Gillingham",
+      "shortName": "Gillingham",
+      "logo": "",
+      "city": "Gillingham",
+      "league": "Div Two"
+    },
+    "eng_l2_c11": {
+      "name": "Grimsby",
+      "shortName": "Grimsby",
+      "logo": "",
+      "city": "Cleethorpes",
+      "league": "Div Two"
+    },
+    "eng_l2_c13": {
+      "name": "Newport",
+      "shortName": "Newport",
+      "logo": "",
+      "city": "Newport",
+      "league": "Div Two"
+    },
+    "eng_l1_c14": {
+      "name": "Northampton",
+      "shortName": "Northampton",
+      "logo": "",
+      "city": "Northampton",
+      "league": "Div Two"
+    },
+    "eng_l2_c24": {
+      "name": "Oldham",
+      "shortName": "Oldham",
+      "logo": "",
+      "city": "Oldham",
+      "league": "Div Two"
+    },
+    "eng_l2_c15": {
+      "name": "Burslem",
+      "shortName": "Burslem",
+      "logo": "",
+      "city": "Stoke-on-Trent",
+      "league": "Div Two"
+    },
+    "eng_rochdale": {
+      "name": "Rochdale",
+      "shortName": "Rochdale",
+      "logo": "",
+      "city": "Rochdale",
+      "league": "Div Two"
+    },
+    "eng_l1_c18": {
+      "name": "Rotherham",
+      "shortName": "Rotherham",
+      "logo": "",
+      "city": "Rotherham",
+      "league": "Div Two"
+    },
+    "eng_l2_c7": {
+      "name": "Salford",
+      "shortName": "Salford",
+      "logo": "",
+      "city": "Salford",
+      "league": "Div Two"
+    },
+    "eng_l1_c24": {
+      "name": "Shrewsbury",
+      "shortName": "Shrewsbury",
+      "logo": "",
+      "city": "Shrewsbury",
+      "league": "Div Two"
+    },
+    "eng_l2_c1": {
+      "name": "Swindon",
+      "shortName": "Swindon",
+      "logo": "",
+      "city": "Swindon",
+      "league": "Div Two"
+    },
+    "eng_l2_c16": {
+      "name": "Tranmere",
+      "shortName": "Tranmere",
+      "logo": "",
+      "city": "Birkenhead",
+      "league": "Div Two"
+    },
+    "eng_l2_c2": {
+      "name": "Walsall",
+      "shortName": "Walsall",
+      "logo": "",
+      "city": "Walsall",
+      "league": "Div Two"
+    },
+    "eng_york_city": {
+      "name": "York",
+      "shortName": "York",
+      "logo": "",
+      "city": "York",
+      "league": "Div Two"
+    },
+    "esp_laliga_c1": {
+      "name": "Madrid",
+      "shortName": "Madrid",
+      "logo": "",
+      "city": "Madrid",
+      "league": "La Primera"
+    },
+    "esp_laliga_c2": {
+      "name": "Barcelona",
+      "shortName": "Barcelona",
+      "logo": "",
+      "city": "Barcelona",
+      "league": "La Primera"
+    },
+    "esp_laliga_c3": {
+      "name": "Madrid Este",
+      "shortName": "Madrid Este",
+      "logo": "",
+      "city": "Madrid",
+      "league": "La Primera"
+    },
+    "esp_laliga_c7": {
+      "name": "Villarreal",
+      "shortName": "Villarreal",
+      "logo": "",
+      "city": "Villarreal",
+      "league": "La Primera"
+    },
+    "esp_laliga_c4": {
+      "name": "Bilbao",
+      "shortName": "Bilbao",
+      "logo": "",
+      "city": "Bilbao",
+      "league": "La Primera"
+    },
+    "esp_laliga_c6": {
+      "name": "Triana",
+      "shortName": "Triana",
+      "logo": "",
+      "city": "Seville",
+      "league": "La Primera"
+    },
+    "esp_laliga_c5": {
+      "name": "San Sebastián",
+      "shortName": "San Sebastián",
+      "logo": "",
+      "city": "San Sebastián",
+      "league": "La Primera"
+    },
+    "esp_laliga_c13": {
+      "name": "Vigo",
+      "shortName": "Vigo",
+      "logo": "",
+      "city": "Vigo",
+      "league": "La Primera"
+    },
+    "esp_laliga_c9": {
+      "name": "Sevilla",
+      "shortName": "Sevilla",
+      "logo": "",
+      "city": "Seville",
+      "league": "La Primera"
+    },
+    "esp_laliga_c8": {
+      "name": "Valencia",
+      "shortName": "Valencia",
+      "logo": "",
+      "city": "Valencia",
+      "league": "La Primera"
+    },
+    "esp_laliga_c11": {
+      "name": "Pamplona",
+      "shortName": "Pamplona",
+      "logo": "",
+      "city": "Pamplona",
+      "league": "La Primera"
+    },
+    "esp_laliga_c16": {
+      "name": "Madrid Sur",
+      "shortName": "Madrid Sur",
+      "logo": "",
+      "city": "Madrid",
+      "league": "La Primera"
+    },
+    "esp_laliga_c18": {
+      "name": "Cornellà",
+      "shortName": "Cornellà",
+      "logo": "",
+      "city": "Barcelona",
+      "league": "La Primera"
+    },
+    "esp_laliga_c12": {
+      "name": "Getafe",
+      "shortName": "Getafe",
+      "logo": "",
+      "city": "Getafe",
+      "league": "La Primera"
+    },
+    "esp_laliga_c17": {
+      "name": "Alava",
+      "shortName": "Alava",
+      "logo": "",
+      "city": "Vitoria-Gasteiz",
+      "league": "La Primera"
+    },
+    "esp_segunda_c3": {
+      "name": "Elche",
+      "shortName": "Elche",
+      "logo": "",
+      "city": "Elche",
+      "league": "La Primera"
+    },
+    "esp_segunda_c4": {
+      "name": "Valencia Mar",
+      "shortName": "Valencia Mar",
+      "logo": "",
+      "city": "Valencia",
+      "league": "La Primera"
+    },
+    "esp_segunda_c9": {
+      "name": "A Coruña",
+      "shortName": "A Coruña",
+      "logo": "",
+      "city": "A Coruña",
+      "league": "La Primera"
+    },
+    "esp_segunda_c2": {
+      "name": "Santander",
+      "shortName": "Santander",
+      "logo": "",
+      "city": "Santander",
+      "league": "La Primera"
+    },
+    "esp_segunda_c12": {
+      "name": "Málaga",
+      "shortName": "Málaga",
+      "logo": "",
+      "city": "Málaga",
+      "league": "La Primera"
+    },
+    "esp_laliga_c10": {
+      "name": "Girona",
+      "shortName": "Girona",
+      "logo": "",
+      "city": "Girona",
+      "league": "La Segunda"
+    },
+    "esp_laliga_c14": {
+      "name": "Mallorca",
+      "shortName": "Mallorca",
+      "logo": "",
+      "city": "Palma",
+      "league": "La Segunda"
+    },
+    "esp_segunda_c22": {
+      "name": "Almería",
+      "shortName": "Almería",
+      "logo": "",
+      "city": "Almería",
+      "league": "La Segunda"
+    },
+    "esp_laliga_c15": {
+      "name": "Las Palmas",
+      "shortName": "Las Palmas",
+      "logo": "",
+      "city": "Las Palmas",
+      "league": "La Segunda"
+    },
+    "esp_segunda_c14": {
+      "name": "Oviedo",
+      "shortName": "Oviedo",
+      "logo": "",
+      "city": "Oviedo",
+      "league": "La Segunda"
+    },
+    "esp_laliga_c20": {
+      "name": "Valladolid",
+      "shortName": "Valladolid",
+      "logo": "",
+      "city": "Valladolid",
+      "league": "La Segunda"
+    },
+    "esp_laliga_c19": {
+      "name": "Leganés",
+      "shortName": "Leganés",
+      "logo": "",
+      "city": "Leganés",
+      "league": "La Segunda"
+    },
+    "esp_segunda_c10": {
+      "name": "Granada",
+      "shortName": "Granada",
+      "logo": "",
+      "city": "Granada",
+      "league": "La Segunda"
+    },
+    "esp_cadiz": {
+      "name": "Cádiz",
+      "shortName": "Cádiz",
+      "logo": "",
+      "city": "Cádiz",
+      "league": "La Segunda"
+    },
+    "esp_segunda_c5": {
+      "name": "Gijón",
+      "shortName": "Gijón",
+      "logo": "",
+      "city": "Gijón",
+      "league": "La Segunda"
+    },
+    "esp_segunda_c6": {
+      "name": "Eibar",
+      "shortName": "Eibar",
+      "logo": "",
+      "city": "Eibar",
+      "league": "La Segunda"
+    },
+    "esp_segunda_c1": {
+      "name": "Córdoba",
+      "shortName": "Córdoba",
+      "logo": "",
+      "city": "Córdoba",
+      "league": "La Segunda"
+    },
+    "esp_segunda_c8": {
+      "name": "Castellón",
+      "shortName": "Castellón",
+      "logo": "",
+      "city": "Castellón de la Plana",
+      "league": "La Segunda"
+    },
+    "esp_segunda_c21": {
+      "name": "Andorra",
+      "shortName": "Andorra",
+      "logo": "",
+      "city": "Andorra la Vella",
+      "league": "La Segunda"
+    },
+    "esp_segunda_c7": {
+      "name": "Burgos",
+      "shortName": "Burgos",
+      "logo": "",
+      "city": "Burgos",
+      "league": "La Segunda"
+    },
+    "esp_segunda_c18": {
+      "name": "Albacete",
+      "shortName": "Albacete",
+      "logo": "",
+      "city": "Albacete",
+      "league": "La Segunda"
+    },
+    "esp_segunda_c17": {
+      "name": "Tenerife",
+      "shortName": "Tenerife",
+      "logo": "",
+      "city": "Santa Cruz de Tenerife",
+      "league": "La Segunda"
+    },
+    "esp_ceuta": {
+      "name": "Ceuta",
+      "shortName": "Ceuta",
+      "logo": "",
+      "city": "Ceuta",
+      "league": "La Segunda"
+    },
+    "esp_segunda_c20": {
+      "name": "Elda",
+      "shortName": "Elda",
+      "logo": "",
+      "city": "Elda",
+      "league": "La Segunda"
+    },
+    "esp_sabadell": {
+      "name": "Sabadell",
+      "shortName": "Sabadell",
+      "logo": "",
+      "city": "Sabadell",
+      "league": "La Segunda"
+    },
+    "deu_bundes_c1": {
+      "name": "München",
+      "shortName": "München",
+      "logo": "",
+      "city": "Munich",
+      "league": "Deutsche Liga"
+    },
+    "deu_bundes_c2": {
+      "name": "Dortmund",
+      "shortName": "Dortmund",
+      "logo": "",
+      "city": "Dortmund",
+      "league": "Deutsche Liga"
+    },
+    "deu_bundes_c4": {
+      "name": "Leverkusen",
+      "shortName": "Leverkusen",
+      "logo": "",
+      "city": "Leverkusen",
+      "league": "Deutsche Liga"
+    },
+    "deu_bundes_c3": {
+      "name": "Leipzig",
+      "shortName": "Leipzig",
+      "logo": "",
+      "city": "Leipzig",
+      "league": "Deutsche Liga"
+    },
+    "deu_bundes_c6": {
+      "name": "Frankfurt",
+      "shortName": "Frankfurt",
+      "logo": "",
+      "city": "Frankfurt",
+      "league": "Deutsche Liga"
+    },
+    "deu_bundes_c5": {
+      "name": "Stuttgart",
+      "shortName": "Stuttgart",
+      "logo": "",
+      "city": "Stuttgart",
+      "league": "Deutsche Liga"
+    },
+    "deu_bundes_c8": {
+      "name": "Freiburg",
+      "shortName": "Freiburg",
+      "logo": "",
+      "city": "Freiburg",
+      "league": "Deutsche Liga"
+    },
+    "deu_bundes_c10": {
+      "name": "Sinsheim",
+      "shortName": "Sinsheim",
+      "logo": "",
+      "city": "Sinsheim",
+      "league": "Deutsche Liga"
+    },
+    "deu_bundes_c14": {
+      "name": "Mönchengladbach",
+      "shortName": "Gladbach",
+      "logo": "",
+      "city": "Mönchengladbach",
+      "league": "Deutsche Liga"
+    },
+    "deu_bundes_c11": {
+      "name": "Bremen",
+      "shortName": "Bremen",
+      "logo": "",
+      "city": "Bremen",
+      "league": "Deutsche Liga"
+    },
+    "deu_bundes_c12": {
+      "name": "Mainz",
+      "shortName": "Mainz",
+      "logo": "",
+      "city": "Mainz",
+      "league": "Deutsche Liga"
+    },
+    "deu_bundes2_c1": {
+      "name": "Hamburg",
+      "shortName": "Hamburg",
+      "logo": "",
+      "city": "Hamburg",
+      "league": "Deutsche Liga"
+    },
+    "deu_bundes_c9": {
+      "name": "Köpenick",
+      "shortName": "Köpenick",
+      "logo": "",
+      "city": "Berlin",
+      "league": "Deutsche Liga"
+    },
+    "deu_bundes2_c2": {
+      "name": "Köln",
+      "shortName": "Köln",
+      "logo": "",
+      "city": "Cologne",
+      "league": "Deutsche Liga"
+    },
+    "deu_bundes_c13": {
+      "name": "Augsburg",
+      "shortName": "Augsburg",
+      "logo": "",
+      "city": "Augsburg",
+      "league": "Deutsche Liga"
+    },
+    "deu_bundes2_c16": {
+      "name": "Gelsenkirchen",
+      "shortName": "Gelsenkirchen",
+      "logo": "",
+      "city": "Gelsenkirchen",
+      "league": "Deutsche Liga"
+    },
+    "deu_bundes2_c12": {
+      "name": "Elversberg",
+      "shortName": "Elversberg",
+      "logo": "",
+      "city": "Spiesen-Elversberg",
+      "league": "Deutsche Liga"
+    },
+    "deu_bundes2_c8": {
+      "name": "Paderborn",
+      "shortName": "Paderborn",
+      "logo": "",
+      "city": "Paderborn",
+      "league": "Deutsche Liga"
+    },
+    "deu_bundes_c7": {
+      "name": "Wolfsburg",
+      "shortName": "Wolfsburg",
+      "logo": "",
+      "city": "Wolfsburg",
+      "league": "Deutsche Liga 2"
+    },
+    "deu_bundes_c15": {
+      "name": "Hamburg Hafen",
+      "shortName": "Hafen",
+      "logo": "",
+      "city": "Hamburg",
+      "league": "Deutsche Liga 2"
+    },
+    "deu_bundes_c16": {
+      "name": "Heidenheim",
+      "shortName": "Heidenheim",
+      "logo": "",
+      "city": "Heidenheim",
+      "league": "Deutsche Liga 2"
+    },
+    "deu_bundes2_c3": {
+      "name": "Berlin",
+      "shortName": "Berlin",
+      "logo": "",
+      "city": "Berlin",
+      "league": "Deutsche Liga 2"
+    },
+    "deu_bundes_c18": {
+      "name": "Bochum",
+      "shortName": "Bochum",
+      "logo": "",
+      "city": "Bochum",
+      "league": "Deutsche Liga 2"
+    },
+    "deu_bundes2_c5": {
+      "name": "Kaiserslautern",
+      "shortName": "Lautern",
+      "logo": "",
+      "city": "Kaiserslautern",
+      "league": "Deutsche Liga 2"
+    },
+    "deu_bundes2_c6": {
+      "name": "Hannover",
+      "shortName": "Hannover",
+      "logo": "",
+      "city": "Hanover",
+      "league": "Deutsche Liga 2"
+    },
+    "deu_bundes_c17": {
+      "name": "Kiel",
+      "shortName": "Kiel",
+      "logo": "",
+      "city": "Kiel",
+      "league": "Deutsche Liga 2"
+    },
+    "deu_bundes2_c9": {
+      "name": "Nürnberg",
+      "shortName": "Nürnberg",
+      "logo": "",
+      "city": "Nuremberg",
+      "league": "Deutsche Liga 2"
+    },
+    "deu_bundes2_c15": {
+      "name": "Darmstadt",
+      "shortName": "Darmstadt",
+      "logo": "",
+      "city": "Darmstadt",
+      "league": "Deutsche Liga 2"
+    },
+    "deu_bundes2_c7": {
+      "name": "Karlsruhe",
+      "shortName": "Karlsruhe",
+      "logo": "",
+      "city": "Karlsruhe",
+      "league": "Deutsche Liga 2"
+    },
+    "deu_bundes2_c14": {
+      "name": "Magdeburg",
+      "shortName": "Magdeburg",
+      "logo": "",
+      "city": "Magdeburg",
+      "league": "Deutsche Liga 2"
+    },
+    "deu_liga3_c20": {
+      "name": "Bielefeld",
+      "shortName": "Bielefeld",
+      "logo": "",
+      "city": "Bielefeld",
+      "league": "Deutsche Liga 2"
+    },
+    "deu_bundes2_c11": {
+      "name": "Fürth",
+      "shortName": "Fürth",
+      "logo": "",
+      "city": "Fürth",
+      "league": "Deutsche Liga 2"
+    },
+    "deu_liga3_c2": {
+      "name": "Dresden",
+      "shortName": "Dresden",
+      "logo": "",
+      "city": "Dresden",
+      "league": "Deutsche Liga 2"
+    },
+    "deu_bundes2_c10": {
+      "name": "Braunschweig",
+      "shortName": "Braunschweig",
+      "logo": "",
+      "city": "Braunschweig",
+      "league": "Deutsche Liga 2"
+    },
+    "deu_liga3_c19": {
+      "name": "Osnabrück",
+      "shortName": "Osnabrück",
+      "logo": "",
+      "city": "Osnabrück",
+      "league": "Deutsche Liga 2"
+    },
+    "deu_energie_cottbus": {
+      "name": "Cottbus",
+      "shortName": "Cottbus",
+      "logo": "",
+      "city": "Cottbus",
+      "league": "Deutsche Liga 2"
+    },
+    "deu_bundes2_c4": {
+      "name": "Düsseldorf",
+      "shortName": "Düsseldorf",
+      "logo": "",
+      "city": "Düsseldorf",
+      "league": "Deutsche Liga 3"
+    },
+    "deu_bundes2_c13": {
+      "name": "Münster",
+      "shortName": "Münster",
+      "logo": "",
+      "city": "Münster",
+      "league": "Deutsche Liga 3"
+    },
+    "deu_liga3_c13": {
+      "name": "Rostock",
+      "shortName": "Rostock",
+      "logo": "",
+      "city": "Rostock",
+      "league": "Deutsche Liga 3"
+    },
+    "deu_liga3_c15": {
+      "name": "Essen",
+      "shortName": "Essen",
+      "logo": "",
+      "city": "Essen",
+      "league": "Deutsche Liga 3"
+    },
+    "deu_liga3_c4": {
+      "name": "Duisburg",
+      "shortName": "Duisburg",
+      "logo": "",
+      "city": "Duisburg",
+      "league": "Deutsche Liga 3"
+    },
+    "deu_bundes2_c18": {
+      "name": "Regensburg",
+      "shortName": "Regensburg",
+      "logo": "",
+      "city": "Regensburg",
+      "league": "Deutsche Liga 3"
+    },
+    "deu_alemannia_aachen": {
+      "name": "Aachen",
+      "shortName": "Aachen",
+      "logo": "",
+      "city": "Aachen",
+      "league": "Deutsche Liga 3"
+    },
+    "deu_liga3_c7": {
+      "name": "Ingolstadt",
+      "shortName": "Ingolstadt",
+      "logo": "",
+      "city": "Ingolstadt",
+      "league": "Deutsche Liga 3"
+    },
+    "deu_liga3_c12": {
+      "name": "Saarbrücken",
+      "shortName": "Saarbrücken",
+      "logo": "",
+      "city": "Saarbrücken",
+      "league": "Deutsche Liga 3"
+    },
+    "deu_liga3_c5": {
+      "name": "Wiesbaden",
+      "shortName": "Wiesbaden",
+      "logo": "",
+      "city": "Wiesbaden",
+      "league": "Deutsche Liga 3"
+    },
+    "deu_liga3_c16": {
+      "name": "Mannheim",
+      "shortName": "Mannheim",
+      "logo": "",
+      "city": "Mannheim",
+      "league": "Deutsche Liga 3"
+    },
+    "deu_liga3_c6": {
+      "name": "Verl",
+      "shortName": "Verl",
+      "logo": "",
+      "city": "Verl",
+      "league": "Deutsche Liga 3"
+    },
+    "deu_liga3_c10": {
+      "name": "Köln Ost",
+      "shortName": "Köln Ost",
+      "logo": "",
+      "city": "Cologne",
+      "league": "Deutsche Liga 3"
+    },
+    "deu_wurzburger_kickers": {
+      "name": "Würzburg",
+      "shortName": "Würzburg",
+      "logo": "",
+      "city": "Würzburg",
+      "league": "Deutsche Liga 3"
+    },
+    "deu_sv_meppen": {
+      "name": "Meppen",
+      "shortName": "Meppen",
+      "logo": "",
+      "city": "Meppen",
+      "league": "Deutsche Liga 3"
+    },
+    "deu_fortuna_koln": {
+      "name": "Köln Süd",
+      "shortName": "Köln Süd",
+      "logo": "",
+      "city": "Cologne",
+      "league": "Deutsche Liga 3"
+    },
+    "deu_tsv_havelse": {
+      "name": "Havelse",
+      "shortName": "Havelse",
+      "logo": "",
+      "city": "Garbsen",
+      "league": "Deutsche Liga 3"
+    },
+    "deu_sonnenhof_grossaspach": {
+      "name": "Großaspach",
+      "shortName": "Großaspach",
+      "logo": "",
+      "city": "Aspach",
+      "league": "Deutsche Liga 3"
+    },
+    "ita_seriea_c3": {
+      "name": "Lombardia",
+      "shortName": "Lombardia",
+      "logo": "",
+      "city": "Milan",
+      "league": "Calcio A"
+    },
+    "ita_seriea_c4": {
+      "name": "Napoli",
+      "shortName": "Napoli",
+      "logo": "",
+      "city": "Naples",
+      "league": "Calcio A"
+    },
+    "ita_seriea_c2": {
+      "name": "Piemonte",
+      "shortName": "Piemonte",
+      "logo": "",
+      "city": "Turin",
+      "league": "Calcio A"
+    },
+    "ita_seriea_c1": {
+      "name": "Milano",
+      "shortName": "Milano",
+      "logo": "",
+      "city": "Milan",
+      "league": "Calcio A"
+    },
+    "ita_seriea_c6": {
+      "name": "Roma",
+      "shortName": "Roma",
+      "logo": "",
+      "city": "Rome",
+      "league": "Calcio A"
+    },
+    "ita_seriea_c5": {
+      "name": "Bergamo",
+      "shortName": "Bergamo",
+      "logo": "",
+      "city": "Bergamo",
+      "league": "Calcio A"
+    },
+    "ita_seriea_c16": {
+      "name": "Como",
+      "shortName": "Como",
+      "logo": "",
+      "city": "Como",
+      "league": "Calcio A"
+    },
+    "ita_seriea_c9": {
+      "name": "Bologna",
+      "shortName": "Bologna",
+      "logo": "",
+      "city": "Bologna",
+      "league": "Calcio A"
+    },
+    "ita_seriea_c7": {
+      "name": "Roma Nord",
+      "shortName": "Roma Nord",
+      "logo": "",
+      "city": "Rome",
+      "league": "Calcio A"
+    },
+    "ita_seriea_c8": {
+      "name": "Firenze",
+      "shortName": "Firenze",
+      "logo": "",
+      "city": "Florence",
+      "league": "Calcio A"
+    },
+    "ita_seriea_c10": {
+      "name": "Torino",
+      "shortName": "Torino",
+      "logo": "",
+      "city": "Turin",
+      "league": "Calcio A"
+    },
+    "ita_seriea_c12": {
+      "name": "Udine",
+      "shortName": "Udine",
+      "logo": "",
+      "city": "Udine",
+      "league": "Calcio A"
+    },
+    "ita_seriea_c13": {
+      "name": "Genova",
+      "shortName": "Genova",
+      "logo": "",
+      "city": "Genoa",
+      "league": "Calcio A"
+    },
+    "ita_serieb_c6": {
+      "name": "Sassuolo",
+      "shortName": "Sassuolo",
+      "logo": "",
+      "city": "Sassuolo",
+      "league": "Calcio A"
+    },
+    "ita_seriea_c15": {
+      "name": "Parma",
+      "shortName": "Parma",
+      "logo": "",
+      "city": "Parma",
+      "league": "Calcio A"
+    },
+    "ita_seriea_c14": {
+      "name": "Cagliari",
+      "shortName": "Cagliari",
+      "logo": "",
+      "city": "Cagliari",
+      "league": "Calcio A"
+    },
+    "ita_seriea_c11": {
+      "name": "Monza",
+      "shortName": "Monza",
+      "logo": "",
+      "city": "Monza",
+      "league": "Calcio A"
+    },
+    "ita_seriea_c18": {
+      "name": "Lecce",
+      "shortName": "Lecce",
+      "logo": "",
+      "city": "Lecce",
+      "league": "Calcio A"
+    },
+    "ita_seriea_c20": {
+      "name": "Venezia",
+      "shortName": "Venezia",
+      "logo": "",
+      "city": "Venice",
+      "league": "Calcio A"
+    },
+    "ita_serieb_c16": {
+      "name": "Frosinone",
+      "shortName": "Frosinone",
+      "logo": "",
+      "city": "Frosinone",
+      "league": "Calcio A"
+    },
+    "ita_serieb_c3": {
+      "name": "Palermo",
+      "shortName": "Palermo",
+      "logo": "",
+      "city": "Palermo",
+      "league": "Calcio B"
+    },
+    "ita_seriea_c17": {
+      "name": "Verona",
+      "shortName": "Verona",
+      "logo": "",
+      "city": "Verona",
+      "league": "Calcio B"
+    },
+    "ita_serieb_c7": {
+      "name": "Cremona",
+      "shortName": "Cremona",
+      "logo": "",
+      "city": "Cremona",
+      "league": "Calcio B"
+    },
+    "ita_serieb_c9": {
+      "name": "Pisa",
+      "shortName": "Pisa",
+      "logo": "",
+      "city": "Pisa",
+      "league": "Calcio B"
+    },
+    "ita_seriea_c19": {
+      "name": "Empoli",
+      "shortName": "Empoli",
+      "logo": "",
+      "city": "Empoli",
+      "league": "Calcio B"
+    },
+    "ita_serieb_c4": {
+      "name": "Liguria",
+      "shortName": "Liguria",
+      "logo": "",
+      "city": "Genoa",
+      "league": "Calcio B"
+    },
+    "ita_serieb_c10": {
+      "name": "Modena",
+      "shortName": "Modena",
+      "logo": "",
+      "city": "Modena",
+      "league": "Calcio B"
+    },
+    "ita_serieb_c8": {
+      "name": "Catanzaro",
+      "shortName": "Catanzaro",
+      "logo": "",
+      "city": "Catanzaro",
+      "league": "Calcio B"
+    },
+    "ita_vicenza": {
+      "name": "Vicenza",
+      "shortName": "Vicenza",
+      "logo": "",
+      "city": "Vicenza",
+      "league": "Calcio B"
+    },
+    "ita_cesena": {
+      "name": "Cesena",
+      "shortName": "Cesena",
+      "logo": "",
+      "city": "Cesena",
+      "league": "Calcio B"
+    },
+    "ita_serieb_c15": {
+      "name": "Südtirol",
+      "shortName": "Südtirol",
+      "logo": "",
+      "city": "Bolzano",
+      "league": "Calcio B"
+    },
+    "ita_serieb_c19": {
+      "name": "Mantova",
+      "shortName": "Mantova",
+      "logo": "",
+      "city": "Mantua",
+      "league": "Calcio B"
+    },
+    "ita_padova": {
+      "name": "Padova",
+      "shortName": "Padova",
+      "logo": "",
+      "city": "Padua",
+      "league": "Calcio B"
+    },
+    "ita_benevento": {
+      "name": "Benevento",
+      "shortName": "Benevento",
+      "logo": "",
+      "city": "Benevento",
+      "league": "Calcio B"
+    },
+    "ita_avellino": {
+      "name": "Avellino",
+      "shortName": "Avellino",
+      "logo": "",
+      "city": "Avellino",
+      "league": "Calcio B"
+    },
+    "ita_juve_stabia": {
+      "name": "Stabia",
+      "shortName": "Stabia",
+      "logo": "",
+      "city": "Castellammare di Stabia",
+      "league": "Calcio B"
+    },
+    "ita_ascoli": {
+      "name": "Ascoli",
+      "shortName": "Ascoli",
+      "logo": "",
+      "city": "Ascoli Piceno",
+      "league": "Calcio B"
+    },
+    "ita_serieb_c20": {
+      "name": "Carrara",
+      "shortName": "Carrara",
+      "logo": "",
+      "city": "Carrara",
+      "league": "Calcio B"
+    },
+    "ita_arezzo": {
+      "name": "Arezzo",
+      "shortName": "Arezzo",
+      "logo": "",
+      "city": "Arezzo",
+      "league": "Calcio B"
+    },
+    "ita_virtus_entella": {
+      "name": "Entella",
+      "shortName": "Entella",
+      "logo": "",
+      "city": "Chiavari",
+      "league": "Calcio B"
+    },
+    "fra_ligue1_c1": {
+      "name": "Paris Capitale",
+      "shortName": "Capitale",
+      "logo": "",
+      "city": "Paris",
+      "league": "Ligue Un"
+    },
+    "fra_ligue1_c2": {
+      "name": "Marseille",
+      "shortName": "Marseille",
+      "logo": "",
+      "city": "Marseille",
+      "league": "Ligue Un"
+    },
+    "fra_ligue1_c3": {
+      "name": "Monaco",
+      "shortName": "Monaco",
+      "logo": "",
+      "city": "Monaco",
+      "league": "Ligue Un"
+    },
+    "fra_ligue1_c4": {
+      "name": "Lille",
+      "shortName": "Lille",
+      "logo": "",
+      "city": "Lille",
+      "league": "Ligue Un"
+    },
+    "fra_ligue1_c5": {
+      "name": "Lyon",
+      "shortName": "Lyon",
+      "logo": "",
+      "city": "Lyon",
+      "league": "Ligue Un"
+    },
+    "fra_ligue1_c8": {
+      "name": "Rennes",
+      "shortName": "Rennes",
+      "logo": "",
+      "city": "Rennes",
+      "league": "Ligue Un"
+    },
+    "fra_ligue1_c7": {
+      "name": "Lens",
+      "shortName": "Lens",
+      "logo": "",
+      "city": "Lens",
+      "league": "Ligue Un"
+    },
+    "fra_ligue1_c9": {
+      "name": "Strasbourg",
+      "shortName": "Strasbourg",
+      "logo": "",
+      "city": "Strasbourg",
+      "league": "Ligue Un"
+    },
+    "fra_ligue1_c6": {
+      "name": "Nice",
+      "shortName": "Nice",
+      "logo": "",
+      "city": "Nice",
+      "league": "Ligue Un"
+    },
+    "fra_ligue2_c1": {
+      "name": "Paris",
+      "shortName": "Paris",
+      "logo": "",
+      "city": "Paris",
+      "league": "Ligue Un"
+    },
+    "fra_ligue1_c10": {
+      "name": "Toulouse",
+      "shortName": "Toulouse",
+      "logo": "",
+      "city": "Toulouse",
+      "league": "Ligue Un"
+    },
+    "fra_ligue1_c11": {
+      "name": "Brest",
+      "shortName": "Brest",
+      "logo": "",
+      "city": "Brest",
+      "league": "Ligue Un"
+    },
+    "fra_ligue2_c2": {
+      "name": "Lorient",
+      "shortName": "Lorient",
+      "logo": "",
+      "city": "Lorient",
+      "league": "Ligue Un"
+    },
+    "fra_ligue1_c18": {
+      "name": "Auxerre",
+      "shortName": "Auxerre",
+      "logo": "",
+      "city": "Auxerre",
+      "league": "Ligue Un"
+    },
+    "fra_ligue1_c15": {
+      "name": "Le Havre",
+      "shortName": "Le Havre",
+      "logo": "",
+      "city": "Le Havre",
+      "league": "Ligue Un"
+    },
+    "fra_ligue1_c16": {
+      "name": "Angers",
+      "shortName": "Angers",
+      "logo": "",
+      "city": "Angers",
+      "league": "Ligue Un"
+    },
+    "fra_ligue2_c17": {
+      "name": "Troyes",
+      "shortName": "Troyes",
+      "logo": "",
+      "city": "Troyes",
+      "league": "Ligue Un"
+    },
+    "fra_le_mans": {
+      "name": "Le Mans",
+      "shortName": "Le Mans",
+      "logo": "",
+      "city": "Le Mans",
+      "league": "Ligue Un"
+    },
+    "fra_ligue1_c17": {
+      "name": "Saint-Étienne",
+      "shortName": "Saint-Étienne",
+      "logo": "",
+      "city": "Saint-Étienne",
+      "league": "Ligue Deux"
+    },
+    "fra_ligue1_c12": {
+      "name": "Nantes",
+      "shortName": "Nantes",
+      "logo": "",
+      "city": "Nantes",
+      "league": "Ligue Deux"
+    },
+    "fra_ligue2_c11": {
+      "name": "Metz",
+      "shortName": "Metz",
+      "logo": "",
+      "city": "Metz",
+      "league": "Ligue Deux"
+    },
+    "fra_ligue1_c13": {
+      "name": "Reims",
+      "shortName": "Reims",
+      "logo": "",
+      "city": "Reims",
+      "league": "Ligue Deux"
+    },
+    "fra_ligue1_c14": {
+      "name": "Montpellier",
+      "shortName": "Montpellier",
+      "logo": "",
+      "city": "Montpellier",
+      "league": "Ligue Deux"
+    },
+    "fra_ligue2_c3": {
+      "name": "Guingamp",
+      "shortName": "Guingamp",
+      "logo": "",
+      "city": "Guingamp",
+      "league": "Ligue Deux"
+    },
+    "fra_ligue2_c13": {
+      "name": "Saint-Ouen",
+      "shortName": "Saint-Ouen",
+      "logo": "",
+      "city": "Saint-Ouen",
+      "league": "Ligue Deux"
+    },
+    "fra_ligue2_c15": {
+      "name": "Clermont",
+      "shortName": "Clermont",
+      "logo": "",
+      "city": "Clermont-Ferrand",
+      "league": "Ligue Deux"
+    },
+    "fra_ligue2_c20": {
+      "name": "Dunkerque",
+      "shortName": "Dunkerque",
+      "logo": "",
+      "city": "Dunkirk",
+      "league": "Ligue Deux"
+    },
+    "fra_ligue2_c9": {
+      "name": "Annecy",
+      "shortName": "Annecy",
+      "logo": "",
+      "city": "Annecy",
+      "league": "Ligue Deux"
+    },
+    "fra_nancy": {
+      "name": "Nancy",
+      "shortName": "Nancy",
+      "logo": "",
+      "city": "Nancy",
+      "league": "Ligue Deux"
+    },
+    "fra_ligue2_c4": {
+      "name": "Rodez",
+      "shortName": "Rodez",
+      "logo": "",
+      "city": "Rodez",
+      "league": "Ligue Deux"
+    },
+    "fra_ligue2_c5": {
+      "name": "Pau",
+      "shortName": "Pau",
+      "logo": "",
+      "city": "Pau",
+      "league": "Ligue Deux"
+    },
+    "fra_ligue2_c7": {
+      "name": "Grenoble",
+      "shortName": "Grenoble",
+      "logo": "",
+      "city": "Grenoble",
+      "league": "Ligue Deux"
+    },
+    "fra_sochaux": {
+      "name": "Sochaux",
+      "shortName": "Sochaux",
+      "logo": "",
+      "city": "Montbéliard",
+      "league": "Ligue Deux"
+    },
+    "fra_ligue2_c10": {
+      "name": "Laval",
+      "shortName": "Laval",
+      "logo": "",
+      "city": "Laval",
+      "league": "Ligue Deux"
+    },
+    "fra_dijon": {
+      "name": "Dijon",
+      "shortName": "Dijon",
+      "logo": "",
+      "city": "Dijon",
+      "league": "Ligue Deux"
+    },
+    "fra_boulogne": {
+      "name": "Boulogne",
+      "shortName": "Boulogne",
+      "logo": "",
+      "city": "Boulogne-sur-Mer",
+      "league": "Ligue Deux"
+    },
+    "fra_ligue2_c6": {
+      "name": "Amiens",
+      "shortName": "Amiens",
+      "logo": "",
+      "city": "Amiens",
+      "league": "Ligue Trois"
+    },
+    "fra_ligue2_c8": {
+      "name": "Bastia",
+      "shortName": "Bastia",
+      "logo": "",
+      "city": "Bastia",
+      "league": "Ligue Trois"
+    },
+    "fra_ligue2_c16": {
+      "name": "Caen",
+      "shortName": "Caen",
+      "logo": "",
+      "city": "Caen",
+      "league": "Ligue Trois"
+    },
+    "fra_valenciennes": {
+      "name": "Valenciennes",
+      "shortName": "Valenciennes",
+      "logo": "",
+      "city": "Valenciennes",
+      "league": "Ligue Trois"
+    },
+    "fra_quevilly_rouen": {
+      "name": "Quevilly",
+      "shortName": "Quevilly",
+      "logo": "",
+      "city": "Rouen",
+      "league": "Ligue Trois"
+    },
+    "fra_rouen": {
+      "name": "Rouen",
+      "shortName": "Rouen",
+      "logo": "",
+      "city": "Rouen",
+      "league": "Ligue Trois"
+    },
+    "fra_concarneau": {
+      "name": "Concarneau",
+      "shortName": "Concarneau",
+      "logo": "",
+      "city": "Concarneau",
+      "league": "Ligue Trois"
+    },
+    "fra_orleans": {
+      "name": "Orléans",
+      "shortName": "Orléans",
+      "logo": "",
+      "city": "Orléans",
+      "league": "Ligue Trois"
+    },
+    "fra_versailles": {
+      "name": "Versailles",
+      "shortName": "Versailles",
+      "logo": "",
+      "city": "Versailles",
+      "league": "Ligue Trois"
+    },
+    "fra_bourg_peronnas": {
+      "name": "Bourg-en-Bresse",
+      "shortName": "Bourg",
+      "logo": "",
+      "city": "Bourg-en-Bresse",
+      "league": "Ligue Trois"
+    },
+    "fra_cannes": {
+      "name": "Cannes",
+      "shortName": "Cannes",
+      "logo": "",
+      "city": "Cannes",
+      "league": "Ligue Trois"
+    },
+    "fra_villefranche": {
+      "name": "Villefranche",
+      "shortName": "Villefranche",
+      "logo": "",
+      "city": "Villefranche-sur-Saône",
+      "league": "Ligue Trois"
+    },
+    "fra_fleury": {
+      "name": "Fleury",
+      "shortName": "Fleury",
+      "logo": "",
+      "city": "Fleury-Mérogis",
+      "league": "Ligue Trois"
+    },
+    "fra_paris_13_atletico": {
+      "name": "Paris 13",
+      "shortName": "Paris 13",
+      "logo": "",
+      "city": "Paris",
+      "league": "Ligue Trois"
+    },
+    "fra_aubagne": {
+      "name": "Aubagne",
+      "shortName": "Aubagne",
+      "logo": "",
+      "city": "Aubagne",
+      "league": "Ligue Trois"
+    },
+    "fra_le_puy": {
+      "name": "Le Puy",
+      "shortName": "Le Puy",
+      "logo": "",
+      "city": "Le Puy-en-Velay",
+      "league": "Ligue Trois"
+    },
+    "fra_thionville_lusitanos": {
+      "name": "Thionville",
+      "shortName": "Thionville",
+      "logo": "",
+      "city": "Thionville",
+      "league": "Ligue Trois"
+    },
+    "fra_la_roche_vf": {
+      "name": "La Roche",
+      "shortName": "La Roche",
+      "logo": "",
+      "city": "La Roche-sur-Yon",
+      "league": "Ligue Trois"
+    },
+    "ned_eredivisie_c2": {
+      "name": "Eindhoven",
+      "shortName": "Eindhoven",
+      "logo": "",
+      "city": "Eindhoven",
+      "league": "Ereklasse"
+    },
+    "ned_eredivisie_c3": {
+      "name": "Rotterdam",
+      "shortName": "Rotterdam",
+      "logo": "",
+      "city": "Rotterdam",
+      "league": "Ereklasse"
+    },
+    "ned_eredivisie_c1": {
+      "name": "Amsterdam",
+      "shortName": "Amsterdam",
+      "logo": "",
+      "city": "Amsterdam",
+      "league": "Ereklasse"
+    },
+    "ned_eredivisie_c4": {
+      "name": "Alkmaar",
+      "shortName": "Alkmaar",
+      "logo": "",
+      "city": "Alkmaar",
+      "league": "Ereklasse"
+    },
+    "ned_eredivisie_c5": {
+      "name": "Twente",
+      "shortName": "Twente",
+      "logo": "",
+      "city": "Enschede",
+      "league": "Ereklasse"
+    },
+    "ned_eredivisie_c6": {
+      "name": "Utrecht",
+      "shortName": "Utrecht",
+      "logo": "",
+      "city": "Utrecht",
+      "league": "Ereklasse"
+    },
+    "ned_eredivisie_c10": {
+      "name": "Nijmegen",
+      "shortName": "Nijmegen",
+      "logo": "",
+      "city": "Nijmegen",
+      "league": "Ereklasse"
+    },
+    "ned_eredivisie_c7": {
+      "name": "Deventer",
+      "shortName": "Deventer",
+      "logo": "",
+      "city": "Deventer",
+      "league": "Ereklasse"
+    },
+    "ned_eredivisie_c8": {
+      "name": "Heerenveen",
+      "shortName": "Heerenveen",
+      "logo": "",
+      "city": "Heerenveen",
+      "league": "Ereklasse"
+    },
+    "ned_eredivisie_c14": {
+      "name": "Groningen",
+      "shortName": "Groningen",
+      "logo": "",
+      "city": "Groningen",
+      "league": "Ereklasse"
+    },
+    "ned_eredivisie_c9": {
+      "name": "Rotterdam West",
+      "shortName": "Rotterdam West",
+      "logo": "",
+      "city": "Rotterdam",
+      "league": "Ereklasse"
+    },
+    "ned_eredivisie_c11": {
+      "name": "Sittard",
+      "shortName": "Sittard",
+      "logo": "",
+      "city": "Sittard",
+      "league": "Ereklasse"
+    },
+    "ned_eredivisie_c12": {
+      "name": "Zwolle",
+      "shortName": "Zwolle",
+      "logo": "",
+      "city": "Zwolle",
+      "league": "Ereklasse"
+    },
+    "ned_eerste_c1": {
+      "name": "Den Haag",
+      "shortName": "Den Haag",
+      "logo": "",
+      "city": "The Hague",
+      "league": "Ereklasse"
+    },
+    "ned_eredivisie_c15": {
+      "name": "Tilburg",
+      "shortName": "Tilburg",
+      "logo": "",
+      "city": "Tilburg",
+      "league": "Ereklasse"
+    },
+    "ned_eerste_c15": {
+      "name": "Leeuwarden",
+      "shortName": "Leeuwarden",
+      "logo": "",
+      "city": "Leeuwarden",
+      "league": "Ereklasse"
+    },
+    "ned_excelsior": {
+      "name": "Rotterdam Oost",
+      "shortName": "Rotterdam Oost",
+      "logo": "",
+      "city": "Rotterdam",
+      "league": "Ereklasse"
+    },
+    "ned_eerste_c19": {
+      "name": "Velsen",
+      "shortName": "Velsen",
+      "logo": "",
+      "city": "Velsen",
+      "league": "Ereklasse"
+    },
+    "ned_eredivisie_c17": {
+      "name": "Breda",
+      "shortName": "Breda",
+      "logo": "",
+      "city": "Breda",
+      "league": "Eerste Klasse"
+    },
+    "ned_eredivisie_c13": {
+      "name": "Almelo",
+      "shortName": "Almelo",
+      "logo": "",
+      "city": "Almelo",
+      "league": "Eerste Klasse"
+    },
+    "ned_volendam": {
+      "name": "Volendam",
+      "shortName": "Volendam",
+      "logo": "",
+      "city": "Volendam",
+      "league": "Eerste Klasse"
+    },
+    "ned_eerste_c16": {
+      "name": "Arnhem",
+      "shortName": "Arnhem",
+      "logo": "",
+      "city": "Arnhem",
+      "league": "Eerste Klasse"
+    },
+    "ned_eredivisie_c16": {
+      "name": "Almere",
+      "shortName": "Almere",
+      "logo": "",
+      "city": "Almere",
+      "league": "Eerste Klasse"
+    },
+    "ned_eredivisie_c18": {
+      "name": "Waalwijk",
+      "shortName": "Waalwijk",
+      "logo": "",
+      "city": "Waalwijk",
+      "league": "Eerste Klasse"
+    },
+    "ned_eerste_c3": {
+      "name": "Doetinchem",
+      "shortName": "Doetinchem",
+      "logo": "",
+      "city": "Doetinchem",
+      "league": "Eerste Klasse"
+    },
+    "ned_eerste_c6": {
+      "name": "Rode Kerkrade",
+      "shortName": "Rode",
+      "logo": "",
+      "city": "Kerkrade",
+      "league": "Eerste Klasse"
+    },
+    "ned_eerste_c2": {
+      "name": "Emmen",
+      "shortName": "Emmen",
+      "logo": "",
+      "city": "Emmen",
+      "league": "Eerste Klasse"
+    },
+    "ned_eerste_c4": {
+      "name": "Den Bosch",
+      "shortName": "Den Bosch",
+      "logo": "",
+      "city": "'s-Hertogenbosch",
+      "league": "Eerste Klasse"
+    },
+    "ned_eerste_c7": {
+      "name": "Venlo",
+      "shortName": "Venlo",
+      "logo": "",
+      "city": "Venlo",
+      "league": "Eerste Klasse"
+    },
+    "ned_eerste_c8": {
+      "name": "Dordrecht",
+      "shortName": "Dordrecht",
+      "logo": "",
+      "city": "Dordrecht",
+      "league": "Eerste Klasse"
+    },
+    "ned_eerste_c18": {
+      "name": "Eindhoven City",
+      "shortName": "Eindhoven C",
+      "logo": "",
+      "city": "Eindhoven",
+      "league": "Eerste Klasse"
+    },
+    "ned_eerste_c5": {
+      "name": "Maastricht",
+      "shortName": "Maastricht",
+      "logo": "",
+      "city": "Maastricht",
+      "league": "Eerste Klasse"
+    },
+    "ned_eerste_c9": {
+      "name": "Oss",
+      "shortName": "Oss",
+      "logo": "",
+      "city": "Oss",
+      "league": "Eerste Klasse"
+    },
+    "ned_eerste_c10": {
+      "name": "Helmond",
+      "shortName": "Helmond",
+      "logo": "",
+      "city": "Helmond",
+      "league": "Eerste Klasse"
+    },
+    "por_primeira_c2": {
+      "name": "Porto",
+      "shortName": "Porto",
+      "logo": "",
+      "city": "Porto",
+      "league": "Liga Lusa"
+    },
+    "por_primeira_c1": {
+      "name": "Lisboa Norte",
+      "shortName": "Lisboa Norte",
+      "logo": "",
+      "city": "Lisbon",
+      "league": "Liga Lusa"
+    },
+    "por_primeira_c3": {
+      "name": "Lisboa",
+      "shortName": "Lisboa",
+      "logo": "",
+      "city": "Lisbon",
+      "league": "Liga Lusa"
+    },
+    "por_primeira_c4": {
+      "name": "Braga",
+      "shortName": "Braga",
+      "logo": "",
+      "city": "Braga",
+      "league": "Liga Lusa"
+    },
+    "por_primeira_c5": {
+      "name": "Guimarães",
+      "shortName": "Guimarães",
+      "logo": "",
+      "city": "Guimarães",
+      "league": "Liga Lusa"
+    },
+    "por_primeira_c8": {
+      "name": "Famalicão",
+      "shortName": "Famalicão",
+      "logo": "",
+      "city": "Vila Nova de Famalicão",
+      "league": "Liga Lusa"
+    },
+    "por_primeira_c12": {
+      "name": "Ponta Delgada",
+      "shortName": "Ponta Delgada",
+      "logo": "",
+      "city": "Ponta Delgada",
+      "league": "Liga Lusa"
+    },
+    "por_primeira_c6": {
+      "name": "Barcelos",
+      "shortName": "Barcelos",
+      "logo": "",
+      "city": "Barcelos",
+      "league": "Liga Lusa"
+    },
+    "por_primeira_c10": {
+      "name": "Estoril",
+      "shortName": "Estoril",
+      "logo": "",
+      "city": "Estoril",
+      "league": "Liga Lusa"
+    },
+    "por_primeira_c9": {
+      "name": "Vila do Conde",
+      "shortName": "Vila do Conde",
+      "logo": "",
+      "city": "Vila do Conde",
+      "league": "Liga Lusa"
+    },
+    "por_primeira_c7": {
+      "name": "Moreira",
+      "shortName": "Moreira",
+      "logo": "",
+      "city": "Moreira de Cónegos",
+      "league": "Liga Lusa"
+    },
+    "por_primeira_c11": {
+      "name": "Arouca",
+      "shortName": "Arouca",
+      "logo": "",
+      "city": "Arouca",
+      "league": "Liga Lusa"
+    },
+    "por_alverca": {
+      "name": "Alverca",
+      "shortName": "Alverca",
+      "logo": "",
+      "city": "Alverca do Ribatejo",
+      "league": "Liga Lusa"
+    },
+    "por_primeira_c13": {
+      "name": "Lisboa Oeste",
+      "shortName": "Lisboa Oeste",
+      "logo": "",
+      "city": "Lisbon",
+      "league": "Liga Lusa"
+    },
+    "por_primeira_c14": {
+      "name": "Madeira",
+      "shortName": "Madeira",
+      "logo": "",
+      "city": "Funchal",
+      "league": "Liga Lusa"
+    },
+    "por_primeira_c17": {
+      "name": "Amadora",
+      "shortName": "Amadora",
+      "logo": "",
+      "city": "Amadora",
+      "league": "Liga Lusa"
+    },
+    "por_liga2_c5": {
+      "name": "Funchal",
+      "shortName": "Funchal",
+      "logo": "",
+      "city": "Funchal",
+      "league": "Liga Lusa"
+    },
+    "por_academico_viseu": {
+      "name": "Viseu",
+      "shortName": "Viseu",
+      "logo": "",
+      "city": "Viseu",
+      "league": "Liga Lusa"
+    },
+    "por_primeira_c18": {
+      "name": "Vila das Aves",
+      "shortName": "Aves",
+      "logo": "",
+      "city": "Vila das Aves",
+      "league": "Liga Lusa 2"
+    },
+    "por_liga2_c7": {
+      "name": "Tondela",
+      "shortName": "Tondela",
+      "logo": "",
+      "city": "Tondela",
+      "league": "Liga Lusa 2"
+    },
+    "por_primeira_c16": {
+      "name": "Faro",
+      "shortName": "Faro",
+      "logo": "",
+      "city": "Faro",
+      "league": "Liga Lusa 2"
+    },
+    "por_liga2_c12": {
+      "name": "Vizela",
+      "shortName": "Vizela",
+      "logo": "",
+      "city": "Vizela",
+      "league": "Liga Lusa 2"
+    },
+    "por_liga2_c18": {
+      "name": "Chaves",
+      "shortName": "Chaves",
+      "logo": "",
+      "city": "Chaves",
+      "league": "Liga Lusa 2"
+    },
+    "por_liga2_c14": {
+      "name": "Portimão",
+      "shortName": "Portimão",
+      "logo": "",
+      "city": "Portimão",
+      "league": "Liga Lusa 2"
+    },
+    "por_academica": {
+      "name": "Coimbra",
+      "shortName": "Coimbra",
+      "logo": "",
+      "city": "Coimbra",
+      "league": "Liga Lusa 2"
+    },
+    "por_liga2_c15": {
+      "name": "Leiria",
+      "shortName": "Leiria",
+      "logo": "",
+      "city": "Leiria",
+      "league": "Liga Lusa 2"
+    },
+    "por_liga2_c4": {
+      "name": "Matosinhos",
+      "shortName": "Matosinhos",
+      "logo": "",
+      "city": "Matosinhos",
+      "league": "Liga Lusa 2"
+    },
+    "por_liga2_c9": {
+      "name": "Torres Vedras",
+      "shortName": "Torres Vedras",
+      "logo": "",
+      "city": "Torres Vedras",
+      "league": "Liga Lusa 2"
+    },
+    "por_liga2_c6": {
+      "name": "Santa Maria da Feira",
+      "shortName": "Feira",
+      "logo": "",
+      "city": "Santa Maria da Feira",
+      "league": "Liga Lusa 2"
+    },
+    "por_liga2_c8": {
+      "name": "Penafiel",
+      "shortName": "Penafiel",
+      "logo": "",
+      "city": "Penafiel",
+      "league": "Liga Lusa 2"
+    },
+    "por_liga2_c17": {
+      "name": "Lourosa",
+      "shortName": "Lourosa",
+      "logo": "",
+      "city": "Lourosa",
+      "league": "Liga Lusa 2"
+    },
+    "por_liga2_c16": {
+      "name": "Felgueiras",
+      "shortName": "Felgueiras",
+      "logo": "",
+      "city": "Felgueiras",
+      "league": "Liga Lusa 2"
+    },
+    "por_amarante": {
+      "name": "Amarante",
+      "shortName": "Amarante",
+      "logo": "",
+      "city": "Amarante",
+      "league": "Liga Lusa 2"
+    },
+    "bel_club_brugge": {
+      "name": "Brugge",
+      "shortName": "Brugge",
+      "logo": "",
+      "city": "Bruges",
+      "league": "Belgian Pro Division"
+    },
+    "bel_union_sg": {
+      "name": "Saint-Gilles",
+      "shortName": "Saint-Gilles",
+      "logo": "",
+      "city": "Brussels",
+      "league": "Belgian Pro Division"
+    },
+    "bel_anderlecht": {
+      "name": "Brussels",
+      "shortName": "Brussels",
+      "logo": "",
+      "city": "Brussels",
+      "league": "Belgian Pro Division"
+    },
+    "bel_genk": {
+      "name": "Genk",
+      "shortName": "Genk",
+      "logo": "",
+      "city": "Genk",
+      "league": "Belgian Pro Division"
+    },
+    "bel_gent": {
+      "name": "Gent",
+      "shortName": "Gent",
+      "logo": "",
+      "city": "Ghent",
+      "league": "Belgian Pro Division"
+    },
+    "bel_antwerp": {
+      "name": "Antwerp",
+      "shortName": "Antwerp",
+      "logo": "",
+      "city": "Antwerp",
+      "league": "Belgian Pro Division"
+    },
+    "bel_standard_liege": {
+      "name": "Liège",
+      "shortName": "Liège",
+      "logo": "",
+      "city": "Liège",
+      "league": "Belgian Pro Division"
+    },
+    "bel_sint_truiden": {
+      "name": "Sint-Truiden",
+      "shortName": "Sint-Truiden",
+      "logo": "",
+      "city": "Sint-Truiden",
+      "league": "Belgian Pro Division"
+    },
+    "bel_mechelen": {
+      "name": "Mechelen",
+      "shortName": "Mechelen",
+      "logo": "",
+      "city": "Mechelen",
+      "league": "Belgian Pro Division"
+    },
+    "bel_charleroi": {
+      "name": "Charleroi",
+      "shortName": "Charleroi",
+      "logo": "",
+      "city": "Charleroi",
+      "league": "Belgian Pro Division"
+    },
+    "bel_westerlo": {
+      "name": "Westerlo",
+      "shortName": "Westerlo",
+      "logo": "",
+      "city": "Westerlo",
+      "league": "Belgian Pro Division"
+    },
+    "bel_cercle_brugge": {
+      "name": "Brugge Groen",
+      "shortName": "Brugge Groen",
+      "logo": "",
+      "city": "Bruges",
+      "league": "Belgian Pro Division"
+    },
+    "bel_zulte_waregem": {
+      "name": "Waregem",
+      "shortName": "Waregem",
+      "logo": "",
+      "city": "Waregem",
+      "league": "Belgian Pro Division"
+    },
+    "bel_oh_leuven": {
+      "name": "Leuven",
+      "shortName": "Leuven",
+      "logo": "",
+      "city": "Leuven",
+      "league": "Belgian Pro Division"
+    },
+    "bel_kortrijk": {
+      "name": "Kortrijk",
+      "shortName": "Kortrijk",
+      "logo": "",
+      "city": "Kortrijk",
+      "league": "Belgian Pro Division"
+    },
+    "bel_la_louviere": {
+      "name": "La Louvière",
+      "shortName": "La Louvière",
+      "logo": "",
+      "city": "La Louvière",
+      "league": "Belgian Pro Division"
+    },
+    "bel_lommel": {
+      "name": "Lommel",
+      "shortName": "Lommel",
+      "logo": "",
+      "city": "Lommel",
+      "league": "Belgian Pro Division"
+    },
+    "bel_beveren": {
+      "name": "Beveren",
+      "shortName": "Beveren",
+      "logo": "",
+      "city": "Beveren",
+      "league": "Belgian Pro Division"
+    },
+    "bel_dender": {
+      "name": "Dender",
+      "shortName": "Dender",
+      "logo": "",
+      "city": "Denderleeuw",
+      "league": "Belgian Challenger Division"
+    },
+    "bel_beerschot": {
+      "name": "Antwerp South",
+      "shortName": "Antwerp South",
+      "logo": "",
+      "city": "Antwerp",
+      "league": "Belgian Challenger Division"
+    },
+    "bel_eupen": {
+      "name": "Eupen",
+      "shortName": "Eupen",
+      "logo": "",
+      "city": "Eupen",
+      "league": "Belgian Challenger Division"
+    },
+    "bel_lokeren": {
+      "name": "Lokeren",
+      "shortName": "Lokeren",
+      "logo": "",
+      "city": "Lokeren",
+      "league": "Belgian Challenger Division"
+    },
+    "bel_rfc_liege": {
+      "name": "Royal Liège",
+      "shortName": "R. Liège",
+      "logo": "",
+      "city": "Liège",
+      "league": "Belgian Challenger Division"
+    },
+    "bel_lierse": {
+      "name": "Lier",
+      "shortName": "Lier",
+      "logo": "",
+      "city": "Lier",
+      "league": "Belgian Challenger Division"
+    },
+    "bel_patro_eisden": {
+      "name": "Eisden",
+      "shortName": "Eisden",
+      "logo": "",
+      "city": "Maasmechelen",
+      "league": "Belgian Challenger Division"
+    },
+    "bel_seraing": {
+      "name": "Seraing",
+      "shortName": "Seraing",
+      "logo": "",
+      "city": "Seraing",
+      "league": "Belgian Challenger Division"
+    },
+    "bel_francs_borains": {
+      "name": "Boussu",
+      "shortName": "Boussu",
+      "logo": "",
+      "city": "Boussu",
+      "league": "Belgian Challenger Division"
+    },
+    "bel_sporting_hasselt": {
+      "name": "Hasselt",
+      "shortName": "Hasselt",
+      "logo": "",
+      "city": "Hasselt",
+      "league": "Belgian Challenger Division"
+    },
+    "bel_virton": {
+      "name": "Virton",
+      "shortName": "Virton",
+      "logo": "",
+      "city": "Virton",
+      "league": "Belgian Challenger Division"
+    },
+    "tur_galatasaray": {
+      "name": "Bosphorus",
+      "shortName": "Bosphorus",
+      "logo": "",
+      "city": "Istanbul",
+      "league": "Turkish Super Division"
+    },
+    "tur_fenerbahce": {
+      "name": "Kadıköy",
+      "shortName": "Kadıköy",
+      "logo": "",
+      "city": "Istanbul",
+      "league": "Turkish Super Division"
+    },
+    "tur_besiktas": {
+      "name": "Dolmabahçe",
+      "shortName": "Dolmabahçe",
+      "logo": "",
+      "city": "Istanbul",
+      "league": "Turkish Super Division"
+    },
+    "tur_trabzonspor": {
+      "name": "Trabzon",
+      "shortName": "Trabzon",
+      "logo": "",
+      "city": "Trabzon",
+      "league": "Turkish Super Division"
+    },
+    "tur_basaksehir": {
+      "name": "Başakşehir",
+      "shortName": "Başakşehir",
+      "logo": "",
+      "city": "Istanbul",
+      "league": "Turkish Super Division"
+    },
+    "tur_samsunspor": {
+      "name": "Samsun",
+      "shortName": "Samsun",
+      "logo": "",
+      "city": "Samsun",
+      "league": "Turkish Super Division"
+    },
+    "tur_goztepe": {
+      "name": "Göztepe",
+      "shortName": "Göztepe",
+      "logo": "",
+      "city": "Izmir",
+      "league": "Turkish Super Division"
+    },
+    "tur_alanyaspor": {
+      "name": "Alanya",
+      "shortName": "Alanya",
+      "logo": "",
+      "city": "Alanya",
+      "league": "Turkish Super Division"
+    },
+    "tur_kasimpasa": {
+      "name": "Kasımpaşa",
+      "shortName": "Kasımpaşa",
+      "logo": "",
+      "city": "Istanbul",
+      "league": "Turkish Super Division"
+    },
+    "tur_rizespor": {
+      "name": "Rize",
+      "shortName": "Rize",
+      "logo": "",
+      "city": "Rize",
+      "league": "Turkish Super Division"
+    },
+    "tur_konyaspor": {
+      "name": "Konya",
+      "shortName": "Konya",
+      "logo": "",
+      "city": "Konya",
+      "league": "Turkish Super Division"
+    },
+    "tur_gaziantep": {
+      "name": "Gaziantep",
+      "shortName": "Gaziantep",
+      "logo": "",
+      "city": "Gaziantep",
+      "league": "Turkish Super Division"
+    },
+    "tur_kocaelispor": {
+      "name": "Kocaeli",
+      "shortName": "Kocaeli",
+      "logo": "",
+      "city": "Izmit",
+      "league": "Turkish Super Division"
+    },
+    "tur_genclerbirligi": {
+      "name": "Ankara",
+      "shortName": "Ankara",
+      "logo": "",
+      "city": "Ankara",
+      "league": "Turkish Super Division"
+    },
+    "tur_amedspor": {
+      "name": "Diyarbakır",
+      "shortName": "Diyarbakır",
+      "logo": "",
+      "city": "Diyarbakır",
+      "league": "Turkish Super Division"
+    },
+    "tur_eyupspor": {
+      "name": "Eyüp",
+      "shortName": "Eyüp",
+      "logo": "",
+      "city": "Istanbul",
+      "league": "Turkish Super Division"
+    },
+    "tur_erzurumspor": {
+      "name": "Erzurum",
+      "shortName": "Erzurum",
+      "logo": "",
+      "city": "Erzurum",
+      "league": "Turkish Super Division"
+    },
+    "tur_corum": {
+      "name": "Çorum",
+      "shortName": "Çorum",
+      "logo": "",
+      "city": "Çorum",
+      "league": "Turkish Super Division"
+    },
+    "tur_antalyaspor": {
+      "name": "Antalya",
+      "shortName": "Antalya",
+      "logo": "",
+      "city": "Antalya",
+      "league": "Turkish First Division"
+    },
+    "tur_kayserispor": {
+      "name": "Kayseri",
+      "shortName": "Kayseri",
+      "logo": "",
+      "city": "Kayseri",
+      "league": "Turkish First Division"
+    },
+    "tur_sivasspor": {
+      "name": "Sivas",
+      "shortName": "Sivas",
+      "logo": "",
+      "city": "Sivas",
+      "league": "Turkish First Division"
+    },
+    "tur_fatih_karagumruk": {
+      "name": "Karagümrük",
+      "shortName": "Karagümrük",
+      "logo": "",
+      "city": "Istanbul",
+      "league": "Turkish First Division"
+    },
+    "tur_bursaspor": {
+      "name": "Bursa",
+      "shortName": "Bursa",
+      "logo": "",
+      "city": "Bursa",
+      "league": "Turkish First Division"
+    },
+    "tur_bandirmaspor": {
+      "name": "Bandırma",
+      "shortName": "Bandırma",
+      "logo": "",
+      "city": "Bandırma",
+      "league": "Turkish First Division"
+    },
+    "tur_istanbulspor": {
+      "name": "İstanbul",
+      "shortName": "İstanbul",
+      "logo": "",
+      "city": "Istanbul",
+      "league": "Turkish First Division"
+    },
+    "tur_bodrum": {
+      "name": "Bodrum",
+      "shortName": "Bodrum",
+      "logo": "",
+      "city": "Bodrum",
+      "league": "Turkish First Division"
+    },
+    "tur_igdir": {
+      "name": "Iğdır",
+      "shortName": "Iğdır",
+      "logo": "",
+      "city": "Iğdır",
+      "league": "Turkish First Division"
+    },
+    "tur_manisa": {
+      "name": "Manisa",
+      "shortName": "Manisa",
+      "logo": "",
+      "city": "Manisa",
+      "league": "Turkish First Division"
+    },
+    "tur_keciorengucu": {
+      "name": "Keçiören",
+      "shortName": "Keçiören",
+      "logo": "",
+      "city": "Ankara",
+      "league": "Turkish First Division"
+    },
+    "tur_pendikspor": {
+      "name": "Pendik",
+      "shortName": "Pendik",
+      "logo": "",
+      "city": "Istanbul",
+      "league": "Turkish First Division"
+    },
+    "tur_umraniyespor": {
+      "name": "Ümraniye",
+      "shortName": "Ümraniye",
+      "logo": "",
+      "city": "Istanbul",
+      "league": "Turkish First Division"
+    },
+    "tur_mardin_1969": {
+      "name": "Mardin",
+      "shortName": "Mardin",
+      "logo": "",
+      "city": "Mardin",
+      "league": "Turkish First Division"
+    },
+    "tur_sariyer": {
+      "name": "Sarıyer",
+      "shortName": "Sarıyer",
+      "logo": "",
+      "city": "Istanbul",
+      "league": "Turkish First Division"
+    },
+    "tur_batman_petrolspor": {
+      "name": "Batman",
+      "shortName": "Batman",
+      "logo": "",
+      "city": "Batman",
+      "league": "Turkish First Division"
+    },
+    "tur_esenler_erokspor": {
+      "name": "Esenler",
+      "shortName": "Esenler",
+      "logo": "",
+      "city": "Istanbul",
+      "league": "Turkish First Division"
+    },
+    "tur_vanspor": {
+      "name": "Van",
+      "shortName": "Van",
+      "logo": "",
+      "city": "Van",
+      "league": "Turkish First Division"
+    },
+    "tur_muglaspor": {
+      "name": "Muğla",
+      "shortName": "Muğla",
+      "logo": "",
+      "city": "Muğla",
+      "league": "Turkish First Division"
+    },
+    "tur_boluspor": {
+      "name": "Bolu",
+      "shortName": "Bolu",
+      "logo": "",
+      "city": "Bolu",
+      "league": "Turkish First Division"
+    },
+    "sco_aberdeen": {
+      "name": "Aberdeen",
+      "shortName": "Aberdeen",
+      "logo": "",
+      "city": "Aberdeen",
+      "league": "Scottish Prem"
+    },
+    "sco_celtic": {
+      "name": "Glasgow Greens",
+      "shortName": "Glasgow Greens",
+      "logo": "",
+      "city": "Glasgow",
+      "league": "Scottish Prem"
+    },
+    "sco_dundee": {
+      "name": "Dundee",
+      "shortName": "Dundee",
+      "logo": "",
+      "city": "Dundee",
+      "league": "Scottish Prem"
+    },
+    "sco_dundee_united": {
+      "name": "Dundee East",
+      "shortName": "Dundee East",
+      "logo": "",
+      "city": "Dundee",
+      "league": "Scottish Prem"
+    },
+    "sco_falkirk": {
+      "name": "Falkirk",
+      "shortName": "Falkirk",
+      "logo": "",
+      "city": "Falkirk",
+      "league": "Scottish Prem"
+    },
+    "sco_hearts": {
+      "name": "Edinburgh",
+      "shortName": "Edinburgh",
+      "logo": "",
+      "city": "Edinburgh",
+      "league": "Scottish Prem"
+    },
+    "sco_hibernian": {
+      "name": "Leith",
+      "shortName": "Leith",
+      "logo": "",
+      "city": "Edinburgh",
+      "league": "Scottish Prem"
+    },
+    "sco_kilmarnock": {
+      "name": "Kilmarnock",
+      "shortName": "Kilmarnock",
+      "logo": "",
+      "city": "Kilmarnock",
+      "league": "Scottish Prem"
+    },
+    "sco_motherwell": {
+      "name": "Motherwell",
+      "shortName": "Motherwell",
+      "logo": "",
+      "city": "Motherwell",
+      "league": "Scottish Prem"
+    },
+    "sco_rangers": {
+      "name": "Glasgow Blues",
+      "shortName": "Glasgow Blues",
+      "logo": "",
+      "city": "Glasgow",
+      "league": "Scottish Prem"
+    },
+    "sco_st_johnstone": {
+      "name": "Perth",
+      "shortName": "Perth",
+      "logo": "",
+      "city": "Perth",
+      "league": "Scottish Prem"
+    },
+    "sco_st_mirren": {
+      "name": "Paisley",
+      "shortName": "Paisley",
+      "logo": "",
+      "city": "Paisley",
+      "league": "Scottish Prem"
+    },
+    "sco_arbroath": {
+      "name": "Arbroath",
+      "shortName": "Arbroath",
+      "logo": "",
+      "city": "Arbroath",
+      "league": "Scottish Champ"
+    },
+    "sco_ayr_united": {
+      "name": "Ayr",
+      "shortName": "Ayr",
+      "logo": "",
+      "city": "Ayr",
+      "league": "Scottish Champ"
+    },
+    "sco_dunfermline": {
+      "name": "Dunfermline",
+      "shortName": "Dunfermline",
+      "logo": "",
+      "city": "Dunfermline",
+      "league": "Scottish Champ"
+    },
+    "sco_morton": {
+      "name": "Greenock",
+      "shortName": "Greenock",
+      "logo": "",
+      "city": "Greenock",
+      "league": "Scottish Champ"
+    },
+    "sco_inverness_ct": {
+      "name": "Inverness",
+      "shortName": "Inverness",
+      "logo": "",
+      "city": "Inverness",
+      "league": "Scottish Champ"
+    },
+    "sco_livingston": {
+      "name": "Livingston",
+      "shortName": "Livingston",
+      "logo": "",
+      "city": "Livingston",
+      "league": "Scottish Champ"
+    },
+    "sco_partick_thistle": {
+      "name": "Maryhill",
+      "shortName": "Maryhill",
+      "logo": "",
+      "city": "Glasgow",
+      "league": "Scottish Champ"
+    },
+    "sco_queens_park": {
+      "name": "Glasgow South",
+      "shortName": "Glasgow South",
+      "logo": "",
+      "city": "Glasgow",
+      "league": "Scottish Champ"
+    },
+    "sco_raith_rovers": {
+      "name": "Kirkcaldy",
+      "shortName": "Kirkcaldy",
+      "logo": "",
+      "city": "Kirkcaldy",
+      "league": "Scottish Champ"
+    },
+    "sco_stenhousemuir": {
+      "name": "Stenhousemuir",
+      "shortName": "Stenhousemuir",
+      "logo": "",
+      "city": "Larbert",
+      "league": "Scottish Champ"
+    },
+    "aut_salzburg": {
+      "name": "Salzburg",
+      "shortName": "Salzburg",
+      "logo": "",
+      "city": "Salzburg",
+      "league": "Austrian Liga"
+    },
+    "aut_sturm_graz": {
+      "name": "Graz",
+      "shortName": "Graz",
+      "logo": "",
+      "city": "Graz",
+      "league": "Austrian Liga"
+    },
+    "aut_lask": {
+      "name": "Linz",
+      "shortName": "Linz",
+      "logo": "",
+      "city": "Linz",
+      "league": "Austrian Liga"
+    },
+    "aut_rapid_wien": {
+      "name": "Hütteldorf",
+      "shortName": "Hütteldorf",
+      "logo": "",
+      "city": "Vienna",
+      "league": "Austrian Liga"
+    },
+    "aut_austria_wien": {
+      "name": "Wien",
+      "shortName": "Wien",
+      "logo": "",
+      "city": "Vienna",
+      "league": "Austrian Liga"
+    },
+    "aut_wolfsberger_ac": {
+      "name": "Wolfsberg",
+      "shortName": "Wolfsberg",
+      "logo": "",
+      "city": "Wolfsberg",
+      "league": "Austrian Liga"
+    },
+    "aut_hartberg": {
+      "name": "Hartberg",
+      "shortName": "Hartberg",
+      "logo": "",
+      "city": "Hartberg",
+      "league": "Austrian Liga"
+    },
+    "aut_ried": {
+      "name": "Ried",
+      "shortName": "Ried",
+      "logo": "",
+      "city": "Ried im Innkreis",
+      "league": "Austrian Liga"
+    },
+    "aut_altach": {
+      "name": "Altach",
+      "shortName": "Altach",
+      "logo": "",
+      "city": "Altach",
+      "league": "Austrian Liga"
+    },
+    "aut_grazer_ak": {
+      "name": "Graz Rot",
+      "shortName": "Graz Rot",
+      "logo": "",
+      "city": "Graz",
+      "league": "Austrian Liga"
+    },
+    "aut_wsg_tirol": {
+      "name": "Tirol",
+      "shortName": "Tirol",
+      "logo": "",
+      "city": "Wattens",
+      "league": "Austrian Liga"
+    },
+    "aut_austria_lustenau": {
+      "name": "Lustenau",
+      "shortName": "Lustenau",
+      "logo": "",
+      "city": "Lustenau",
+      "league": "Austrian Liga"
+    },
+    "aut_blau_weiss_linz": {
+      "name": "Linz Donau",
+      "shortName": "Linz Donau",
+      "logo": "",
+      "city": "Linz",
+      "league": "Austrian Liga 2"
+    },
+    "aut_admira": {
+      "name": "Mödling",
+      "shortName": "Mödling",
+      "logo": "",
+      "city": "Mödling",
+      "league": "Austrian Liga 2"
+    },
+    "aut_st_polten": {
+      "name": "St. Pölten",
+      "shortName": "St. Pölten",
+      "logo": "",
+      "city": "St. Pölten",
+      "league": "Austrian Liga 2"
+    },
+    "aut_first_vienna": {
+      "name": "Döbling",
+      "shortName": "Döbling",
+      "logo": "",
+      "city": "Vienna",
+      "league": "Austrian Liga 2"
+    },
+    "aut_wacker_innsbruck": {
+      "name": "Innsbruck",
+      "shortName": "Innsbruck",
+      "logo": "",
+      "city": "Innsbruck",
+      "league": "Austrian Liga 2"
+    },
+    "aut_floridsdorfer_ac": {
+      "name": "Floridsdorf",
+      "shortName": "Floridsdorf",
+      "logo": "",
+      "city": "Vienna",
+      "league": "Austrian Liga 2"
+    },
+    "aut_austria_salzburg": {
+      "name": "Salzburg Violett",
+      "shortName": "Violett",
+      "logo": "",
+      "city": "Salzburg",
+      "league": "Austrian Liga 2"
+    },
+    "aut_amstetten": {
+      "name": "Amstetten",
+      "shortName": "Amstetten",
+      "logo": "",
+      "city": "Amstetten",
+      "league": "Austrian Liga 2"
+    },
+    "aut_bregenz": {
+      "name": "Bregenz",
+      "shortName": "Bregenz",
+      "logo": "",
+      "city": "Bregenz",
+      "league": "Austrian Liga 2"
+    },
+    "aut_kapfenberg": {
+      "name": "Kapfenberg",
+      "shortName": "Kapfenberg",
+      "logo": "",
+      "city": "Kapfenberg",
+      "league": "Austrian Liga 2"
+    },
+    "aut_hertha_wels": {
+      "name": "Wels",
+      "shortName": "Wels",
+      "logo": "",
+      "city": "Wels",
+      "league": "Austrian Liga 2"
+    },
+    "aut_voitsberg": {
+      "name": "Voitsberg",
+      "shortName": "Voitsberg",
+      "logo": "",
+      "city": "Voitsberg",
+      "league": "Austrian Liga 2"
+    },
+    "che_basel": {
+      "name": "Basel",
+      "shortName": "Basel",
+      "logo": "",
+      "city": "Basel",
+      "league": "Swiss Super Division"
+    },
+    "che_young_boys": {
+      "name": "Bern",
+      "shortName": "Bern",
+      "logo": "",
+      "city": "Bern",
+      "league": "Swiss Super Division"
+    },
+    "che_lugano": {
+      "name": "Lugano",
+      "shortName": "Lugano",
+      "logo": "",
+      "city": "Lugano",
+      "league": "Swiss Super Division"
+    },
+    "che_thun": {
+      "name": "Thun",
+      "shortName": "Thun",
+      "logo": "",
+      "city": "Thun",
+      "league": "Swiss Super Division"
+    },
+    "che_st_gallen": {
+      "name": "St. Gallen",
+      "shortName": "St. Gallen",
+      "logo": "",
+      "city": "St. Gallen",
+      "league": "Swiss Super Division"
+    },
+    "che_servette": {
+      "name": "Genève",
+      "shortName": "Genève",
+      "logo": "",
+      "city": "Geneva",
+      "league": "Swiss Super Division"
+    },
+    "che_zurich": {
+      "name": "Zürich",
+      "shortName": "Zürich",
+      "logo": "",
+      "city": "Zurich",
+      "league": "Swiss Super Division"
+    },
+    "che_lucerne": {
+      "name": "Luzern",
+      "shortName": "Luzern",
+      "logo": "",
+      "city": "Lucerne",
+      "league": "Swiss Super Division"
+    },
+    "che_lausanne": {
+      "name": "Lausanne",
+      "shortName": "Lausanne",
+      "logo": "",
+      "city": "Lausanne",
+      "league": "Swiss Super Division"
+    },
+    "che_grasshoppers": {
+      "name": "Zürich Blau",
+      "shortName": "Zürich Blau",
+      "logo": "",
+      "city": "Zurich",
+      "league": "Swiss Super Division"
+    },
+    "che_sion": {
+      "name": "Sion",
+      "shortName": "Sion",
+      "logo": "",
+      "city": "Sion",
+      "league": "Swiss Super Division"
+    },
+    "che_vaduz": {
+      "name": "Vaduz",
+      "shortName": "Vaduz",
+      "logo": "",
+      "city": "Vaduz",
+      "league": "Swiss Super Division"
+    },
+    "che_winterthur": {
+      "name": "Winterthur",
+      "shortName": "Winterthur",
+      "logo": "",
+      "city": "Winterthur",
+      "league": "Swiss Challenge Division"
+    },
+    "che_aarau": {
+      "name": "Aarau",
+      "shortName": "Aarau",
+      "logo": "",
+      "city": "Aarau",
+      "league": "Swiss Challenge Division"
+    },
+    "che_yverdon": {
+      "name": "Yverdon",
+      "shortName": "Yverdon",
+      "logo": "",
+      "city": "Yverdon-les-Bains",
+      "league": "Swiss Challenge Division"
+    },
+    "che_xamax": {
+      "name": "Neuchâtel",
+      "shortName": "Neuchâtel",
+      "logo": "",
+      "city": "Neuchâtel",
+      "league": "Swiss Challenge Division"
+    },
+    "che_stade_lausanne_ouchy": {
+      "name": "Ouchy",
+      "shortName": "Ouchy",
+      "logo": "",
+      "city": "Lausanne",
+      "league": "Swiss Challenge Division"
+    },
+    "che_wil": {
+      "name": "Wil",
+      "shortName": "Wil",
+      "logo": "",
+      "city": "Wil",
+      "league": "Swiss Challenge Division"
+    },
+    "che_etoile_carouge": {
+      "name": "Carouge",
+      "shortName": "Carouge",
+      "logo": "",
+      "city": "Carouge",
+      "league": "Swiss Challenge Division"
+    },
+    "che_rapperswil_jona": {
+      "name": "Rapperswil",
+      "shortName": "Rapperswil",
+      "logo": "",
+      "city": "Rapperswil-Jona",
+      "league": "Swiss Challenge Division"
+    },
+    "che_kriens": {
+      "name": "Kriens",
+      "shortName": "Kriens",
+      "logo": "",
+      "city": "Kriens",
+      "league": "Swiss Challenge Division"
+    },
+    "che_stade_nyonnais": {
+      "name": "Nyon",
+      "shortName": "Nyon",
+      "logo": "",
+      "city": "Nyon",
+      "league": "Swiss Challenge Division"
+    },
+    "dnk_midtjylland": {
+      "name": "Midtjylland",
+      "shortName": "Midtjylland",
+      "logo": "",
+      "city": "Herning",
+      "league": "Danish Super Division"
+    },
+    "dnk_copenhagen": {
+      "name": "Copenhagen",
+      "shortName": "Copenhagen",
+      "logo": "",
+      "city": "Copenhagen",
+      "league": "Danish Super Division"
+    },
+    "dnk_agf": {
+      "name": "Aarhus",
+      "shortName": "Aarhus",
+      "logo": "",
+      "city": "Aarhus",
+      "league": "Danish Super Division"
+    },
+    "dnk_brondby": {
+      "name": "Brøndby",
+      "shortName": "Brøndby",
+      "logo": "",
+      "city": "Brøndby",
+      "league": "Danish Super Division"
+    },
+    "dnk_nordsjaelland": {
+      "name": "Nordsjælland",
+      "shortName": "Nordsjælland",
+      "logo": "",
+      "city": "Farum",
+      "league": "Danish Super Division"
+    },
+    "dnk_viborg": {
+      "name": "Viborg",
+      "shortName": "Viborg",
+      "logo": "",
+      "city": "Viborg",
+      "league": "Danish Super Division"
+    },
+    "dnk_randers": {
+      "name": "Randers",
+      "shortName": "Randers",
+      "logo": "",
+      "city": "Randers",
+      "league": "Danish Super Division"
+    },
+    "dnk_silkeborg": {
+      "name": "Silkeborg",
+      "shortName": "Silkeborg",
+      "logo": "",
+      "city": "Silkeborg",
+      "league": "Danish Super Division"
+    },
+    "dnk_ob": {
+      "name": "Odense",
+      "shortName": "Odense",
+      "logo": "",
+      "city": "Odense",
+      "league": "Danish Super Division"
+    },
+    "dnk_sonderjyske": {
+      "name": "Sønderjylland",
+      "shortName": "Sønderjylland",
+      "logo": "",
+      "city": "Haderslev",
+      "league": "Danish Super Division"
+    },
+    "dnk_lyngby": {
+      "name": "Lyngby",
+      "shortName": "Lyngby",
+      "logo": "",
+      "city": "Lyngby",
+      "league": "Danish Super Division"
+    },
+    "dnk_horsens": {
+      "name": "Horsens",
+      "shortName": "Horsens",
+      "logo": "",
+      "city": "Horsens",
+      "league": "Danish Super Division"
+    },
+    "dnk_vejle": {
+      "name": "Vejle",
+      "shortName": "Vejle",
+      "logo": "",
+      "city": "Vejle",
+      "league": "Danish 1st Division"
+    },
+    "dnk_aab": {
+      "name": "Aalborg",
+      "shortName": "Aalborg",
+      "logo": "",
+      "city": "Aalborg",
+      "league": "Danish 1st Division"
+    },
+    "dnk_fredericia": {
+      "name": "Fredericia",
+      "shortName": "Fredericia",
+      "logo": "",
+      "city": "Fredericia",
+      "league": "Danish 1st Division"
+    },
+    "dnk_esbjerg": {
+      "name": "Esbjerg",
+      "shortName": "Esbjerg",
+      "logo": "",
+      "city": "Esbjerg",
+      "league": "Danish 1st Division"
+    },
+    "dnk_hvidovre": {
+      "name": "Hvidovre",
+      "shortName": "Hvidovre",
+      "logo": "",
+      "city": "Hvidovre",
+      "league": "Danish 1st Division"
+    },
+    "dnk_kolding": {
+      "name": "Kolding",
+      "shortName": "Kolding",
+      "logo": "",
+      "city": "Kolding",
+      "league": "Danish 1st Division"
+    },
+    "dnk_hobro": {
+      "name": "Hobro",
+      "shortName": "Hobro",
+      "logo": "",
+      "city": "Hobro",
+      "league": "Danish 1st Division"
+    },
+    "dnk_hb_koge": {
+      "name": "Køge",
+      "shortName": "Køge",
+      "logo": "",
+      "city": "Køge",
+      "league": "Danish 1st Division"
+    },
+    "dnk_vendsyssel": {
+      "name": "Vendsyssel",
+      "shortName": "Vendsyssel",
+      "logo": "",
+      "city": "Hjørring",
+      "league": "Danish 1st Division"
+    },
+    "dnk_hillerod": {
+      "name": "Hillerød",
+      "shortName": "Hillerød",
+      "logo": "",
+      "city": "Hillerød",
+      "league": "Danish 1st Division"
+    },
+    "dnk_ab": {
+      "name": "Gladsaxe",
+      "shortName": "Gladsaxe",
+      "logo": "",
+      "city": "Gladsaxe",
+      "league": "Danish 1st Division"
+    },
+    "dnk_aarhus_fremad": {
+      "name": "Fremad Aarhus",
+      "shortName": "Fremad Aarhus",
+      "logo": "",
+      "city": "Aarhus",
+      "league": "Danish 1st Division"
+    },
+    "nor_bodo_glimt": {
+      "name": "Bodø",
+      "shortName": "Bodø",
+      "logo": "",
+      "city": "Bodø",
+      "league": "Norsk Elite"
+    },
+    "nor_viking": {
+      "name": "Stavanger",
+      "shortName": "Stavanger",
+      "logo": "",
+      "city": "Stavanger",
+      "league": "Norsk Elite"
+    },
+    "nor_brann": {
+      "name": "Bergen",
+      "shortName": "Bergen",
+      "logo": "",
+      "city": "Bergen",
+      "league": "Norsk Elite"
+    },
+    "nor_molde": {
+      "name": "Molde",
+      "shortName": "Molde",
+      "logo": "",
+      "city": "Molde",
+      "league": "Norsk Elite"
+    },
+    "nor_rosenborg": {
+      "name": "Trondheim",
+      "shortName": "Trondheim",
+      "logo": "",
+      "city": "Trondheim",
+      "league": "Norsk Elite"
+    },
+    "nor_tromso": {
+      "name": "Tromsø",
+      "shortName": "Tromsø",
+      "logo": "",
+      "city": "Tromsø",
+      "league": "Norsk Elite"
+    },
+    "nor_valerenga": {
+      "name": "Oslo Øst",
+      "shortName": "Oslo Øst",
+      "logo": "",
+      "city": "Oslo",
+      "league": "Norsk Elite"
+    },
+    "nor_lillestrom": {
+      "name": "Lillestrøm",
+      "shortName": "Lillestrøm",
+      "logo": "",
+      "city": "Lillestrøm",
+      "league": "Norsk Elite"
+    },
+    "nor_fredrikstad": {
+      "name": "Fredrikstad",
+      "shortName": "Fredrikstad",
+      "logo": "",
+      "city": "Fredrikstad",
+      "league": "Norsk Elite"
+    },
+    "nor_sarpsborg": {
+      "name": "Sarpsborg",
+      "shortName": "Sarpsborg",
+      "logo": "",
+      "city": "Sarpsborg",
+      "league": "Norsk Elite"
+    },
+    "nor_sandefjord": {
+      "name": "Sandefjord",
+      "shortName": "Sandefjord",
+      "logo": "",
+      "city": "Sandefjord",
+      "league": "Norsk Elite"
+    },
+    "nor_hamkam": {
+      "name": "Hamar",
+      "shortName": "Hamar",
+      "logo": "",
+      "city": "Hamar",
+      "league": "Norsk Elite"
+    },
+    "nor_kfum_oslo": {
+      "name": "Oslo",
+      "shortName": "Oslo",
+      "logo": "",
+      "city": "Oslo",
+      "league": "Norsk Elite"
+    },
+    "nor_aalesund": {
+      "name": "Ålesund",
+      "shortName": "Ålesund",
+      "logo": "",
+      "city": "Ålesund",
+      "league": "Norsk Elite"
+    },
+    "nor_kristiansund": {
+      "name": "Kristiansund",
+      "shortName": "Kristiansund",
+      "logo": "",
+      "city": "Kristiansund",
+      "league": "Norsk Elite"
+    },
+    "nor_start": {
+      "name": "Kristiansand",
+      "shortName": "Kristiansand",
+      "logo": "",
+      "city": "Kristiansand",
+      "league": "Norsk Elite"
+    },
+    "nor_stromsgodset": {
+      "name": "Drammen",
+      "shortName": "Drammen",
+      "logo": "",
+      "city": "Drammen",
+      "league": "Norsk 1. Divisjon"
+    },
+    "nor_haugesund": {
+      "name": "Haugesund",
+      "shortName": "Haugesund",
+      "logo": "",
+      "city": "Haugesund",
+      "league": "Norsk 1. Divisjon"
+    },
+    "nor_odd": {
+      "name": "Skien",
+      "shortName": "Skien",
+      "logo": "",
+      "city": "Skien",
+      "league": "Norsk 1. Divisjon"
+    },
+    "nor_bryne": {
+      "name": "Bryne",
+      "shortName": "Bryne",
+      "logo": "",
+      "city": "Bryne",
+      "league": "Norsk 1. Divisjon"
+    },
+    "nor_stabaek": {
+      "name": "Stabæk",
+      "shortName": "Stabæk",
+      "logo": "",
+      "city": "Bærum",
+      "league": "Norsk 1. Divisjon"
+    },
+    "nor_kongsvinger": {
+      "name": "Kongsvinger",
+      "shortName": "Kongsvinger",
+      "logo": "",
+      "city": "Kongsvinger",
+      "league": "Norsk 1. Divisjon"
+    },
+    "nor_lyn": {
+      "name": "Oslo Vest",
+      "shortName": "Oslo Vest",
+      "logo": "",
+      "city": "Oslo",
+      "league": "Norsk 1. Divisjon"
+    },
+    "nor_sogndal": {
+      "name": "Sogndal",
+      "shortName": "Sogndal",
+      "logo": "",
+      "city": "Sogndal",
+      "league": "Norsk 1. Divisjon"
+    },
+    "nor_ranheim": {
+      "name": "Ranheim",
+      "shortName": "Ranheim",
+      "logo": "",
+      "city": "Trondheim",
+      "league": "Norsk 1. Divisjon"
+    },
+    "nor_moss": {
+      "name": "Moss",
+      "shortName": "Moss",
+      "logo": "",
+      "city": "Moss",
+      "league": "Norsk 1. Divisjon"
+    },
+    "nor_hodd": {
+      "name": "Ulsteinvik",
+      "shortName": "Ulsteinvik",
+      "logo": "",
+      "city": "Ulsteinvik",
+      "league": "Norsk 1. Divisjon"
+    },
+    "nor_egersund": {
+      "name": "Egersund",
+      "shortName": "Egersund",
+      "logo": "",
+      "city": "Egersund",
+      "league": "Norsk 1. Divisjon"
+    },
+    "nor_asane": {
+      "name": "Åsane",
+      "shortName": "Åsane",
+      "logo": "",
+      "city": "Bergen",
+      "league": "Norsk 1. Divisjon"
+    },
+    "nor_raufoss": {
+      "name": "Raufoss",
+      "shortName": "Raufoss",
+      "logo": "",
+      "city": "Raufoss",
+      "league": "Norsk 1. Divisjon"
+    },
+    "nor_sandnes_ulf": {
+      "name": "Sandnes",
+      "shortName": "Sandnes",
+      "logo": "",
+      "city": "Sandnes",
+      "league": "Norsk 1. Divisjon"
+    },
+    "nor_strommen": {
+      "name": "Strømmen",
+      "shortName": "Strømmen",
+      "logo": "",
+      "city": "Lillestrøm",
+      "league": "Norsk 1. Divisjon"
+    },
+    "swe_malmo_ff": {
+      "name": "Malmö",
+      "shortName": "Malmö",
+      "logo": "",
+      "city": "Malmö",
+      "league": "Svenska Ligan"
+    },
+    "swe_hammarby": {
+      "name": "Södermalm",
+      "shortName": "Södermalm",
+      "logo": "",
+      "city": "Stockholm",
+      "league": "Svenska Ligan"
+    },
+    "swe_djurgarden": {
+      "name": "Östermalm",
+      "shortName": "Östermalm",
+      "logo": "",
+      "city": "Stockholm",
+      "league": "Svenska Ligan"
+    },
+    "swe_aik": {
+      "name": "Solna",
+      "shortName": "Solna",
+      "logo": "",
+      "city": "Solna",
+      "league": "Svenska Ligan"
+    },
+    "swe_hacken": {
+      "name": "Hisingen",
+      "shortName": "Hisingen",
+      "logo": "",
+      "city": "Gothenburg",
+      "league": "Svenska Ligan"
+    },
+    "swe_elfsborg": {
+      "name": "Borås",
+      "shortName": "Borås",
+      "logo": "",
+      "city": "Borås",
+      "league": "Svenska Ligan"
+    },
+    "swe_mjallby": {
+      "name": "Mjällby",
+      "shortName": "Mjällby",
+      "logo": "",
+      "city": "Hällevik",
+      "league": "Svenska Ligan"
+    },
+    "swe_ifk_goteborg": {
+      "name": "Göteborg",
+      "shortName": "Göteborg",
+      "logo": "",
+      "city": "Gothenburg",
+      "league": "Svenska Ligan"
+    },
+    "swe_sirius": {
+      "name": "Uppsala",
+      "shortName": "Uppsala",
+      "logo": "",
+      "city": "Uppsala",
+      "league": "Svenska Ligan"
+    },
+    "swe_gais": {
+      "name": "Göteborg Grön",
+      "shortName": "Göteborg Grön",
+      "logo": "",
+      "city": "Gothenburg",
+      "league": "Svenska Ligan"
+    },
+    "swe_brommapojkarna": {
+      "name": "Bromma",
+      "shortName": "Bromma",
+      "logo": "",
+      "city": "Stockholm",
+      "league": "Svenska Ligan"
+    },
+    "swe_kalmar": {
+      "name": "Kalmar",
+      "shortName": "Kalmar",
+      "logo": "",
+      "city": "Kalmar",
+      "league": "Svenska Ligan"
+    },
+    "swe_halmstad": {
+      "name": "Halmstad",
+      "shortName": "Halmstad",
+      "logo": "",
+      "city": "Halmstad",
+      "league": "Svenska Ligan"
+    },
+    "swe_degerfors": {
+      "name": "Degerfors",
+      "shortName": "Degerfors",
+      "logo": "",
+      "city": "Degerfors",
+      "league": "Svenska Ligan"
+    },
+    "swe_vasteras": {
+      "name": "Västerås",
+      "shortName": "Västerås",
+      "logo": "",
+      "city": "Västerås",
+      "league": "Svenska Ligan"
+    },
+    "swe_orgryte": {
+      "name": "Örgryte",
+      "shortName": "Örgryte",
+      "logo": "",
+      "city": "Gothenburg",
+      "league": "Svenska Ligan"
+    },
+    "swe_norrkoping": {
+      "name": "Norrköping",
+      "shortName": "Norrköping",
+      "logo": "",
+      "city": "Norrköping",
+      "league": "Svenska Ettan"
+    },
+    "swe_oster": {
+      "name": "Östra Växjö",
+      "shortName": "Östra",
+      "logo": "",
+      "city": "Växjö",
+      "league": "Svenska Ettan"
+    },
+    "swe_helsingborg": {
+      "name": "Helsingborg",
+      "shortName": "Helsingborg",
+      "logo": "",
+      "city": "Helsingborg",
+      "league": "Svenska Ettan"
+    },
+    "swe_varnamo": {
+      "name": "Värnamo",
+      "shortName": "Värnamo",
+      "logo": "",
+      "city": "Värnamo",
+      "league": "Svenska Ettan"
+    },
+    "swe_ostersund": {
+      "name": "Östersund",
+      "shortName": "Östersund",
+      "logo": "",
+      "city": "Östersund",
+      "league": "Svenska Ettan"
+    },
+    "swe_varberg": {
+      "name": "Varberg",
+      "shortName": "Varberg",
+      "logo": "",
+      "city": "Varberg",
+      "league": "Svenska Ettan"
+    },
+    "swe_falkenberg": {
+      "name": "Falkenberg",
+      "shortName": "Falkenberg",
+      "logo": "",
+      "city": "Falkenberg",
+      "league": "Svenska Ettan"
+    },
+    "swe_landskrona": {
+      "name": "Landskrona",
+      "shortName": "Landskrona",
+      "logo": "",
+      "city": "Landskrona",
+      "league": "Svenska Ettan"
+    },
+    "swe_orebro": {
+      "name": "Örebro",
+      "shortName": "Örebro",
+      "logo": "",
+      "city": "Örebro",
+      "league": "Svenska Ettan"
+    },
+    "swe_sundsvall": {
+      "name": "Sundsvall",
+      "shortName": "Sundsvall",
+      "logo": "",
+      "city": "Sundsvall",
+      "league": "Svenska Ettan"
+    },
+    "swe_brage": {
+      "name": "Borlänge",
+      "shortName": "Borlänge",
+      "logo": "",
+      "city": "Borlänge",
+      "league": "Svenska Ettan"
+    },
+    "swe_sandviken": {
+      "name": "Sandviken",
+      "shortName": "Sandviken",
+      "logo": "",
+      "city": "Sandviken",
+      "league": "Svenska Ettan"
+    },
+    "swe_oddevold": {
+      "name": "Uddevalla",
+      "shortName": "Uddevalla",
+      "logo": "",
+      "city": "Uddevalla",
+      "league": "Svenska Ettan"
+    },
+    "swe_norrby": {
+      "name": "Norrby",
+      "shortName": "Norrby",
+      "logo": "",
+      "city": "Borås",
+      "league": "Svenska Ettan"
+    },
+    "swe_ljungskile": {
+      "name": "Ljungskile",
+      "shortName": "Ljungskile",
+      "logo": "",
+      "city": "Ljungskile",
+      "league": "Svenska Ettan"
+    },
+    "swe_nordic_united": {
+      "name": "Södertälje",
+      "shortName": "Södertälje",
+      "logo": "",
+      "city": "Södertälje",
+      "league": "Svenska Ettan"
+    },
+    "grc_olympiacos": {
+      "name": "Piraeus",
+      "shortName": "Piraeus",
+      "logo": "",
+      "city": "Piraeus",
+      "league": "Greek Super Division"
+    },
+    "grc_paok": {
+      "name": "Thessaloniki",
+      "shortName": "Thessaloniki",
+      "logo": "",
+      "city": "Thessaloniki",
+      "league": "Greek Super Division"
+    },
+    "grc_aek_athens": {
+      "name": "Athens",
+      "shortName": "Athens",
+      "logo": "",
+      "city": "Athens",
+      "league": "Greek Super Division"
+    },
+    "grc_panathinaikos": {
+      "name": "Athens Greens",
+      "shortName": "Athens Greens",
+      "logo": "",
+      "city": "Athens",
+      "league": "Greek Super Division"
+    },
+    "grc_aris": {
+      "name": "Salonica",
+      "shortName": "Salonica",
+      "logo": "",
+      "city": "Thessaloniki",
+      "league": "Greek Super Division"
+    },
+    "grc_ofi": {
+      "name": "Heraklion",
+      "shortName": "Heraklion",
+      "logo": "",
+      "city": "Heraklion",
+      "league": "Greek Super Division"
+    },
+    "grc_levadiakos": {
+      "name": "Livadeia",
+      "shortName": "Livadeia",
+      "logo": "",
+      "city": "Livadeia",
+      "league": "Greek Super Division"
+    },
+    "grc_asteras_tripolis": {
+      "name": "Tripoli",
+      "shortName": "Tripoli",
+      "logo": "",
+      "city": "Tripoli",
+      "league": "Greek Super Division"
+    },
+    "grc_atromitos": {
+      "name": "Peristeri",
+      "shortName": "Peristeri",
+      "logo": "",
+      "city": "Athens",
+      "league": "Greek Super Division"
+    },
+    "grc_panetolikos": {
+      "name": "Agrinio",
+      "shortName": "Agrinio",
+      "logo": "",
+      "city": "Agrinio",
+      "league": "Greek Super Division"
+    },
+    "grc_volos": {
+      "name": "Volos",
+      "shortName": "Volos",
+      "logo": "",
+      "city": "Volos",
+      "league": "Greek Super Division"
+    },
+    "grc_kifisia": {
+      "name": "Kifisia",
+      "shortName": "Kifisia",
+      "logo": "",
+      "city": "Athens",
+      "league": "Greek Super Division"
+    },
+    "grc_iraklis": {
+      "name": "Thessaloniki Blues",
+      "shortName": "Thess. Blues",
+      "logo": "",
+      "city": "Thessaloniki",
+      "league": "Greek Super Division"
+    },
+    "grc_kalamata": {
+      "name": "Kalamata",
+      "shortName": "Kalamata",
+      "logo": "",
+      "city": "Kalamata",
+      "league": "Greek Super Division"
+    },
+    "pol_lech_poznan": {
+      "name": "Poznań",
+      "shortName": "Poznań",
+      "logo": "",
+      "city": "Poznań",
+      "league": "Polish Ekstra Liga"
+    },
+    "pol_legia_warszawa": {
+      "name": "Warszawa",
+      "shortName": "Warszawa",
+      "logo": "",
+      "city": "Warsaw",
+      "league": "Polish Ekstra Liga"
+    },
+    "pol_rakow": {
+      "name": "Częstochowa",
+      "shortName": "Częstochowa",
+      "logo": "",
+      "city": "Częstochowa",
+      "league": "Polish Ekstra Liga"
+    },
+    "pol_jagiellonia": {
+      "name": "Białystok",
+      "shortName": "Białystok",
+      "logo": "",
+      "city": "Białystok",
+      "league": "Polish Ekstra Liga"
+    },
+    "pol_pogon_szczecin": {
+      "name": "Szczecin",
+      "shortName": "Szczecin",
+      "logo": "",
+      "city": "Szczecin",
+      "league": "Polish Ekstra Liga"
+    },
+    "pol_widzew_lodz": {
+      "name": "Łódź Wschód",
+      "shortName": "Łódź Wschód",
+      "logo": "",
+      "city": "Łódź",
+      "league": "Polish Ekstra Liga"
+    },
+    "pol_gornik_zabrze": {
+      "name": "Zabrze",
+      "shortName": "Zabrze",
+      "logo": "",
+      "city": "Zabrze",
+      "league": "Polish Ekstra Liga"
+    },
+    "pol_wisla_krakow": {
+      "name": "Kraków",
+      "shortName": "Kraków",
+      "logo": "",
+      "city": "Kraków",
+      "league": "Polish Ekstra Liga"
+    },
+    "pol_cracovia": {
+      "name": "Kraków Błonia",
+      "shortName": "Błonia",
+      "logo": "",
+      "city": "Kraków",
+      "league": "Polish Ekstra Liga"
+    },
+    "pol_piast_gliwice": {
+      "name": "Gliwice",
+      "shortName": "Gliwice",
+      "logo": "",
+      "city": "Gliwice",
+      "league": "Polish Ekstra Liga"
+    },
+    "pol_wieczysta_krakow": {
+      "name": "Wieczysta",
+      "shortName": "Wieczysta",
+      "logo": "",
+      "city": "Kraków",
+      "league": "Polish Ekstra Liga"
+    },
+    "pol_gks_katowice": {
+      "name": "Katowice",
+      "shortName": "Katowice",
+      "logo": "",
+      "city": "Katowice",
+      "league": "Polish Ekstra Liga"
+    },
+    "pol_slask_wroclaw": {
+      "name": "Wrocław",
+      "shortName": "Wrocław",
+      "logo": "",
+      "city": "Wrocław",
+      "league": "Polish Ekstra Liga"
+    },
+    "pol_zaglebie_lubin": {
+      "name": "Lubin",
+      "shortName": "Lubin",
+      "logo": "",
+      "city": "Lubin",
+      "league": "Polish Ekstra Liga"
+    },
+    "pol_motor_lublin": {
+      "name": "Lublin",
+      "shortName": "Lublin",
+      "logo": "",
+      "city": "Lublin",
+      "league": "Polish Ekstra Liga"
+    },
+    "pol_radomiak": {
+      "name": "Radom",
+      "shortName": "Radom",
+      "logo": "",
+      "city": "Radom",
+      "league": "Polish Ekstra Liga"
+    },
+    "pol_korona_kielce": {
+      "name": "Kielce",
+      "shortName": "Kielce",
+      "logo": "",
+      "city": "Kielce",
+      "league": "Polish Ekstra Liga"
+    },
+    "pol_wisla_plock": {
+      "name": "Płock",
+      "shortName": "Płock",
+      "logo": "",
+      "city": "Płock",
+      "league": "Polish Ekstra Liga"
+    },
+    "pol_lechia_gdansk": {
+      "name": "Gdańsk",
+      "shortName": "Gdańsk",
+      "logo": "",
+      "city": "Gdańsk",
+      "league": "Polish First Division"
+    },
+    "pol_termalica": {
+      "name": "Nieciecza",
+      "shortName": "Nieciecza",
+      "logo": "",
+      "city": "Nieciecza",
+      "league": "Polish First Division"
+    },
+    "pol_arka_gdynia": {
+      "name": "Gdynia",
+      "shortName": "Gdynia",
+      "logo": "",
+      "city": "Gdynia",
+      "league": "Polish First Division"
+    },
+    "pol_lks_lodz": {
+      "name": "Łódź",
+      "shortName": "Łódź",
+      "logo": "",
+      "city": "Łódź",
+      "league": "Polish First Division"
+    },
+    "pol_ruch_chorzow": {
+      "name": "Chorzów",
+      "shortName": "Chorzów",
+      "logo": "",
+      "city": "Chorzów",
+      "league": "Polish First Division"
+    },
+    "pol_miedz_legnica": {
+      "name": "Legnica",
+      "shortName": "Legnica",
+      "logo": "",
+      "city": "Legnica",
+      "league": "Polish First Division"
+    },
+    "pol_stal_mielec": {
+      "name": "Mielec",
+      "shortName": "Mielec",
+      "logo": "",
+      "city": "Mielec",
+      "league": "Polish First Division"
+    },
+    "pol_polonia_warszawa": {
+      "name": "Muranów",
+      "shortName": "Muranów",
+      "logo": "",
+      "city": "Warsaw",
+      "league": "Polish First Division"
+    },
+    "pol_puszcza": {
+      "name": "Niepołomice",
+      "shortName": "Niepołomice",
+      "logo": "",
+      "city": "Niepołomice",
+      "league": "Polish First Division"
+    },
+    "pol_odra_opole": {
+      "name": "Opole",
+      "shortName": "Opole",
+      "logo": "",
+      "city": "Opole",
+      "league": "Polish First Division"
+    },
+    "pol_stal_rzeszow": {
+      "name": "Rzeszów",
+      "shortName": "Rzeszów",
+      "logo": "",
+      "city": "Rzeszów",
+      "league": "Polish First Division"
+    },
+    "pol_pogon_grodzisk": {
+      "name": "Grodzisk",
+      "shortName": "Grodzisk",
+      "logo": "",
+      "city": "Grodzisk Mazowiecki",
+      "league": "Polish First Division"
+    },
+    "pol_chrobry_glogow": {
+      "name": "Głogów",
+      "shortName": "Głogów",
+      "logo": "",
+      "city": "Głogów",
+      "league": "Polish First Division"
+    },
+    "pol_polonia_bytom": {
+      "name": "Bytom",
+      "shortName": "Bytom",
+      "logo": "",
+      "city": "Bytom",
+      "league": "Polish First Division"
+    },
+    "pol_warta_poznan": {
+      "name": "Warta",
+      "shortName": "Warta",
+      "logo": "",
+      "city": "Poznań",
+      "league": "Polish First Division"
+    },
+    "pol_podbeskidzie": {
+      "name": "Bielsko-Biała",
+      "shortName": "Bielsko-Biała",
+      "logo": "",
+      "city": "Bielsko-Biała",
+      "league": "Polish First Division"
+    },
+    "pol_pogon_siedlce": {
+      "name": "Siedlce",
+      "shortName": "Siedlce",
+      "logo": "",
+      "city": "Siedlce",
+      "league": "Polish First Division"
+    },
+    "pol_unia_skierniewice": {
+      "name": "Skierniewice",
+      "shortName": "Skierniewice",
+      "logo": "",
+      "city": "Skierniewice",
+      "league": "Polish First Division"
+    },
+    "cze_slavia_praha": {
+      "name": "Praha Východ",
+      "shortName": "Praha Východ",
+      "logo": "",
+      "city": "Prague",
+      "league": "Czech First Division"
+    },
+    "cze_sparta_praha": {
+      "name": "Praha",
+      "shortName": "Praha",
+      "logo": "",
+      "city": "Prague",
+      "league": "Czech First Division"
+    },
+    "cze_viktoria_plzen": {
+      "name": "Plzeň",
+      "shortName": "Plzeň",
+      "logo": "",
+      "city": "Plzeň",
+      "league": "Czech First Division"
+    },
+    "cze_banik_ostrava": {
+      "name": "Ostrava",
+      "shortName": "Ostrava",
+      "logo": "",
+      "city": "Ostrava",
+      "league": "Czech First Division"
+    },
+    "cze_jablonec": {
+      "name": "Jablonec",
+      "shortName": "Jablonec",
+      "logo": "",
+      "city": "Jablonec nad Nisou",
+      "league": "Czech First Division"
+    },
+    "cze_slovan_liberec": {
+      "name": "Liberec",
+      "shortName": "Liberec",
+      "logo": "",
+      "city": "Liberec",
+      "league": "Czech First Division"
+    },
+    "cze_sigma_olomouc": {
+      "name": "Olomouc",
+      "shortName": "Olomouc",
+      "logo": "",
+      "city": "Olomouc",
+      "league": "Czech First Division"
+    },
+    "cze_mlada_boleslav": {
+      "name": "Mladá Boleslav",
+      "shortName": "Mladá Boleslav",
+      "logo": "",
+      "city": "Mladá Boleslav",
+      "league": "Czech First Division"
+    },
+    "cze_hradec_kralove": {
+      "name": "Hradec Králové",
+      "shortName": "Hradec",
+      "logo": "",
+      "city": "Hradec Králové",
+      "league": "Czech First Division"
+    },
+    "cze_bohemians": {
+      "name": "Vršovice",
+      "shortName": "Vršovice",
+      "logo": "",
+      "city": "Prague",
+      "league": "Czech First Division"
+    },
+    "cze_teplice": {
+      "name": "Teplice",
+      "shortName": "Teplice",
+      "logo": "",
+      "city": "Teplice",
+      "league": "Czech First Division"
+    },
+    "cze_slovacko": {
+      "name": "Slovácko",
+      "shortName": "Slovácko",
+      "logo": "",
+      "city": "Uherské Hradiště",
+      "league": "Czech First Division"
+    },
+    "cze_pardubice": {
+      "name": "Pardubice",
+      "shortName": "Pardubice",
+      "logo": "",
+      "city": "Pardubice",
+      "league": "Czech First Division"
+    },
+    "cze_zlin": {
+      "name": "Zlín",
+      "shortName": "Zlín",
+      "logo": "",
+      "city": "Zlín",
+      "league": "Czech First Division"
+    },
+    "cze_zbrojovka_brno": {
+      "name": "Brno",
+      "shortName": "Brno",
+      "logo": "",
+      "city": "Brno",
+      "league": "Czech First Division"
+    },
+    "cze_artis_brno": {
+      "name": "Artus Brno",
+      "shortName": "Artus",
+      "logo": "",
+      "city": "Brno",
+      "league": "Czech First Division"
+    },
+    "cze_karvina": {
+      "name": "Karviná",
+      "shortName": "Karviná",
+      "logo": "",
+      "city": "Karviná",
+      "league": "Czech National Division"
+    },
+    "cze_dukla_praha": {
+      "name": "Dejvice",
+      "shortName": "Dejvice",
+      "logo": "",
+      "city": "Prague",
+      "league": "Czech National Division"
+    },
+    "cze_jihlava": {
+      "name": "Jihlava",
+      "shortName": "Jihlava",
+      "logo": "",
+      "city": "Jihlava",
+      "league": "Czech National Division"
+    },
+    "cze_usti": {
+      "name": "Ústí nad Labem",
+      "shortName": "Ústí",
+      "logo": "",
+      "city": "Ústí nad Labem",
+      "league": "Czech National Division"
+    },
+    "cze_pribram": {
+      "name": "Příbram",
+      "shortName": "Příbram",
+      "logo": "",
+      "city": "Příbram",
+      "league": "Czech National Division"
+    },
+    "cze_opava": {
+      "name": "Opava",
+      "shortName": "Opava",
+      "logo": "",
+      "city": "Opava",
+      "league": "Czech National Division"
+    },
+    "cze_vlasim": {
+      "name": "Vlašim",
+      "shortName": "Vlašim",
+      "logo": "",
+      "city": "Vlašim",
+      "league": "Czech National Division"
+    },
+    "cze_taborsko": {
+      "name": "Táborsko",
+      "shortName": "Táborsko",
+      "logo": "",
+      "city": "Tábor",
+      "league": "Czech National Division"
+    },
+    "cze_viktoria_zizkov": {
+      "name": "Žižkov",
+      "shortName": "Žižkov",
+      "logo": "",
+      "city": "Prague",
+      "league": "Czech National Division"
+    },
+    "cze_kladno": {
+      "name": "Kladno",
+      "shortName": "Kladno",
+      "logo": "",
+      "city": "Kladno",
+      "league": "Czech National Division"
+    },
+    "cze_trinec": {
+      "name": "Třinec",
+      "shortName": "Třinec",
+      "logo": "",
+      "city": "Třinec",
+      "league": "Czech National Division"
+    },
+    "cze_prostejov": {
+      "name": "Prostějov",
+      "shortName": "Prostějov",
+      "logo": "",
+      "city": "Prostějov",
+      "league": "Czech National Division"
+    },
+    "cze_ceska_lipa": {
+      "name": "Česká Lípa",
+      "shortName": "Česká Lípa",
+      "logo": "",
+      "city": "Česká Lípa",
+      "league": "Czech National Division"
+    },
+    "cze_kromeriz": {
+      "name": "Kroměříž",
+      "shortName": "Kroměříž",
+      "logo": "",
+      "city": "Kroměříž",
+      "league": "Czech National Division"
+    },
+    "hrv_dinamo_zagreb": {
+      "name": "Zagreb",
+      "shortName": "Zagreb",
+      "logo": "",
+      "city": "Zagreb",
+      "league": "Croatian Super Division"
+    },
+    "hrv_hajduk_split": {
+      "name": "Split",
+      "shortName": "Split",
+      "logo": "",
+      "city": "Split",
+      "league": "Croatian Super Division"
+    },
+    "hrv_rijeka": {
+      "name": "Rijeka",
+      "shortName": "Rijeka",
+      "logo": "",
+      "city": "Rijeka",
+      "league": "Croatian Super Division"
+    },
+    "hrv_osijek": {
+      "name": "Osijek",
+      "shortName": "Osijek",
+      "logo": "",
+      "city": "Osijek",
+      "league": "Croatian Super Division"
+    },
+    "hrv_varazdin": {
+      "name": "Varaždin",
+      "shortName": "Varaždin",
+      "logo": "",
+      "city": "Varaždin",
+      "league": "Croatian Super Division"
+    },
+    "hrv_lokomotiva": {
+      "name": "Zagreb Jug",
+      "shortName": "Zagreb Jug",
+      "logo": "",
+      "city": "Zagreb",
+      "league": "Croatian Super Division"
+    },
+    "hrv_istra_1961": {
+      "name": "Pula",
+      "shortName": "Pula",
+      "logo": "",
+      "city": "Pula",
+      "league": "Croatian Super Division"
+    },
+    "hrv_gorica": {
+      "name": "Velika Gorica",
+      "shortName": "Gorica",
+      "logo": "",
+      "city": "Velika Gorica",
+      "league": "Croatian Super Division"
+    },
+    "hrv_slaven_belupo": {
+      "name": "Koprivnica",
+      "shortName": "Koprivnica",
+      "logo": "",
+      "city": "Koprivnica",
+      "league": "Croatian Super Division"
+    },
+    "hrv_rudes": {
+      "name": "Rudeš",
+      "shortName": "Rudeš",
+      "logo": "",
+      "city": "Zagreb",
+      "league": "Croatian Super Division"
+    },
+    "hrv_vukovar_1991": {
+      "name": "Vukovar",
+      "shortName": "Vukovar",
+      "logo": "",
+      "city": "Vukovar",
+      "league": "Croatian First Division"
+    },
+    "hrv_cibalia": {
+      "name": "Vinkovci",
+      "shortName": "Vinkovci",
+      "logo": "",
+      "city": "Vinkovci",
+      "league": "Croatian First Division"
+    },
+    "hrv_croatia_zmijavci": {
+      "name": "Zmijavci",
+      "shortName": "Zmijavci",
+      "logo": "",
+      "city": "Zmijavci",
+      "league": "Croatian First Division"
+    },
+    "hrv_orijent": {
+      "name": "Orient Rijeka",
+      "shortName": "Orient",
+      "logo": "",
+      "city": "Rijeka",
+      "league": "Croatian First Division"
+    },
+    "hrv_bsk_bijelo_brdo": {
+      "name": "Bijelo Brdo",
+      "shortName": "Bijelo Brdo",
+      "logo": "",
+      "city": "Bijelo Brdo",
+      "league": "Croatian First Division"
+    },
+    "hrv_sesvete": {
+      "name": "Sesvete",
+      "shortName": "Sesvete",
+      "logo": "",
+      "city": "Zagreb",
+      "league": "Croatian First Division"
+    },
+    "hrv_segesta": {
+      "name": "Sisak",
+      "shortName": "Sisak",
+      "logo": "",
+      "city": "Sisak",
+      "league": "Croatian First Division"
+    },
+    "hrv_karlovac_1919": {
+      "name": "Karlovac",
+      "shortName": "Karlovac",
+      "logo": "",
+      "city": "Karlovac",
+      "league": "Croatian First Division"
+    },
+    "hrv_opatija": {
+      "name": "Opatija",
+      "shortName": "Opatija",
+      "logo": "",
+      "city": "Opatija",
+      "league": "Croatian First Division"
+    },
+    "hrv_dubrava": {
+      "name": "Dubrava",
+      "shortName": "Dubrava",
+      "logo": "",
+      "city": "Zagreb",
+      "league": "Croatian First Division"
+    },
+    "hrv_jadran_luka_ploce": {
+      "name": "Ploče",
+      "shortName": "Ploče",
+      "logo": "",
+      "city": "Ploče",
+      "league": "Croatian First Division"
+    },
+    "hrv_dugopolje": {
+      "name": "Dugopolje",
+      "shortName": "Dugopolje",
+      "logo": "",
+      "city": "Dugopolje",
+      "league": "Croatian First Division"
+    },
+    "hrv_kustosija": {
+      "name": "Kustošija",
+      "shortName": "Kustošija",
+      "logo": "",
+      "city": "Zagreb",
+      "league": "Croatian First Division"
+    },
+    "hrv_mladost_zdralovi": {
+      "name": "Ždralovi",
+      "shortName": "Ždralovi",
+      "logo": "",
+      "city": "Ždralovi",
+      "league": "Croatian First Division"
+    },
+    "hrv_hrvace": {
+      "name": "Hrvace",
+      "shortName": "Hrvace",
+      "logo": "",
+      "city": "Hrvace",
+      "league": "Croatian First Division"
+    },
+    "srb_crvena_zvezda": {
+      "name": "Belgrade Reds",
+      "shortName": "Belgrade Reds",
+      "logo": "",
+      "city": "Belgrade",
+      "league": "Serbian Super Division"
+    },
+    "srb_partizan": {
+      "name": "Belgrade Blacks",
+      "shortName": "Blacks",
+      "logo": "",
+      "city": "Belgrade",
+      "league": "Serbian Super Division"
+    },
+    "srb_vojvodina": {
+      "name": "Novi Sad",
+      "shortName": "Novi Sad",
+      "logo": "",
+      "city": "Novi Sad",
+      "league": "Serbian Super Division"
+    },
+    "srb_novi_pazar": {
+      "name": "Novi Pazar",
+      "shortName": "Novi Pazar",
+      "logo": "",
+      "city": "Novi Pazar",
+      "league": "Serbian Super Division"
+    },
+    "srb_zeleznicar_pancevo": {
+      "name": "Pančevo",
+      "shortName": "Pančevo",
+      "logo": "",
+      "city": "Pančevo",
+      "league": "Serbian Super Division"
+    },
+    "srb_cukaricki": {
+      "name": "Čukarica",
+      "shortName": "Čukarica",
+      "logo": "",
+      "city": "Belgrade",
+      "league": "Serbian Super Division"
+    },
+    "srb_imt": {
+      "name": "Novi Beograd",
+      "shortName": "Novi Beograd",
+      "logo": "",
+      "city": "Belgrade",
+      "league": "Serbian Super Division"
+    },
+    "srb_radnicki_1923": {
+      "name": "Kragujevac",
+      "shortName": "Kragujevac",
+      "logo": "",
+      "city": "Kragujevac",
+      "league": "Serbian Super Division"
+    },
+    "srb_ofk_beograd": {
+      "name": "Beograd",
+      "shortName": "Beograd",
+      "logo": "",
+      "city": "Belgrade",
+      "league": "Serbian Super Division"
+    },
+    "srb_radnicki_nis": {
+      "name": "Niš",
+      "shortName": "Niš",
+      "logo": "",
+      "city": "Niš",
+      "league": "Serbian Super Division"
+    },
+    "srb_radnik_surdulica": {
+      "name": "Surdulica",
+      "shortName": "Surdulica",
+      "logo": "",
+      "city": "Surdulica",
+      "league": "Serbian Super Division"
+    },
+    "srb_mladost_lucani": {
+      "name": "Lučani",
+      "shortName": "Lučani",
+      "logo": "",
+      "city": "Lučani",
+      "league": "Serbian Super Division"
+    },
+    "srb_macva_sabac": {
+      "name": "Šabac",
+      "shortName": "Šabac",
+      "logo": "",
+      "city": "Šabac",
+      "league": "Serbian Super Division"
+    },
+    "srb_zemun": {
+      "name": "Zemun",
+      "shortName": "Zemun",
+      "logo": "",
+      "city": "Belgrade",
+      "league": "Serbian Super Division"
+    },
+    "srb_tsc": {
+      "name": "Bačka Topola",
+      "shortName": "Bačka Topola",
+      "logo": "",
+      "city": "Bačka Topola",
+      "league": "Serbian First Division"
+    },
+    "srb_napredak_krusevac": {
+      "name": "Kruševac",
+      "shortName": "Kruševac",
+      "logo": "",
+      "city": "Kruševac",
+      "league": "Serbian First Division"
+    },
+    "srb_spartak_subotica": {
+      "name": "Subotica",
+      "shortName": "Subotica",
+      "logo": "",
+      "city": "Subotica",
+      "league": "Serbian First Division"
+    },
+    "srb_borac_cacak": {
+      "name": "Čačak",
+      "shortName": "Čačak",
+      "logo": "",
+      "city": "Čačak",
+      "league": "Serbian First Division"
+    },
+    "srb_javor_ivanjica": {
+      "name": "Ivanjica",
+      "shortName": "Ivanjica",
+      "logo": "",
+      "city": "Ivanjica",
+      "league": "Serbian First Division"
+    },
+    "srb_vozdovac": {
+      "name": "Voždovac",
+      "shortName": "Voždovac",
+      "logo": "",
+      "city": "Belgrade",
+      "league": "Serbian First Division"
+    },
+    "srb_dubocica": {
+      "name": "Leskovac",
+      "shortName": "Leskovac",
+      "logo": "",
+      "city": "Leskovac",
+      "league": "Serbian First Division"
+    },
+    "srb_metalac": {
+      "name": "Gornji Milanovac",
+      "shortName": "G. Milanovac",
+      "logo": "",
+      "city": "Gornji Milanovac",
+      "league": "Serbian First Division"
+    },
+    "srb_smederevo_1924": {
+      "name": "Smederevo",
+      "shortName": "Smederevo",
+      "logo": "",
+      "city": "Smederevo",
+      "league": "Serbian First Division"
+    },
+    "srb_vrsac": {
+      "name": "Vršac",
+      "shortName": "Vršac",
+      "logo": "",
+      "city": "Vršac",
+      "league": "Serbian First Division"
+    },
+    "srb_loznica": {
+      "name": "Loznica",
+      "shortName": "Loznica",
+      "logo": "",
+      "city": "Loznica",
+      "league": "Serbian First Division"
+    },
+    "srb_proleter_023": {
+      "name": "Zrenjanin",
+      "shortName": "Zrenjanin",
+      "logo": "",
+      "city": "Zrenjanin",
+      "league": "Serbian First Division"
+    },
+    "srb_jedinstvo_ub": {
+      "name": "Ub",
+      "shortName": "Ub",
+      "logo": "",
+      "city": "Ub",
+      "league": "Serbian First Division"
+    },
+    "srb_bor_1919": {
+      "name": "Bor",
+      "shortName": "Bor",
+      "logo": "",
+      "city": "Bor",
+      "league": "Serbian First Division"
+    },
+    "ukr_shakhtar_donetsk": {
+      "name": "Donetsk",
+      "shortName": "Donetsk",
+      "logo": "",
+      "city": "Donetsk",
+      "league": "Ukrainian Prem"
+    },
+    "ukr_dynamo_kyiv": {
+      "name": "Kyiv",
+      "shortName": "Kyiv",
+      "logo": "",
+      "city": "Kyiv",
+      "league": "Ukrainian Prem"
+    },
+    "ukr_polissya_zhytomyr": {
+      "name": "Zhytomyr",
+      "shortName": "Zhytomyr",
+      "logo": "",
+      "city": "Zhytomyr",
+      "league": "Ukrainian Prem"
+    },
+    "ukr_karpaty_lviv": {
+      "name": "Lviv",
+      "shortName": "Lviv",
+      "logo": "",
+      "city": "Lviv",
+      "league": "Ukrainian Prem"
+    },
+    "ukr_kharkiv": {
+      "name": "Kharkiv",
+      "shortName": "Kharkiv",
+      "logo": "",
+      "city": "Kharkiv",
+      "league": "Ukrainian Prem"
+    },
+    "ukr_lnz_cherkasy": {
+      "name": "Cherkasy",
+      "shortName": "Cherkasy",
+      "logo": "",
+      "city": "Cherkasy",
+      "league": "Ukrainian Prem"
+    },
+    "ukr_kryvbas": {
+      "name": "Kryvyi Rih",
+      "shortName": "Kryvyi Rih",
+      "logo": "",
+      "city": "Kryvyi Rih",
+      "league": "Ukrainian Prem"
+    },
+    "ukr_zorya_luhansk": {
+      "name": "Luhansk",
+      "shortName": "Luhansk",
+      "logo": "",
+      "city": "Luhansk",
+      "league": "Ukrainian Prem"
+    },
+    "ukr_kolos_kovalivka": {
+      "name": "Kovalivka",
+      "shortName": "Kovalivka",
+      "logo": "",
+      "city": "Kovalivka",
+      "league": "Ukrainian Prem"
+    },
+    "ukr_epitsentr": {
+      "name": "Kamianets-Podilskyi",
+      "shortName": "Kamianets",
+      "logo": "",
+      "city": "Kamianets-Podilskyi",
+      "league": "Ukrainian Prem"
+    },
+    "ukr_veres_rivne": {
+      "name": "Rivne",
+      "shortName": "Rivne",
+      "logo": "",
+      "city": "Rivne",
+      "league": "Ukrainian Prem"
+    },
+    "ukr_chornomorets_odesa": {
+      "name": "Odesa",
+      "shortName": "Odesa",
+      "logo": "",
+      "city": "Odesa",
+      "league": "Ukrainian Prem"
+    },
+    "ukr_bukovyna_chernivtsi": {
+      "name": "Chernivtsi",
+      "shortName": "Chernivtsi",
+      "logo": "",
+      "city": "Chernivtsi",
+      "league": "Ukrainian Prem"
+    },
+    "ukr_obolon_kyiv": {
+      "name": "Obolon",
+      "shortName": "Obolon",
+      "logo": "",
+      "city": "Kyiv",
+      "league": "Ukrainian Prem"
+    },
+    "ukr_livyi_bereh": {
+      "name": "Livyi Bereh",
+      "shortName": "Livyi Bereh",
+      "logo": "",
+      "city": "Kyiv",
+      "league": "Ukrainian Prem"
+    },
+    "ukr_kudrivka": {
+      "name": "Kudrivka",
+      "shortName": "Kudrivka",
+      "logo": "",
+      "city": "Kudrivka",
+      "league": "Ukrainian Prem"
+    },
+    "ukr_oleksandriya": {
+      "name": "Oleksandriya",
+      "shortName": "Oleksandriya",
+      "logo": "",
+      "city": "Oleksandriia",
+      "league": "Ukrainian First League"
+    },
+    "ukr_metalist_kharkiv": {
+      "name": "Metalurh Kharkiv",
+      "shortName": "Metalurh",
+      "logo": "",
+      "city": "Kharkiv",
+      "league": "Ukrainian First League"
+    },
+    "ukr_sc_poltava": {
+      "name": "Poltava",
+      "shortName": "Poltava",
+      "logo": "",
+      "city": "Poltava",
+      "league": "Ukrainian First League"
+    },
+    "ukr_viktoriya_sumy": {
+      "name": "Sumy",
+      "shortName": "Sumy",
+      "logo": "",
+      "city": "Sumy",
+      "league": "Ukrainian First League"
+    },
+    "ukr_feniks_mariupol": {
+      "name": "Mariupol",
+      "shortName": "Mariupol",
+      "logo": "",
+      "city": "Mariupol",
+      "league": "Ukrainian First League"
+    },
+    "ukr_ahrobiznes_volochysk": {
+      "name": "Volochysk",
+      "shortName": "Volochysk",
+      "logo": "",
+      "city": "Volochysk",
+      "league": "Ukrainian First League"
+    },
+    "ukr_inhulets_petrove": {
+      "name": "Petrove",
+      "shortName": "Petrove",
+      "logo": "",
+      "city": "Petrove",
+      "league": "Ukrainian First League"
+    },
+    "ukr_nyva_ternopil": {
+      "name": "Ternopil",
+      "shortName": "Ternopil",
+      "logo": "",
+      "city": "Ternopil",
+      "league": "Ukrainian First League"
+    },
+    "ukr_kulykiv_bilka": {
+      "name": "Kulykiv",
+      "shortName": "Kulykiv",
+      "logo": "",
+      "city": "Kulykiv",
+      "league": "Ukrainian First League"
+    },
+    "ukr_prykarpattia": {
+      "name": "Ivano-Frankivsk",
+      "shortName": "Frankivsk",
+      "logo": "",
+      "city": "Ivano-Frankivsk",
+      "league": "Ukrainian First League"
+    },
+    "ukr_ucsa_tarasivka": {
+      "name": "Tarasivka",
+      "shortName": "Tarasivka",
+      "logo": "",
+      "city": "Tarasivka",
+      "league": "Ukrainian First League"
+    },
+    "ukr_lokomotyv_kyiv": {
+      "name": "Lokomotyvets Kyiv",
+      "shortName": "Lokomotyvets",
+      "logo": "",
+      "city": "Kyiv",
+      "league": "Ukrainian First League"
+    },
+    "ukr_chernihiv": {
+      "name": "Chernihiv",
+      "shortName": "Chernihiv",
+      "logo": "",
+      "city": "Chernihiv",
+      "league": "Ukrainian First League"
+    },
+    "ukr_probiy_horodenka": {
+      "name": "Horodenka",
+      "shortName": "Horodenka",
+      "logo": "",
+      "city": "Horodenka",
+      "league": "Ukrainian First League"
+    },
+    "rou_fcsb": {
+      "name": "București",
+      "shortName": "București",
+      "logo": "",
+      "city": "Bucharest",
+      "league": "Romanian Super Division"
+    },
+    "rou_universitatea_craiova": {
+      "name": "Craiova",
+      "shortName": "Craiova",
+      "logo": "",
+      "city": "Craiova",
+      "league": "Romanian Super Division"
+    },
+    "rou_cfr_cluj": {
+      "name": "Cluj",
+      "shortName": "Cluj",
+      "logo": "",
+      "city": "Cluj-Napoca",
+      "league": "Romanian Super Division"
+    },
+    "rou_rapid_bucuresti": {
+      "name": "Giulești",
+      "shortName": "Giulești",
+      "logo": "",
+      "city": "Bucharest",
+      "league": "Romanian Super Division"
+    },
+    "rou_dinamo_bucuresti": {
+      "name": "Colentina",
+      "shortName": "Colentina",
+      "logo": "",
+      "city": "Bucharest",
+      "league": "Romanian Super Division"
+    },
+    "rou_universitatea_cluj": {
+      "name": "Napoca",
+      "shortName": "Napoca",
+      "logo": "",
+      "city": "Cluj-Napoca",
+      "league": "Romanian Super Division"
+    },
+    "rou_farul_constanta": {
+      "name": "Constanța",
+      "shortName": "Constanța",
+      "logo": "",
+      "city": "Constanța",
+      "league": "Romanian Super Division"
+    },
+    "rou_uta_arad": {
+      "name": "Arad",
+      "shortName": "Arad",
+      "logo": "",
+      "city": "Arad",
+      "league": "Romanian Super Division"
+    },
+    "rou_petrolul_ploiesti": {
+      "name": "Ploiești",
+      "shortName": "Ploiești",
+      "logo": "",
+      "city": "Ploiești",
+      "league": "Romanian Super Division"
+    },
+    "rou_otelul_galati": {
+      "name": "Galați",
+      "shortName": "Galați",
+      "logo": "",
+      "city": "Galați",
+      "league": "Romanian Super Division"
+    },
+    "rou_sepsi_osk": {
+      "name": "Sfântu Gheorghe",
+      "shortName": "Sf. Gheorghe",
+      "logo": "",
+      "city": "Sfântu Gheorghe",
+      "league": "Romanian Super Division"
+    },
+    "rou_botosani": {
+      "name": "Botoșani",
+      "shortName": "Botoșani",
+      "logo": "",
+      "city": "Botoșani",
+      "league": "Romanian Super Division"
+    },
+    "rou_arges_pitesti": {
+      "name": "Pitești",
+      "shortName": "Pitești",
+      "logo": "",
+      "city": "Pitești",
+      "league": "Romanian Super Division"
+    },
+    "rou_corvinul_hunedoara": {
+      "name": "Hunedoara",
+      "shortName": "Hunedoara",
+      "logo": "",
+      "city": "Hunedoara",
+      "league": "Romanian Super Division"
+    },
+    "rou_csikszereda": {
+      "name": "Csíkszereda",
+      "shortName": "Csíkszereda",
+      "logo": "",
+      "city": "Miercurea Ciuc",
+      "league": "Romanian Super Division"
+    },
+    "rou_voluntari": {
+      "name": "Voluntari",
+      "shortName": "Voluntari",
+      "logo": "",
+      "city": "Voluntari",
+      "league": "Romanian Super Division"
+    },
+    "rou_metaloglobus": {
+      "name": "Metalglobus",
+      "shortName": "Metalglobus",
+      "logo": "",
+      "city": "Bucharest",
+      "league": "Romanian Liga 2"
+    },
+    "rou_unirea_slobozia": {
+      "name": "Slobozia",
+      "shortName": "Slobozia",
+      "logo": "",
+      "city": "Slobozia",
+      "league": "Romanian Liga 2"
+    },
+    "rou_politehnica_timisoara": {
+      "name": "Timișoara",
+      "shortName": "Timișoara",
+      "logo": "",
+      "city": "Timișoara",
+      "league": "Romanian Liga 2"
+    },
+    "rou_chindia_targoviste": {
+      "name": "Târgoviște",
+      "shortName": "Târgoviște",
+      "logo": "",
+      "city": "Târgoviște",
+      "league": "Romanian Liga 2"
+    },
+    "rou_steaua_bucuresti": {
+      "name": "Ghencea",
+      "shortName": "Ghencea",
+      "logo": "",
+      "city": "Bucharest",
+      "league": "Romanian Liga 2"
+    },
+    "rou_bihor_oradea": {
+      "name": "Oradea",
+      "shortName": "Oradea",
+      "logo": "",
+      "city": "Oradea",
+      "league": "Romanian Liga 2"
+    },
+    "rou_csm_slatina": {
+      "name": "Slatina",
+      "shortName": "Slatina",
+      "logo": "",
+      "city": "Slatina",
+      "league": "Romanian Liga 2"
+    },
+    "rou_metalul_buzau": {
+      "name": "Buzău",
+      "shortName": "Buzău",
+      "logo": "",
+      "city": "Buzău",
+      "league": "Romanian Liga 2"
+    },
+    "rou_csm_resita": {
+      "name": "Reșița",
+      "shortName": "Reșița",
+      "logo": "",
+      "city": "Reșița",
+      "league": "Romanian Liga 2"
+    },
+    "rou_concordia_chiajna": {
+      "name": "Chiajna",
+      "shortName": "Chiajna",
+      "logo": "",
+      "city": "Chiajna",
+      "league": "Romanian Liga 2"
+    },
+    "rou_fc_bacau": {
+      "name": "Bacău",
+      "shortName": "Bacău",
+      "logo": "",
+      "city": "Bacău",
+      "league": "Romanian Liga 2"
+    },
+    "rou_gloria_bistrita": {
+      "name": "Bistrița",
+      "shortName": "Bistrița",
+      "logo": "",
+      "city": "Bistrița",
+      "league": "Romanian Liga 2"
+    },
+    "rou_asa_targu_mures": {
+      "name": "Târgu Mureș",
+      "shortName": "Târgu Mureș",
+      "logo": "",
+      "city": "Târgu Mureș",
+      "league": "Romanian Liga 2"
+    },
+    "rou_popesti_leordeni": {
+      "name": "Popești-Leordeni",
+      "shortName": "Popești",
+      "logo": "",
+      "city": "Popești-Leordeni",
+      "league": "Romanian Liga 2"
+    },
+    "rou_cetatea_suceava": {
+      "name": "Suceava",
+      "shortName": "Suceava",
+      "logo": "",
+      "city": "Suceava",
+      "league": "Romanian Liga 2"
+    },
+    "rou_cs_afumati": {
+      "name": "Afumați",
+      "shortName": "Afumați",
+      "logo": "",
+      "city": "Afumați",
+      "league": "Romanian Liga 2"
+    },
+    "rou_cs_dinamo_bucuresti": {
+      "name": "București Nord",
+      "shortName": "București Nord",
+      "logo": "",
+      "city": "Bucharest",
+      "league": "Romanian Liga 2"
+    },
+    "rou_olimpia_satu_mare": {
+      "name": "Satu Mare",
+      "shortName": "Satu Mare",
+      "logo": "",
+      "city": "Satu Mare",
+      "league": "Romanian Liga 2"
+    },
+    "rou_ramnicu_valcea": {
+      "name": "Râmnicu Vâlcea",
+      "shortName": "Vâlcea",
+      "logo": "",
+      "city": "Râmnicu Vâlcea",
+      "league": "Romanian Liga 2"
+    },
+    "rou_selimbar": {
+      "name": "Șelimbăr",
+      "shortName": "Șelimbăr",
+      "logo": "",
+      "city": "Șelimbăr",
+      "league": "Romanian Liga 2"
+    },
+    "rou_stefanesti": {
+      "name": "Ștefănești",
+      "shortName": "Ștefănești",
+      "logo": "",
+      "city": "Ștefăneștii de Jos",
+      "league": "Romanian Liga 2"
+    },
+    "rou_dumbravita": {
+      "name": "Dumbrăvița",
+      "shortName": "Dumbrăvița",
+      "logo": "",
+      "city": "Dumbrăvița",
+      "league": "Romanian Liga 2"
+    },
+    "usa_inter_miami": {
+      "name": "Miami",
+      "shortName": "Miami",
+      "logo": "",
+      "city": "Miami",
+      "league": "US Pro League East"
+    },
+    "usa_cincinnati": {
+      "name": "Cincinnati",
+      "shortName": "Cincinnati",
+      "logo": "",
+      "city": "Cincinnati",
+      "league": "US Pro League East"
+    },
+    "usa_philadelphia_union": {
+      "name": "Philadelphia",
+      "shortName": "Philadelphia",
+      "logo": "",
+      "city": "Philadelphia",
+      "league": "US Pro League East"
+    },
+    "usa_nashville": {
+      "name": "Nashville",
+      "shortName": "Nashville",
+      "logo": "",
+      "city": "Nashville",
+      "league": "US Pro League East"
+    },
+    "usa_columbus_crew": {
+      "name": "Columbus",
+      "shortName": "Columbus",
+      "logo": "",
+      "city": "Columbus",
+      "league": "US Pro League East"
+    },
+    "usa_atlanta_united": {
+      "name": "Atlanta",
+      "shortName": "Atlanta",
+      "logo": "",
+      "city": "Atlanta",
+      "league": "US Pro League East"
+    },
+    "usa_chicago_fire": {
+      "name": "Chicago",
+      "shortName": "Chicago",
+      "logo": "",
+      "city": "Chicago",
+      "league": "US Pro League East"
+    },
+    "usa_nycfc": {
+      "name": "New York",
+      "shortName": "New York",
+      "logo": "",
+      "city": "New York",
+      "league": "US Pro League East"
+    },
+    "usa_orlando_city": {
+      "name": "Orlando",
+      "shortName": "Orlando",
+      "logo": "",
+      "city": "Orlando",
+      "league": "US Pro League East"
+    },
+    "usa_ny_red_bulls": {
+      "name": "New Jersey",
+      "shortName": "New Jersey",
+      "logo": "",
+      "city": "New York",
+      "league": "US Pro League East"
+    },
+    "usa_charlotte": {
+      "name": "Charlotte",
+      "shortName": "Charlotte",
+      "logo": "",
+      "city": "Charlotte",
+      "league": "US Pro League East"
+    },
+    "usa_toronto": {
+      "name": "Toronto",
+      "shortName": "Toronto",
+      "logo": "",
+      "city": "Toronto",
+      "league": "US Pro League East"
+    },
+    "usa_new_england": {
+      "name": "New England",
+      "shortName": "New England",
+      "logo": "",
+      "city": "Foxborough",
+      "league": "US Pro League East"
+    },
+    "usa_dc_united": {
+      "name": "Washington",
+      "shortName": "Washington",
+      "logo": "",
+      "city": "Washington",
+      "league": "US Pro League East"
+    },
+    "usa_montreal": {
+      "name": "Montréal",
+      "shortName": "Montréal",
+      "logo": "",
+      "city": "Montreal",
+      "league": "US Pro League East"
+    },
+    "usa_lafc": {
+      "name": "Los Angeles",
+      "shortName": "Los Angeles",
+      "logo": "",
+      "city": "Los Angeles",
+      "league": "US Pro League West"
+    },
+    "usa_la_galaxy": {
+      "name": "Carson",
+      "shortName": "Carson",
+      "logo": "",
+      "city": "Los Angeles",
+      "league": "US Pro League West"
+    },
+    "usa_vancouver_whitecaps": {
+      "name": "Vancouver",
+      "shortName": "Vancouver",
+      "logo": "",
+      "city": "Vancouver",
+      "league": "US Pro League West"
+    },
+    "usa_seattle_sounders": {
+      "name": "Seattle",
+      "shortName": "Seattle",
+      "logo": "",
+      "city": "Seattle",
+      "league": "US Pro League West"
+    },
+    "usa_san_diego": {
+      "name": "San Diego",
+      "shortName": "San Diego",
+      "logo": "",
+      "city": "San Diego",
+      "league": "US Pro League West"
+    },
+    "usa_dallas": {
+      "name": "Dallas",
+      "shortName": "Dallas",
+      "logo": "",
+      "city": "Dallas",
+      "league": "US Pro League West"
+    },
+    "usa_portland_timbers": {
+      "name": "Portland",
+      "shortName": "Portland",
+      "logo": "",
+      "city": "Portland",
+      "league": "US Pro League West"
+    },
+    "usa_houston_dynamo": {
+      "name": "Houston",
+      "shortName": "Houston",
+      "logo": "",
+      "city": "Houston",
+      "league": "US Pro League West"
+    },
+    "usa_st_louis_city": {
+      "name": "St. Louis",
+      "shortName": "St. Louis",
+      "logo": "",
+      "city": "St. Louis",
+      "league": "US Pro League West"
+    },
+    "usa_minnesota_united": {
+      "name": "Minnesota",
+      "shortName": "Minnesota",
+      "logo": "",
+      "city": "Saint Paul",
+      "league": "US Pro League West"
+    },
+    "usa_austin": {
+      "name": "Austin",
+      "shortName": "Austin",
+      "logo": "",
+      "city": "Austin",
+      "league": "US Pro League West"
+    },
+    "usa_san_jose": {
+      "name": "San Jose",
+      "shortName": "San Jose",
+      "logo": "",
+      "city": "San Jose",
+      "league": "US Pro League West"
+    },
+    "usa_colorado_rapids": {
+      "name": "Colorado",
+      "shortName": "Colorado",
+      "logo": "",
+      "city": "Denver",
+      "league": "US Pro League West"
+    },
+    "usa_real_salt_lake": {
+      "name": "Salt Lake City",
+      "shortName": "Salt Lake",
+      "logo": "",
+      "city": "Salt Lake City",
+      "league": "US Pro League West"
+    },
+    "usa_sporting_kc": {
+      "name": "Kansas City",
+      "shortName": "Kansas City",
+      "logo": "",
+      "city": "Kansas City",
+      "league": "US Pro League West"
+    },
+    "sau_al_hilal": {
+      "name": "Riyadh Blues",
+      "shortName": "Riyadh Blues",
+      "logo": "",
+      "city": "Riyadh",
+      "league": "Saudi Prem"
+    },
+    "sau_al_nassr": {
+      "name": "Riyadh Yellows",
+      "shortName": "Riyadh Yellows",
+      "logo": "",
+      "city": "Riyadh",
+      "league": "Saudi Prem"
+    },
+    "sau_al_ahli": {
+      "name": "Jeddah Greens",
+      "shortName": "Jeddah Greens",
+      "logo": "",
+      "city": "Jeddah",
+      "league": "Saudi Prem"
+    },
+    "sau_al_ittihad": {
+      "name": "Jeddah Yellows",
+      "shortName": "Jeddah Yellows",
+      "logo": "",
+      "city": "Jeddah",
+      "league": "Saudi Prem"
+    },
+    "sau_al_qadsiah": {
+      "name": "Khobar",
+      "shortName": "Khobar",
+      "logo": "",
+      "city": "Khobar",
+      "league": "Saudi Prem"
+    },
+    "sau_neom": {
+      "name": "Neom",
+      "shortName": "Neom",
+      "logo": "",
+      "city": "Neom",
+      "league": "Saudi Prem"
+    },
+    "sau_al_ettifaq": {
+      "name": "Dammam",
+      "shortName": "Dammam",
+      "logo": "",
+      "city": "Dammam",
+      "league": "Saudi Prem"
+    },
+    "sau_al_shabab": {
+      "name": "Riyadh Whites",
+      "shortName": "Riyadh Whites",
+      "logo": "",
+      "city": "Riyadh",
+      "league": "Saudi Prem"
+    },
+    "sau_al_taawoun": {
+      "name": "Buraidah",
+      "shortName": "Buraidah",
+      "logo": "",
+      "city": "Buraidah",
+      "league": "Saudi Prem"
+    },
+    "sau_al_fateh": {
+      "name": "Al Mubarraz",
+      "shortName": "Al Mubarraz",
+      "logo": "",
+      "city": "Al-Mubarraz",
+      "league": "Saudi Prem"
+    },
+    "sau_al_khaleej": {
+      "name": "Saihat",
+      "shortName": "Saihat",
+      "logo": "",
+      "city": "Saihat",
+      "league": "Saudi Prem"
+    },
+    "sau_al_kholood": {
+      "name": "Ar Rass",
+      "shortName": "Ar Rass",
+      "logo": "",
+      "city": "Ar Rass",
+      "league": "Saudi Prem"
+    },
+    "sau_al_fayha": {
+      "name": "Al Majmaah",
+      "shortName": "Al Majmaah",
+      "logo": "",
+      "city": "Al Majma'ah",
+      "league": "Saudi Prem"
+    },
+    "sau_al_diriyah": {
+      "name": "Diriyah",
+      "shortName": "Diriyah",
+      "logo": "",
+      "city": "Diriyah",
+      "league": "Saudi Prem"
+    },
+    "sau_al_riyadh": {
+      "name": "Riyadh",
+      "shortName": "Riyadh",
+      "logo": "",
+      "city": "Riyadh",
+      "league": "Saudi Prem"
+    },
+    "sau_al_hazem": {
+      "name": "Al Hazm",
+      "shortName": "Al Hazm",
+      "logo": "",
+      "city": "Ar Rass",
+      "league": "Saudi Prem"
+    },
+    "sau_abha": {
+      "name": "Abha",
+      "shortName": "Abha",
+      "logo": "",
+      "city": "Abha",
+      "league": "Saudi Prem"
+    },
+    "sau_al_faisaly": {
+      "name": "Harmah",
+      "shortName": "Harmah",
+      "logo": "",
+      "city": "Harmah",
+      "league": "Saudi Prem"
+    },
+    "sau_damac": {
+      "name": "Khamis Mushait",
+      "shortName": "Khamis",
+      "logo": "",
+      "city": "Khamis Mushait",
+      "league": "Saudi First Division"
+    },
+    "sau_al_okhdood": {
+      "name": "Najran",
+      "shortName": "Najran",
+      "logo": "",
+      "city": "Najran",
+      "league": "Saudi First Division"
+    },
+    "sau_al_wehda": {
+      "name": "Mecca",
+      "shortName": "Mecca",
+      "logo": "",
+      "city": "Mecca",
+      "league": "Saudi First Division"
+    },
+    "sau_al_najma": {
+      "name": "Unaizah",
+      "shortName": "Unaizah",
+      "logo": "",
+      "city": "Unaizah",
+      "league": "Saudi First Division"
+    },
+    "sau_al_ula": {
+      "name": "AlUla",
+      "shortName": "AlUla",
+      "logo": "",
+      "city": "AlUla",
+      "league": "Saudi First Division"
+    },
+    "sau_al_orobah": {
+      "name": "Sakakah",
+      "shortName": "Sakakah",
+      "logo": "",
+      "city": "Sakakah",
+      "league": "Saudi First Division"
+    },
+    "sau_al_raed": {
+      "name": "Al Raid",
+      "shortName": "Al Raid",
+      "logo": "",
+      "city": "Buraidah",
+      "league": "Saudi First Division"
+    },
+    "sau_al_tai": {
+      "name": "Hail",
+      "shortName": "Hail",
+      "logo": "",
+      "city": "Ha'il",
+      "league": "Saudi First Division"
+    },
+    "sau_al_jabalain": {
+      "name": "Al Jabal",
+      "shortName": "Al Jabal",
+      "logo": "",
+      "city": "Ha'il",
+      "league": "Saudi First Division"
+    },
+    "sau_al_adalah": {
+      "name": "Al Ahsa",
+      "shortName": "Al Ahsa",
+      "logo": "",
+      "city": "Al-Ahsa",
+      "league": "Saudi First Division"
+    },
+    "sau_al_zulfi": {
+      "name": "Al Zulfi",
+      "shortName": "Al Zulfi",
+      "logo": "",
+      "city": "Al Zulfi",
+      "league": "Saudi First Division"
+    },
+    "sau_al_bukiryah": {
+      "name": "Al Bukayriyah",
+      "shortName": "Bukayriyah",
+      "logo": "",
+      "city": "Al Bukayriyah",
+      "league": "Saudi First Division"
+    },
+    "sau_jeddah": {
+      "name": "Jeddah",
+      "shortName": "Jeddah",
+      "logo": "",
+      "city": "Jeddah",
+      "league": "Saudi First Division"
+    },
+    "sau_al_anwar": {
+      "name": "Hotat",
+      "shortName": "Hotat",
+      "logo": "",
+      "city": "Hotat Bani Tamim",
+      "league": "Saudi First Division"
+    },
+    "sau_al_jandal": {
+      "name": "Dumat al-Jandal",
+      "shortName": "Dumat",
+      "logo": "",
+      "city": "Dumat al-Jandal",
+      "league": "Saudi First Division"
+    },
+    "sau_hajer": {
+      "name": "Hofuf",
+      "shortName": "Hofuf",
+      "logo": "",
+      "city": "Hofuf",
+      "league": "Saudi First Division"
+    },
+    "sau_al_saqer": {
+      "name": "Al Saqr",
+      "shortName": "Al Saqr",
+      "logo": "",
+      "city": "Buraidah",
+      "league": "Saudi First Division"
+    },
+    "sau_al_jeel": {
+      "name": "Al Jil",
+      "shortName": "Al Jil",
+      "logo": "",
+      "city": "Al-Ahsa",
+      "league": "Saudi First Division"
+    }
+  },
+  "competitions": {
+    "eng_prem": {
+      "name": "The Prem"
+    },
+    "eng_champ": {
+      "name": "The Champ"
+    },
+    "eng_l1": {
+      "name": "Div One"
+    },
+    "eng_l2": {
+      "name": "Div Two"
+    },
+    "eng_u18_prem": {
+      "name": "U18 The Prem"
+    },
+    "eng_u18_champ": {
+      "name": "U18 The Champ"
+    },
+    "eng_u18_l1": {
+      "name": "U18 Div One"
+    },
+    "eng_u18_l2": {
+      "name": "U18 Div Two"
+    },
+    "eng_fa_cup": {
+      "name": "Association Cup"
+    },
+    "eng_league_cup": {
+      "name": "League Cup"
+    },
+    "eng_u18_cup": {
+      "name": "U18 Association Youth Cup"
+    },
+    "esp_laliga": {
+      "name": "La Primera"
+    },
+    "esp_segunda": {
+      "name": "La Segunda"
+    },
+    "esp_u18_laliga": {
+      "name": "U18 La Primera"
+    },
+    "esp_u18_segunda": {
+      "name": "U18 La Segunda"
+    },
+    "esp_copa_del_rey": {
+      "name": "Copa Real"
+    },
+    "esp_u18_cup": {
+      "name": "U18 Copa Real Juvenil"
+    },
+    "deu_bundes": {
+      "name": "Deutsche Liga"
+    },
+    "deu_bundes2": {
+      "name": "Deutsche Liga 2"
+    },
+    "deu_liga3": {
+      "name": "Deutsche Liga 3"
+    },
+    "deu_u18_bundes": {
+      "name": "U18 Deutsche Liga"
+    },
+    "deu_u18_bundes2": {
+      "name": "U18 Deutsche Liga 2"
+    },
+    "deu_u18_liga3": {
+      "name": "U18 Deutsche Liga 3"
+    },
+    "deu_dfb_pokal": {
+      "name": "Deutscher Pokal"
+    },
+    "deu_u18_cup": {
+      "name": "U18 Junioren Pokal"
+    },
+    "ita_seriea": {
+      "name": "Calcio A"
+    },
+    "ita_serieb": {
+      "name": "Calcio B"
+    },
+    "ita_u18_seriea": {
+      "name": "U18 Calcio A"
+    },
+    "ita_u18_serieb": {
+      "name": "U18 Calcio B"
+    },
+    "ita_coppa_italia": {
+      "name": "Coppa Nazionale"
+    },
+    "ita_u18_cup": {
+      "name": "U18 Coppa Primavera"
+    },
+    "fra_ligue1": {
+      "name": "Ligue Un"
+    },
+    "fra_ligue2": {
+      "name": "Ligue Deux"
+    },
+    "fra_national": {
+      "name": "Ligue Trois"
+    },
+    "fra_u18_ligue1": {
+      "name": "U18 Ligue Un"
+    },
+    "fra_u18_ligue2": {
+      "name": "U18 Ligue Deux"
+    },
+    "fra_u18_national": {
+      "name": "U18 Ligue Trois"
+    },
+    "fra_coupe_de_france": {
+      "name": "Coupe Nationale"
+    },
+    "fra_u18_cup": {
+      "name": "U18 Coupe Jeunesse"
+    },
+    "ned_eredivisie": {
+      "name": "Ereklasse"
+    },
+    "ned_eerste": {
+      "name": "Eerste Klasse"
+    },
+    "ned_u18_eredivisie": {
+      "name": "U18 Ereklasse"
+    },
+    "ned_u18_eerste": {
+      "name": "U18 Eerste Klasse"
+    },
+    "ned_knvb_beker": {
+      "name": "Nationale Beker"
+    },
+    "ned_u18_cup": {
+      "name": "U18 Nationale Beker Junioren"
+    },
+    "por_primeira": {
+      "name": "Liga Lusa"
+    },
+    "por_liga2": {
+      "name": "Liga Lusa 2"
+    },
+    "por_u18_primeira": {
+      "name": "U18 Liga Lusa"
+    },
+    "por_u18_liga2": {
+      "name": "U18 Liga Lusa 2"
+    },
+    "por_taca_de_portugal": {
+      "name": "Taça Nacional"
+    },
+    "por_u18_cup": {
+      "name": "U18 Taça Nacional Juniores"
+    },
+    "bel_pro": {
+      "name": "Belgian Pro Division"
+    },
+    "bel_challenger": {
+      "name": "Belgian Challenger Division"
+    },
+    "bel_u18_pro": {
+      "name": "U18 Belgian Pro Division"
+    },
+    "bel_u18_challenger": {
+      "name": "U18 Belgian Challenger Division"
+    },
+    "bel_beker": {
+      "name": "Belgian Cup"
+    },
+    "bel_u18_cup": {
+      "name": "U18 Belgian Cup"
+    },
+    "tur_super": {
+      "name": "Turkish Super Division"
+    },
+    "tur_1lig": {
+      "name": "Turkish First Division"
+    },
+    "tur_u18_super": {
+      "name": "U18 Turkish Super Division"
+    },
+    "tur_u18_1lig": {
+      "name": "U18 Turkish First Division"
+    },
+    "tur_kupa": {
+      "name": "Turkish Cup"
+    },
+    "tur_u18_cup": {
+      "name": "U18 Turkish Cup"
+    },
+    "sco_prem": {
+      "name": "Scottish Prem"
+    },
+    "sco_champ": {
+      "name": "Scottish Champ"
+    },
+    "sco_u18_prem": {
+      "name": "U18 Scottish Prem"
+    },
+    "sco_u18_champ": {
+      "name": "U18 Scottish Champ"
+    },
+    "sco_cup": {
+      "name": "Scottish Cup"
+    },
+    "sco_u18_cup": {
+      "name": "U18 Scottish Cup"
+    },
+    "aut_bundesliga": {
+      "name": "Austrian Liga"
+    },
+    "aut_2liga": {
+      "name": "Austrian Liga 2"
+    },
+    "aut_u18_bundesliga": {
+      "name": "U18 Austrian Liga"
+    },
+    "aut_u18_2liga": {
+      "name": "U18 Austrian Liga 2"
+    },
+    "aut_cup": {
+      "name": "Austrian Cup"
+    },
+    "aut_u18_cup": {
+      "name": "U18 Austrian Cup"
+    },
+    "che_super": {
+      "name": "Swiss Super Division"
+    },
+    "che_challenge": {
+      "name": "Swiss Challenge Division"
+    },
+    "che_u18_super": {
+      "name": "U18 Swiss Super Division"
+    },
+    "che_u18_challenge": {
+      "name": "U18 Swiss Challenge Division"
+    },
+    "che_cup": {
+      "name": "Swiss Cup"
+    },
+    "che_u18_cup": {
+      "name": "U18 Swiss Cup"
+    },
+    "dnk_superliga": {
+      "name": "Danish Super Division"
+    },
+    "dnk_1div": {
+      "name": "Danish 1st Division"
+    },
+    "dnk_u18_superliga": {
+      "name": "U18 Danish Super Division"
+    },
+    "dnk_u18_1div": {
+      "name": "U18 Danish 1st Division"
+    },
+    "dnk_pokalen": {
+      "name": "Danish Cup"
+    },
+    "dnk_u18_cup": {
+      "name": "U18 Danish Cup"
+    },
+    "nor_elite": {
+      "name": "Norsk Elite"
+    },
+    "nor_obos": {
+      "name": "Norsk 1. Divisjon"
+    },
+    "nor_u18_elite": {
+      "name": "U18 Norsk Elite"
+    },
+    "nor_u18_obos": {
+      "name": "U18 Norsk 1. Divisjon"
+    },
+    "nor_cup": {
+      "name": "Norwegian Cup"
+    },
+    "nor_u18_cup": {
+      "name": "U18 Norwegian Cup"
+    },
+    "swe_allsvenskan": {
+      "name": "Svenska Ligan"
+    },
+    "swe_superettan": {
+      "name": "Svenska Ettan"
+    },
+    "swe_u18_allsvenskan": {
+      "name": "U18 Svenska Ligan"
+    },
+    "swe_u18_superettan": {
+      "name": "U18 Svenska Ettan"
+    },
+    "swe_cup": {
+      "name": "Svenska Pokalen"
+    },
+    "swe_u18_cup": {
+      "name": "U18 Svenska Pokalen"
+    },
+    "grc_super": {
+      "name": "Greek Super Division"
+    },
+    "grc_u18_super": {
+      "name": "U18 Greek Super Division"
+    },
+    "grc_cup": {
+      "name": "Greek Cup"
+    },
+    "grc_u18_cup": {
+      "name": "U18 Greek Cup"
+    },
+    "pol_ekstraklasa": {
+      "name": "Polish Ekstra Liga"
+    },
+    "pol_1liga": {
+      "name": "Polish First Division"
+    },
+    "pol_u18_ekstraklasa": {
+      "name": "U18 Polish Ekstra Liga"
+    },
+    "pol_u18_1liga": {
+      "name": "U18 Polish First Division"
+    },
+    "pol_cup": {
+      "name": "Polish Cup"
+    },
+    "pol_u18_cup": {
+      "name": "U18 Polish Cup"
+    },
+    "cze_liga": {
+      "name": "Czech First Division"
+    },
+    "cze_fnl": {
+      "name": "Czech National Division"
+    },
+    "cze_u18_liga": {
+      "name": "U18 Czech First Division"
+    },
+    "cze_u18_fnl": {
+      "name": "U18 Czech National Division"
+    },
+    "cze_cup": {
+      "name": "Czech Cup"
+    },
+    "cze_u18_cup": {
+      "name": "U18 Czech Cup"
+    },
+    "hrv_hnl": {
+      "name": "Croatian Super Division"
+    },
+    "hrv_prva": {
+      "name": "Croatian First Division"
+    },
+    "hrv_u18_hnl": {
+      "name": "U18 Croatian Super Division"
+    },
+    "hrv_u18_prva": {
+      "name": "U18 Croatian First Division"
+    },
+    "hrv_cup": {
+      "name": "Croatian Cup"
+    },
+    "hrv_u18_cup": {
+      "name": "U18 Croatian Cup"
+    },
+    "srb_super": {
+      "name": "Serbian Super Division"
+    },
+    "srb_prva": {
+      "name": "Serbian First Division"
+    },
+    "srb_u18_super": {
+      "name": "U18 Serbian Super Division"
+    },
+    "srb_u18_prva": {
+      "name": "U18 Serbian First Division"
+    },
+    "srb_cup": {
+      "name": "Serbian Cup"
+    },
+    "srb_u18_cup": {
+      "name": "U18 Serbian Cup"
+    },
+    "ukr_premier": {
+      "name": "Ukrainian Prem"
+    },
+    "ukr_persha": {
+      "name": "Ukrainian First League"
+    },
+    "ukr_u18_premier": {
+      "name": "U18 Ukrainian Prem"
+    },
+    "ukr_u18_persha": {
+      "name": "U18 Ukrainian First League"
+    },
+    "ukr_cup": {
+      "name": "Ukrainian Cup"
+    },
+    "ukr_u18_cup": {
+      "name": "U18 Ukrainian Cup"
+    },
+    "rou_superliga": {
+      "name": "Romanian Super Division"
+    },
+    "rou_liga2": {
+      "name": "Romanian Liga 2"
+    },
+    "rou_u18_superliga": {
+      "name": "U18 Romanian Super Division"
+    },
+    "rou_u18_liga2": {
+      "name": "U18 Romanian Liga 2"
+    },
+    "rou_cup": {
+      "name": "Romanian Cup"
+    },
+    "rou_u18_cup": {
+      "name": "U18 Romanian Cup"
+    },
+    "usa_mls_east": {
+      "name": "US Pro League East"
+    },
+    "usa_mls_west": {
+      "name": "US Pro League West"
+    },
+    "usa_u18_mls_east": {
+      "name": "U18 US Pro League East"
+    },
+    "usa_u18_mls_west": {
+      "name": "U18 US Pro League West"
+    },
+    "usa_open_cup": {
+      "name": "American Open Cup"
+    },
+    "usa_u18_cup": {
+      "name": "U18 American Open Cup"
+    },
+    "sau_pro": {
+      "name": "Saudi Prem"
+    },
+    "sau_first": {
+      "name": "Saudi First Division"
+    },
+    "sau_u18_pro": {
+      "name": "U18 Saudi Prem"
+    },
+    "sau_u18_first": {
+      "name": "U18 Saudi First Division"
+    },
+    "sau_kings_cup": {
+      "name": "Saudi Royal Cup"
+    },
+    "sau_u18_cup": {
+      "name": "U18 Saudi Royal Cup"
+    },
+    "uefa_champions_league": {
+      "name": "Champions Cup"
+    },
+    "uefa_europa_league": {
+      "name": "Europa Cup"
+    },
+    "uefa_conference_league": {
+      "name": "Conference Cup"
+    }
+  }
+}
