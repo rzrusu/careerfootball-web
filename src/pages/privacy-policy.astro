@@ -10,7 +10,7 @@ const td = 'p-2 border-b border-[#EDEDED] align-top';
 ---
 
 <Base title="Privacy Policy">
-  <PageHeader title="Privacy Policy" subtitle="Last updated: 14th December 2026" />
+  <PageHeader title="Privacy Policy" subtitle="Last updated: 19th December 2026" />
   <div class="w-full max-w-3xl mx-auto px-4 py-12 md:py-16 space-y-8">
     <Container>
       <div class="text-[#4D4D4D] space-y-6">
@@ -90,8 +90,26 @@ const td = 'p-2 border-b border-[#EDEDED] align-top';
               <tr>
                 <td class={td}>Google AdMob (Google Mobile Ads SDK)</td>
                 <td class={td}>Advertising ID (IDFA/AAID), IP address and approximate location, device and app information, ad interaction data</td>
-                <td class={td}>Showing rewarded ads, ad measurement, fraud prevention</td>
+                <td class={td}>Showing ads (rewarded ads you choose to watch and occasional full-screen ads), running the ad auction, ad measurement, fraud prevention</td>
                 <td class={td}><a class="underline" href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google</a></td>
+              </tr>
+              <tr>
+                <td class={td}>Unity Ads (Unity Technologies)</td>
+                <td class={td}>Advertising ID (IDFA/AAID), IP address and approximate location, device and app information, ad interaction data</td>
+                <td class={td}>Bidding for and showing ads through AdMob, ad measurement, fraud prevention</td>
+                <td class={td}><a class="underline" href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Unity</a></td>
+              </tr>
+              <tr>
+                <td class={td}>AppLovin (AppLovin Corporation)</td>
+                <td class={td}>Advertising ID (IDFA/AAID), IP address and approximate location, device and app information, ad interaction data</td>
+                <td class={td}>Bidding for and showing ads through AdMob, ad measurement, fraud prevention</td>
+                <td class={td}><a class="underline" href="https://www.applovin.com/privacy/" target="_blank" rel="noopener">AppLovin</a></td>
+              </tr>
+              <tr>
+                <td class={td}>Liftoff Monetize (Liftoff Mobile, formerly Vungle)</td>
+                <td class={td}>Advertising ID (IDFA/AAID), IP address and approximate location, device and app information, ad interaction data</td>
+                <td class={td}>Bidding for and showing ads through AdMob, ad measurement, fraud prevention</td>
+                <td class={td}><a class="underline" href="https://liftoff.io/privacy-policy/" target="_blank" rel="noopener">Liftoff</a></td>
               </tr>
               <tr>
                 <td class={td}>RevenueCat (RevenueCat, Inc.)</td>
@@ -149,15 +167,17 @@ const td = 'p-2 border-b border-[#EDEDED] align-top';
         <p>The email is sent by the email or sharing app you choose, under that provider's own privacy policy. We use the report only to understand and fix the problem you reported, and to reply to you. We keep it until the problem is fixed, and for no more than 12 months. You can ask us to delete your report at any time by emailing <a class="underline" href="mailto:hello@halflantern.com">hello@halflantern.com</a>.</p>
 
         <h3 class={h3}>Ads and Your Consent</h3>
-        <p>The app shows only rewarded ads, which you choose to watch for a small in-game boost, such as another chance in a match. There are no banner or interstitial ads.</p>
+        <p>The app shows two kinds of ads: rewarded ads, which you choose to watch for a small in-game boost, such as another chance in a match, and occasional full-screen ads at calm moments, such as after a match or at a season break. There are no banner ads, and no ads while a match is being played. The No Ads and Wonderkid packs remove the full-screen ads; rewarded ads stay available if you choose to watch them.</p>
+        <p>Ads are served through Google AdMob. For each ad, AdMob runs an auction in which our ad partners Unity Ads, AppLovin and Liftoff Monetize may bid. The partner that wins shows the ad and receives the data listed above for that ad.</p>
         <ul class="list-disc ml-6 mt-2">
           <li>In the EEA, the UK and Switzerland, the app asks for your consent through Google's User Messaging Platform before personalised ads are shown. In US states with privacy laws, it shows the matching privacy message.</li>
           <li>On iOS, Apple's App Tracking Transparency prompt asks before your advertising ID is used for tracking.</li>
+          <li>Your consent choice is passed on to our ad partners along with each ad request.</li>
           <li>You can change your ad consent at any time in the game's Settings.</li>
         </ul>
 
         <h3 class={h3}>In-App Purchases</h3>
-        <p>The app offers a one-off Wonderkid pack, which unlocks Wonderkid mode and removes ads. It may offer Skill XP packs in future. Payment is handled entirely by Apple (App Store) or Google (Google Play) under their own privacy policies. We never see your card details. RevenueCat checks and restores purchases using the data listed above.</p>
+        <p>The app offers a one-off No Ads pack, which removes full-screen ads, and a one-off Wonderkid pack, which unlocks Wonderkid mode and also removes full-screen ads. It may offer Skill XP packs in future. Payment is handled entirely by Apple (App Store) or Google (Google Play) under their own privacy policies. We never see your card details. RevenueCat checks and restores purchases using the data listed above.</p>
 
         <h3 class={h3}>Legal Bases</h3>
         <ul class="list-disc ml-6 mt-2">
@@ -167,10 +187,10 @@ const td = 'p-2 border-b border-[#EDEDED] align-top';
         </ul>
 
         <h3 class={h3}>Who We Share Data With</h3>
-        <p>We do not sell personal data. App data is shared only with the providers listed above, and problem reports you send also pass through the email or sharing app you choose. The providers listed above act as our processors, or as independent controllers where Google's advertising terms say so.</p>
+        <p>We do not sell personal data. App data is shared only with the providers listed above, and problem reports you send also pass through the email or sharing app you choose. The providers listed above act as our processors, or as independent controllers where Google's or our ad partners' advertising terms say so.</p>
 
         <h3 class={h3}>International Transfers</h3>
-        <p>Google and RevenueCat process data in the USA. These transfers are covered by the EU–US Data Privacy Framework and/or Standard Contractual Clauses.</p>
+        <p>Google, RevenueCat and our ad partners (Unity, AppLovin and Liftoff) process data in the USA. These transfers are covered by the EU–US Data Privacy Framework and/or Standard Contractual Clauses.</p>
 
         <h3 class={h3}>How Long We Keep Data</h3>
         <ul class="list-disc ml-6 mt-2">
@@ -179,7 +199,7 @@ const td = 'p-2 border-b border-[#EDEDED] align-top';
           <li><strong>Problem reports:</strong> until the problem is fixed, and for no more than 12 months. You can ask us to delete yours at any time.</li>
           <li><strong>Analytics (Google Analytics for Firebase):</strong> 14 months.</li>
           <li><strong>Purchase records:</strong> as long as Apple, Google and RevenueCat need them for the purchase and for tax records.</li>
-          <li><strong>Ad data (AdMob):</strong> according to Google's policy.</li>
+          <li><strong>Ad data (AdMob and our ad partners):</strong> according to each provider's own policy.</li>
         </ul>
 
         <h3 class={h3}>Your Rights and Choices</h3>
