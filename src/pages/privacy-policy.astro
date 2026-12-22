@@ -10,7 +10,7 @@ const td = 'p-2 border-b border-[#EDEDED] align-top';
 ---
 
 <Base title="Privacy Policy">
-  <PageHeader title="Privacy Policy" subtitle="Last updated: 19th December 2026" />
+  <PageHeader title="Privacy Policy" subtitle="Last updated: 22nd December 2026" />
   <div class="w-full max-w-3xl mx-auto px-4 py-12 md:py-16 space-y-8">
     <Container>
       <div class="text-[#4D4D4D] space-y-6">
@@ -88,28 +88,22 @@ const td = 'p-2 border-b border-[#EDEDED] align-top';
             </thead>
             <tbody>
               <tr>
-                <td class={td}>Google AdMob (Google Mobile Ads SDK)</td>
-                <td class={td}>Advertising ID (IDFA/AAID), IP address and approximate location, device and app information, ad interaction data</td>
-                <td class={td}>Showing ads (rewarded ads you choose to watch and occasional full-screen ads), running the ad auction, ad measurement, fraud prevention</td>
-                <td class={td}><a class="underline" href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google</a></td>
-              </tr>
-              <tr>
-                <td class={td}>Unity Ads (Unity Technologies)</td>
-                <td class={td}>Advertising ID (IDFA/AAID), IP address and approximate location, device and app information, ad interaction data</td>
-                <td class={td}>Bidding for and showing ads through AdMob, ad measurement, fraud prevention</td>
+                <td class={td}>Unity LevelPlay (Unity Technologies)</td>
+                <td class={td}>Advertising ID (IDFA/AAID) and other device identifiers, IP address and approximate location, device and app information, ad interaction data</td>
+                <td class={td}>Choosing which ad network shows each ad (rewarded ads you choose to watch and occasional full-screen ads), ad measurement, fraud prevention</td>
                 <td class={td}><a class="underline" href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Unity</a></td>
               </tr>
               <tr>
-                <td class={td}>AppLovin (AppLovin Corporation)</td>
-                <td class={td}>Advertising ID (IDFA/AAID), IP address and approximate location, device and app information, ad interaction data</td>
-                <td class={td}>Bidding for and showing ads through AdMob, ad measurement, fraud prevention</td>
-                <td class={td}><a class="underline" href="https://www.applovin.com/privacy/" target="_blank" rel="noopener">AppLovin</a></td>
+                <td class={td}>Unity Ads and ironSource Ads (Unity Technologies)</td>
+                <td class={td}>Advertising ID (IDFA/AAID) and other device identifiers, IP address and approximate location, device and app information, ad interaction data</td>
+                <td class={td}>Bidding for and showing ads through LevelPlay, ad measurement, fraud prevention</td>
+                <td class={td}><a class="underline" href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Unity</a></td>
               </tr>
               <tr>
-                <td class={td}>Liftoff Monetize (Liftoff Mobile, formerly Vungle)</td>
-                <td class={td}>Advertising ID (IDFA/AAID), IP address and approximate location, device and app information, ad interaction data</td>
-                <td class={td}>Bidding for and showing ads through AdMob, ad measurement, fraud prevention</td>
-                <td class={td}><a class="underline" href="https://liftoff.io/privacy-policy/" target="_blank" rel="noopener">Liftoff</a></td>
+                <td class={td}>Liftoff Monetize (Liftoff Mobile, Inc., formerly Vungle)</td>
+                <td class={td}>Advertising ID (IDFA/AAID) and other device identifiers, IP address and approximate location, device and app information, ad interaction data</td>
+                <td class={td}>Bidding for and showing ads through LevelPlay, ad measurement, fraud prevention</td>
+                <td class={td}><a class="underline" href="https://liftoff.ai/privacy-policy/" target="_blank" rel="noopener">Liftoff</a></td>
               </tr>
               <tr>
                 <td class={td}>RevenueCat (RevenueCat, Inc.)</td>
@@ -167,17 +161,19 @@ const td = 'p-2 border-b border-[#EDEDED] align-top';
         <p>The email is sent by the email or sharing app you choose, under that provider's own privacy policy. We use the report only to understand and fix the problem you reported, and to reply to you. We keep it until the problem is fixed, and for no more than 12 months. You can ask us to delete your report at any time by emailing <a class="underline" href="mailto:hello@halflantern.com">hello@halflantern.com</a>.</p>
 
         <h3 class={h3}>Ads and Your Consent</h3>
-        <p>The app shows two kinds of ads: rewarded ads, which you choose to watch for a small in-game boost, such as another chance in a match, and occasional full-screen ads at calm moments, such as after a match or at a season break. There are no banner ads, and no ads while a match is being played. The No Ads and Wonderkid packs remove the full-screen ads; rewarded ads stay available if you choose to watch them.</p>
-        <p>Ads are served through Google AdMob. For each ad, AdMob runs an auction in which our ad partners Unity Ads, AppLovin and Liftoff Monetize may bid. The partner that wins shows the ad and receives the data listed above for that ad.</p>
+        <p>The app shows two kinds of ads: rewarded ads, which you choose to watch for a small in-game boost, such as another chance in a match, and occasional full-screen ads at calm moments, such as after a match or at a season break. There are no banner ads, and no ads while a match is being played. If you own No Ads or Premium (or the earlier Wonderkid pack), the app shows no ads at all, gives you the rewards without them, and does not start the ad services listed above.</p>
+        <p>Ads are served through Unity LevelPlay. For each ad, LevelPlay asks our ad partners Unity Ads, ironSource Ads and Liftoff Monetize, which may in turn offer the ad space to advertisers and other ad companies they work with. The partner that wins shows the ad. These partners receive the data listed above.</p>
         <ul class="list-disc ml-6 mt-2">
-          <li>In the EEA, the UK and Switzerland, the app asks for your consent through Google's User Messaging Platform before personalised ads are shown. In US states with privacy laws, it shows the matching privacy message.</li>
+          <li>In the EEA, the UK and Switzerland, the app asks "Ads That Fit You?" before the first ad is loaded. If you choose Allow, ads may be personalised using data from your phone. If you say no, you still see ads, but they are not picked for you.</li>
+          <li>Elsewhere, ads may be personalised unless you turn this off in Settings → Ad Privacy.</li>
           <li>On iOS, Apple's App Tracking Transparency prompt asks before your advertising ID is used for tracking.</li>
-          <li>Your consent choice is passed on to our ad partners along with each ad request.</li>
-          <li>You can change your ad consent at any time in the game's Settings.</li>
+          <li>Your choice is passed on to our ad partners.</li>
+          <li>You can change your choice at any time in the game, in Settings → Ad Privacy.</li>
         </ul>
+        <p>Versions of the app before 1.2.1 use Google AdMob, with Unity Ads, AppLovin and Liftoff Monetize as ad partners, and ask for ad consent through Google's own message. Update the app to move to the services described here.</p>
 
         <h3 class={h3}>In-App Purchases</h3>
-        <p>The app offers a one-off No Ads pack, which removes full-screen ads, and a one-off Wonderkid pack, which unlocks Wonderkid mode and also removes full-screen ads. It may offer Skill XP packs in future. Payment is handled entirely by Apple (App Store) or Google (Google Play) under their own privacy policies. We never see your card details. RevenueCat checks and restores purchases using the data listed above.</p>
+        <p>The app offers one-off packs: No Ads, which removes ads, and Premium, which removes ads and adds extra features such as Wonderkid mode. Payment is handled entirely by Apple (App Store) or Google (Google Play) under their own privacy policies. We never see your card details. RevenueCat checks and restores purchases using the data listed above.</p>
 
         <h3 class={h3}>Legal Bases</h3>
         <ul class="list-disc ml-6 mt-2">
@@ -187,10 +183,10 @@ const td = 'p-2 border-b border-[#EDEDED] align-top';
         </ul>
 
         <h3 class={h3}>Who We Share Data With</h3>
-        <p>We do not sell personal data. App data is shared only with the providers listed above, and problem reports you send also pass through the email or sharing app you choose. The providers listed above act as our processors, or as independent controllers where Google's or our ad partners' advertising terms say so.</p>
+        <p>We do not sell personal data for money. App data is shared only with the providers listed above, and problem reports you send also pass through the email or sharing app you choose. The providers listed above act as our processors, or as independent controllers where their own terms say so.</p>
 
         <h3 class={h3}>International Transfers</h3>
-        <p>Google, RevenueCat and our ad partners (Unity, AppLovin and Liftoff) process data in the USA. These transfers are covered by the EU–US Data Privacy Framework and/or Standard Contractual Clauses.</p>
+        <p>Google, RevenueCat and our ad partners (Unity and Liftoff) process data in the USA. These transfers are covered by the EU–US Data Privacy Framework and/or Standard Contractual Clauses. ironSource, which is part of Unity, is based in Israel, which the European Commission recognises as protecting personal data adequately.</p>
 
         <h3 class={h3}>How Long We Keep Data</h3>
         <ul class="list-disc ml-6 mt-2">
@@ -199,7 +195,7 @@ const td = 'p-2 border-b border-[#EDEDED] align-top';
           <li><strong>Problem reports:</strong> until the problem is fixed, and for no more than 12 months. You can ask us to delete yours at any time.</li>
           <li><strong>Analytics (Google Analytics for Firebase):</strong> 14 months.</li>
           <li><strong>Purchase records:</strong> as long as Apple, Google and RevenueCat need them for the purchase and for tax records.</li>
-          <li><strong>Ad data (AdMob and our ad partners):</strong> according to each provider's own policy.</li>
+          <li><strong>Ad data (Unity LevelPlay and our ad partners):</strong> according to each provider's own policy.</li>
         </ul>
 
         <h3 class={h3}>Your Rights and Choices</h3>
@@ -208,7 +204,7 @@ const td = 'p-2 border-b border-[#EDEDED] align-top';
         <ul class="list-disc ml-6 mt-2">
           <li><strong>Delete app data:</strong> uninstall the app.</li>
           <li><strong>Reset or limit the advertising ID:</strong> use your phone's settings (on Android, Settings &gt; Google &gt; Ads; on iPhone, Settings &gt; Privacy &amp; Security &gt; Tracking).</li>
-          <li><strong>Change ad consent:</strong> use the game's Settings.</li>
+          <li><strong>Change ad consent:</strong> use Settings → Ad Privacy in the game.</li>
           <li><strong>Stop sharing play data:</strong> turn off Settings → Share Play Data.</li>
           <li><strong>Delete a problem report:</strong> email us and we will delete it.</li>
         </ul>
@@ -218,7 +214,7 @@ const td = 'p-2 border-b border-[#EDEDED] align-top';
         <p>The app is not directed at children under 13, and we do not knowingly collect personal data from them. If you believe a child under 13 has used the app and their data has been collected, please contact us and we will take steps to delete it.</p>
 
         <h3 class={h3}>US State Privacy Rights</h3>
-        <p>If you live in California or another US state with a privacy law, you have the right to know about, correct and delete your personal information, and to opt out of its sale or sharing. We do not sell personal information, and we do not share it for cross-context behavioural advertising beyond what you allow in the ad consent message. To opt out, change your choice in the game's Settings, turn off or delete the advertising ID in your phone's settings, or email us.</p>
+        <p>If you live in California or another US state with a privacy law, you have the right to know about, correct and delete your personal information, and to opt out of its sale or sharing. We do not sell personal information for money. Our ad partners may use your advertising ID and similar data to show you personalised ads, which some state laws call "sharing" or "selling". To opt out, say no in Settings → Ad Privacy in the game, turn off or delete the advertising ID in your phone's settings, or email us.</p>
 
         <h2 class={h2}>Changes to This Policy</h2>
         <p>We may update this policy from time to time. We will post any changes on this page and update the "Last updated" date. If a change significantly affects how the app uses your data, we will also mention it in the app or in its update notes, and ask for your consent again where the law requires it.</p>
