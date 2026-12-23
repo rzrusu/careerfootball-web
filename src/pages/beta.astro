@@ -1,0 +1,148 @@
+---
+import Base from '../layouts/Base.astro';
+import Container from '../components/Container.astro';
+import PageHeader from '../components/PageHeader.astro';
+import { BETA_SIGNUP_URL, DISCORD_URL } from '../consts';
+
+// The sign-up worker (halflantern-web repo, beta/src/signup.js) accepts the same list
+const languages = ['English', 'Deutsch', 'Español', 'Français', 'Português', 'Türkçe', 'Other'];
+
+const label = 'block font-black text-[#1a1a1a] text-[17px]';
+const hint = 'mt-1 text-[15px] text-[#5d636b]';
+const input = 'mt-2 w-full rounded-xl border-2 border-[#d9dde3] bg-white px-4 py-3.5 text-[17px] font-medium text-[#1a1a1a] placeholder:text-[#8b9199] focus:border-[#1a6ff0] focus:outline-none aria-[invalid=true]:border-[#c0271d]';
+const error = 'mt-1.5 text-[15px] font-bold text-[#c0271d]';
+---
+
+<Base title="Beta Test" description="Sign up to try exciting new features in Pro Footballer Life before everyone else." noindex>
+  <PageHeader title="Beta Test" subtitle="Try exciting new features before everyone else and help us make them better." />
+  <div class="w-full max-w-xl mx-auto px-4 py-12 md:py-16">
+    <Container>
+      <form id="beta-form" data-url={BETA_SIGNUP_URL} class="p-1 md:p-4 space-y-7" novalidate>
+        <fieldset>
+          <legend class={label}>Your Phone</legend>
+          <div class="mt-2 grid grid-cols-2 gap-3">
+            {[['iphone', 'iPhone'], ['android', 'Android']].map(([value, name]) => (
+              <label class="cursor-pointer">
+                <input type="radio" name="platform" value={value} class="peer sr-only" />
+                <span class="block rounded-xl border-2 border-[#d9dde3] py-3.5 text-center text-[17px] font-black peer-checked:border-[#1a6ff0] peer-checked:bg-[#1a6ff0] peer-checked:text-white peer-focus-visible:ring-4 peer-focus-visible:ring-[#1a6ff0]/30">{name}</span>
+              </label>
+            ))}
+          </div>
+          <p class={error} data-error="platform" hidden>Choose iPhone or Android.</p>
+        </fieldset>
+
+        <div>
+          <label class={label} for="phone">Phone Model</label>
+          <input class={input} id="phone" name="phone" maxlength="80" autocomplete="off" placeholder="Samsung Galaxy A54" />
+          <p class={error} data-error="phone" hidden>Write your phone model.</p>
+        </div>
+
+        <div>
+          <label class={label} for="email">Email</label>
+          <p class={hint} id="email-hint">Use the email of your App Store or Google Play account.</p>
+          <input class={input} id="email" name="email" type="email" maxlength="200" autocomplete="email" aria-describedby="email-hint" />
+          <p class={error} data-error="email" hidden>Check your email address.</p>
+        </div>
+
+        <div>
+          <label class={label} for="discord">Discord Username</label>
+          <p class={hint} id="discord-hint">You need to be in <a class="underline" href={DISCORD_URL} target="_blank" rel="noopener">our Discord</a>. The beta runs there.</p>
+          <input class={input} id="discord" name="discord" maxlength="40" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="discord-hint" />
+          <p class={error} data-error="discord" hidden>Check your username. It has only letters, numbers, dots and underscores.</p>
+        </div>
+
+        <div>
+          <label class={label} for="language">Game Language</label>
+          <select class={input} id="language" name="language">
+            {languages.map((language) => <option>{language}</option>)}
+          </select>
+        </div>
+
+        <div class="absolute -left-[9999px]" aria-hidden="true">
+          <label>Website <input name="website" tabindex="-1" autocomplete="off" /></label>
+        </div>
+
+        <p class="rounded-xl bg-[#fff4d6] px-4 py-3.5 text-[15px] font-medium text-[#5b4300]"><strong class="font-black">Your careers:</strong> the beta replaces the normal game on your phone. A career you play in the beta may not open in the normal game later.</p>
+
+        <div>
+          <label class="flex gap-3 text-[15px] font-medium text-[#454a50]">
+            <input type="checkbox" name="agree" class="mt-0.5 h-5 w-5 shrink-0 accent-[#1a6ff0]" />
+            <span>I am 16 or older, and Half Lantern can use these details to run the beta. See the <a class="underline" href="/privacy-policy#beta-test">Privacy Policy</a>.</span>
+          </label>
+          <p class={error} data-error="agree" hidden>Tick this box to sign up.</p>
+        </div>
+
+        <div>
+          <button class="btn btn-primary w-full px-8 py-[18px] text-lg disabled:opacity-60">Sign Up</button>
+          <p class={`${error} text-center`} id="beta-fail" role="alert" hidden></p>
+        </div>
+      </form>
+
+      <div id="beta-done" class="px-2 py-10 text-center" tabindex="-1" hidden>
+        <h2 class="text-3xl font-black text-[#1a1a1a]">You're Signed Up</h2>
+        <p class="mt-3 text-[17px] font-medium text-[#454a50]">If we pick you, you get the Beta Tester role on our Discord, with everything you need to start.</p>
+        <a href={DISCORD_URL} class="btn btn-primary mt-7 px-8 py-[18px] text-lg">Join Discord</a>
+      </div>
+    </Container>
+  </div>
+</Base>
+
+<script>
+  const form = document.getElementById('beta-form') as HTMLFormElement;
+  const done = document.getElementById('beta-done')!;
+  const fail = document.getElementById('beta-fail')!;
+  const button = form.querySelector('button')!;
+  const errors = form.querySelectorAll<HTMLElement>('[data-error]');
+
+  const hints: Record<string, [string, string]> = {
+    iphone: ['iPhone 14', 'Your TestFlight invite goes to this email.'],
+    android: ['Samsung Galaxy A54', 'Use the email of your Google Play account.'],
+  };
+
+  function showError(name: string | null) {
+    errors.forEach((error) => {
+      const wrong = error.dataset.error === name;
+      error.hidden = !wrong;
+      form.querySelectorAll(`[name="${error.dataset.error}"]`).forEach((field) => field.setAttribute('aria-invalid', String(wrong)));
+    });
+    if (name) form.querySelector<HTMLElement>(`[name="${name}"]`)?.focus();
+  }
+
+  form.addEventListener('change', (event) => {
+    const field = event.target as HTMLInputElement;
+    if (field.name !== 'platform') return;
+    const [phone, email] = hints[field.value];
+    (form.elements.namedItem('phone') as HTMLInputElement).placeholder = phone;
+    document.getElementById('email-hint')!.textContent = email;
+  });
+
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    showError(null);
+    fail.hidden = true;
+    button.disabled = true;
+    const data = new FormData(form);
+    try {
+      const response = await fetch(form.dataset.url!, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...Object.fromEntries(data), agree: data.has('agree') }),
+      });
+      if (response.ok) {
+        form.hidden = true;
+        done.hidden = false;
+        done.focus();
+        return;
+      }
+      const { error } = await response.json();
+      if (response.status === 400) return showError(error);
+      fail.textContent = response.status === 429 ? 'Too many tries. Wait a minute and try again.' : 'That did not work. Try again later.';
+      fail.hidden = false;
+    } catch {
+      fail.textContent = 'No connection. Try again.';
+      fail.hidden = false;
+    } finally {
+      button.disabled = false;
+    }
+  });
+</script>
