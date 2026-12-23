@@ -1,8 +1,14 @@
 ---
+import type { ImageMetadata } from 'astro';
 import { Image } from 'astro:assets';
 import Button from './Button.astro';
 import logo from '../assets/site/logo.webp';
 import { DISCORD_URL } from '../consts';
+import { LOCALES, localPath, splitPath } from '../i18n/locales.mjs';
+
+const { locale, path } = splitPath(Astro.url.pathname);
+
+const flags = import.meta.glob<{ default: ImageMetadata }>('../assets/site/flags/*.png', { eager: true });
 
 const links = [
   { href: '/#features', label: 'Features' },
@@ -20,6 +26,18 @@ const links = [
     {links.map((link) => <a href={link.href} class="font-bold hover:text-[#1a6ff0] transition-colors">{link.label}</a>)}
     <Button href="/#download" class="px-[22px] py-3 text-[15px]">Download</Button>
   </div>
+  <details id="languages" class="relative ml-4 mr-4 lg:mr-0 lg:ml-6">
+    <summary class="flex cursor-pointer list-none items-center py-2 [&::-webkit-details-marker]:hidden" aria-label="Language">
+      <Image src={flags[`../assets/site/flags/${locale}.png`].default} alt="" width={60} loading="eager" class="w-[30px] h-auto rounded-[5px] ring-1 ring-black/10" />
+    </summary>
+    <ul translate="no" class="absolute right-0 top-full mt-4 w-44 rounded-[20px] bg-white p-2 shadow-xl">
+      {Object.entries(LOCALES).map(([code, { name, lang }]) => (
+        <li>
+          <a href={localPath(code, path === '/404' ? '/' : path)} data-keep data-language={code} hreflang={lang} lang={lang} aria-current={code === locale ? 'true' : undefined} class="block rounded-xl px-4 py-2.5 font-bold hover:bg-[#f3f5f8] aria-[current=true]:bg-[#1a6ff0] aria-[current=true]:text-white">{name}</a>
+        </li>
+      ))}
+    </ul>
+  </details>
   <button type="button" id="nav-toggle" class="lg:hidden" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
     <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round">
       <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
@@ -40,5 +58,29 @@ const links = [
   toggle.addEventListener('click', () => {
     menu.hidden = !menu.hidden;
     toggle.setAttribute('aria-expanded', String(!menu.hidden));
+    languages.open = false;
+  });
+
+  const languages = document.getElementById('languages') as HTMLDetailsElement;
+
+  languages.addEventListener('click', (event) => {
+    const link = (event.target as HTMLElement).closest('a');
+    if (!link) return;
+    try {
+      localStorage.setItem('language', link.dataset.language!);
+    } catch {}
+    // Stay at the same part of the page
+    link.hash = location.hash;
+  });
+  languages.addEventListener('toggle', () => {
+    if (!languages.open) return;
+    menu.hidden = true;
+    toggle.setAttribute('aria-expanded', 'false');
+  });
+  document.addEventListener('click', (event) => {
+    if (!languages.contains(event.target as Node)) languages.open = false;
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') languages.open = false;
   });
 </script>

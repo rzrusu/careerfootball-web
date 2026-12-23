@@ -32,12 +32,12 @@ const big = layout !== 'row';
       ]}
     />
   )}
-  <div class:list={['flex flex-col justify-center gap-3', big ? 'p-[18px] lg:p-6' : 'p-3.5 lg:p-5']}>
-    <div class="flex items-center gap-2.5">
+  <div class:list={['min-w-0 flex flex-col justify-center gap-3', big ? 'p-[18px] lg:p-6' : 'p-3.5 lg:p-5']}>
+    <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1">
       <span class="rounded-full bg-[#e4f4d7] px-2.5 py-1 text-[11px] font-extrabold uppercase tracking-[0.06em] text-[#2e7d0f]">{type}</span>
       <span class="text-[13px] font-bold text-[#6b7075]">{date}</span>
     </div>
-    <h3 class:list={['font-black leading-[1.1] group-hover:text-[#1a6ff0] transition-colors', big ? 'text-2xl lg:text-[32px]' : 'text-[17px] lg:text-[22px]']}>{title}</h3>
+    <h3 class:list={['font-black leading-[1.1] break-words group-hover:text-[#1a6ff0] transition-colors', big ? 'text-2xl lg:text-[32px]' : 'text-[17px] lg:text-[22px]']}>{title}</h3>
     <p class:list={['font-medium text-[#55595e] leading-[1.4]', big ? 'text-[15px] lg:text-[17px]' : 'text-[13px] lg:text-[15px]']}>{description}</p>
   </div>
 </a>

@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import Footer from '../components/Footer.astro';
 import { APP_STORE_ID } from '../consts';
+import { LOCALES, localPath, splitPath } from '../i18n/locales.mjs';
 
 interface Props {
   title: string;
@@ -19,13 +20,14 @@ const { title, description, ogImage = defaultOgImage, noindex = false } = Astro.
 
 const fullTitle = Astro.props.fullTitle ?? `${title} | ${siteName}`;
 const ogTitle = Astro.props.ogTitle ?? fullTitle;
-const path = Astro.url.pathname.replace(/\/$/, '') || '/';
-const canonical = new URL(path, Astro.site).href;
+const { locale, path } = splitPath(Astro.url.pathname);
+const urlIn = (code: string) => new URL(localPath(code, path), Astro.site).href;
+const canonical = urlIn(locale);
 const ogImageUrl = new URL(ogImage.src, Astro.site).href;
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang={LOCALES[locale].lang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -33,6 +35,19 @@ const ogImageUrl = new URL(ogImage.src, Astro.site).href;
     {description && <meta name="description" content={description} />}
     <meta name="robots" content={noindex ? 'noindex' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'} />
     {!noindex && <link rel="canonical" href={canonical} />}
+    {!noindex && Object.entries(LOCALES).map(([code, { lang }]) => <link rel="alternate" hreflang={lang} href={urlIn(code)} />)}
+    {!noindex && <link rel="alternate" hreflang="x-default" href={urlIn('en')} />}
+    <!-- English pages move to the visitor's language: the one picked in the top bar, else the first of the browser's that we have. ?en stays in English. Not on the 404 page, which any address can show: it would never stop. -->
+    {locale === 'en' && path !== '/404' && (
+      <script is:inline define:vars={{ codes: Object.keys(LOCALES) }}>
+        let picked;
+        try { picked = localStorage.getItem('language'); } catch {}
+        const code = picked ?? navigator.languages.map((l) => l.slice(0, 2).toLowerCase()).find((l) => codes.includes(l));
+        if (codes.includes(code) && code !== 'en' && location.search !== '?en') {
+          location.replace(`/${code}${location.pathname.replace(/\/$/, '')}${location.search}${location.hash}`);
+        }
+      </script>
+    )}
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
     <meta name="apple-itunes-app" content={`app-id=${APP_STORE_ID}`} />
 

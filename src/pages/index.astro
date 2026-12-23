@@ -50,7 +50,7 @@ const posts = (await getCollection('blog')).sort((a, b) => Date.parse(b.data.dat
 const [latest, ...older] = posts;
 const sidePosts = older.slice(0, 2);
 
-const stats = [['50+', 'Leagues'], ['800+', 'Clubs'], ['24', 'Countries']];
+const stats = [['60+', 'Leagues'], ['1000+', 'Clubs'], ['34', 'Countries']];
 
 // Half and full size of a cut-out, so Astro never upscales it
 const widths = (img: ImageMetadata) => [Math.round(img.width / 2), img.width];
@@ -91,7 +91,7 @@ const lead = 'text-[17px] lg:text-xl font-medium leading-[1.45]';
 <Base title="From Prospect to Legend" {description}>
   <section class="stadium relative overflow-hidden px-4 pt-[38px] lg:pt-[58px]" style="--shade: linear-gradient(90deg, rgba(5,23,59,.86), rgba(5,23,59,.68) 45%, rgba(5,23,59,.2));">
     <Nav />
-    <div class="relative max-w-[1200px] mx-auto mt-[76px] lg:mt-16 grid lg:grid-cols-[648px_1fr] gap-9 lg:gap-8 items-center">
+    <div class="relative max-w-[1200px] mx-auto mt-[76px] lg:mt-16 grid grid-cols-1 lg:grid-cols-[minmax(0,648fr)_minmax(0,520fr)] gap-9 lg:gap-8 items-center">
       <div class="relative z-10 flex flex-col gap-6 lg:gap-8">
         <div class="flex flex-col gap-2.5 lg:gap-3.5">
           <p class="text-[13px] lg:text-base font-extrabold uppercase tracking-[0.08em] text-[#ffd140]">Out Now on iOS and Android</p>
@@ -143,7 +143,7 @@ const lead = 'text-[17px] lg:text-xl font-medium leading-[1.45]';
           <Button href="/blog" variant="dark" class="px-4 lg:px-[22px] py-[9px] lg:py-3 text-sm lg:text-base">View All</Button>
         </div>
         {sidePosts.length ? (
-          <div class="grid lg:grid-cols-[720px_1fr] gap-[18px] lg:gap-6">
+          <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,720fr)_minmax(0,456fr)] gap-[18px] lg:gap-6">
             <PostCard post={latest} sizes="(min-width: 1024px) 720px, 100vw" />
             <div class="flex flex-col gap-[18px] lg:gap-6">
               {sidePosts.map((post) => <PostCard {post} layout="row" sizes="150px" />)}
@@ -157,7 +157,7 @@ const lead = 'text-[17px] lg:text-xl font-medium leading-[1.45]';
   )}
 
   <section id="features" class="bg-[#f3f5f8] px-4 py-14 lg:py-24 scroll-mt-4">
-    <div class="max-w-[1200px] mx-auto grid lg:grid-cols-[468px_660px] gap-8 lg:gap-[72px] items-center">
+    <div class="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-[minmax(0,468fr)_minmax(0,660fr)] gap-8 lg:gap-[72px] items-center">
       <div class="flex flex-col gap-4 lg:gap-[22px]">
         <p class:list={[eyebrow, 'text-[#1f8a2c]']}>Match Engine</p>
         <h2 class="text-[38px] lg:text-[56px] font-black leading-[1.02]">Score It Yourself</h2>
@@ -201,7 +201,7 @@ const lead = 'text-[17px] lg:text-xl font-medium leading-[1.45]';
   </section>
 
   <section class="relative overflow-hidden bg-gradient-to-b from-[#0a1838] to-[#123a8c] px-4 py-14 lg:py-24">
-    <div class="max-w-[1200px] mx-auto grid lg:grid-cols-[1fr_560px] gap-8 lg:gap-16 items-center">
+    <div class="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-[minmax(0,576fr)_minmax(0,560fr)] gap-8 lg:gap-16 items-center">
       <div class="relative z-10 flex flex-col gap-3.5 lg:gap-5">
         <p class:list={[eyebrow, 'text-[#6fb4ff]']}>Transfers</p>
         <h2 class="text-[38px] lg:text-[64px] font-black text-white leading-none">Sign for Your Dream Club</h2>
@@ -218,7 +218,7 @@ const lead = 'text-[17px] lg:text-xl font-medium leading-[1.45]';
   </section>
 
   <section class="bg-[#fff9f2] px-4 py-14 lg:py-[104px]">
-    <div class="max-w-[1200px] mx-auto grid lg:grid-cols-[600px_1fr] gap-8 lg:gap-[72px] items-center">
+    <div class="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-[minmax(0,600fr)_minmax(0,528fr)] gap-8 lg:gap-[72px] items-center">
       <div class="lg:order-2 flex flex-col gap-4 lg:gap-6">
         <div class="flex flex-col gap-3.5 lg:gap-4">
           <p class:list={[eyebrow, 'text-[#b8254f]']}>Life Off the Pitch</p>
@@ -245,7 +245,7 @@ const lead = 'text-[17px] lg:text-xl font-medium leading-[1.45]';
   </section>
 
   <section class="relative overflow-hidden px-4 py-14 lg:py-[104px]">
-    <div class="max-w-[1200px] mx-auto grid lg:grid-cols-[1fr_600px] gap-8 lg:gap-[72px] items-center">
+    <div class="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-[minmax(0,528fr)_minmax(0,600fr)] gap-8 lg:gap-[72px] items-center">
       <div class="flex flex-col gap-3.5 lg:gap-5">
         <p class:list={[eyebrow, 'text-[#d42a3c]']}>International</p>
         <h2 class="text-[38px] lg:text-[56px] font-black leading-[1.02]">Play for Your Country</h2>
@@ -261,7 +261,7 @@ const lead = 'text-[17px] lg:text-xl font-medium leading-[1.45]';
   </section>
 
   <section class="bg-[#f4efff] px-4 py-14 lg:py-[104px]">
-    <div class="max-w-[1200px] mx-auto grid lg:grid-cols-[600px_1fr] gap-8 lg:gap-[72px] items-center">
+    <div class="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-[minmax(0,600fr)_minmax(0,528fr)] gap-8 lg:gap-[72px] items-center">
       <div class="lg:order-2 flex flex-col gap-3.5 lg:gap-5">
         <p class:list={[eyebrow, 'text-[#6a35d9]']}>Money</p>
         <h2 class="text-[38px] lg:text-[56px] font-black leading-[1.02]">Spend Your Millions</h2>
@@ -342,7 +342,7 @@ const lead = 'text-[17px] lg:text-xl font-medium leading-[1.45]';
           <button type="submit" class="btn btn-secondary px-8 py-4 text-lg whitespace-nowrap disabled:opacity-70">Sign Up</button>
         </div>
         <p class="text-[13px] lg:text-sm font-medium text-white/75 leading-[1.45]">We'll only email you about Pro Footballer Life, and you can unsubscribe at any time. See our <a href="/privacy-policy#mailing-list" class="underline">privacy policy</a>.</p>
-        <p id="signup-status" role="status" aria-live="polite" class="empty:hidden rounded-2xl bg-white/15 px-5 py-4 font-bold text-white"></p>
+        <p id="signup-status" data-text-done="You're nearly on the list. Check your inbox and confirm your email address." data-text-fail="Something went wrong. Please try again, or email hello@halflantern.com." role="status" aria-live="polite" class="empty:hidden rounded-2xl bg-white/15 px-5 py-4 font-bold text-white"></p>
       </form>
     </div>
   </section>
@@ -378,9 +378,9 @@ const lead = 'text-[17px] lg:text-xl font-medium leading-[1.45]';
       const body = new URLSearchParams(new FormData(form) as unknown as Record<string, string>);
       await fetch(form.action, { method: 'POST', mode: 'no-cors', body });
       form.reset();
-      status.textContent = "You're nearly on the list. Check your inbox and confirm your email address.";
+      status.textContent = status.dataset.textDone!;
     } catch {
-      status.textContent = 'Something went wrong. Please try again, or email hello@halflantern.com.';
+      status.textContent = status.dataset.textFail!;
     } finally {
       button.disabled = false;
     }

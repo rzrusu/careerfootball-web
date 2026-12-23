@@ -1,6 +1,7 @@
 // https://astro.build/config
 import { defineConfig } from 'astro/config';
 import mdx from '@astrojs/mdx';
+import languages from './src/i18n/integration.mjs';
 import rehypeAutolinkHeadings from 'rehype-autolink-headings';
 
 // Post images fill the article column; a paragraph holding only a link becomes a card
@@ -22,7 +23,7 @@ function rehypeArticle() {
 
 export default defineConfig({
   site: 'https://profootballerlife.com',
-  integrations: [mdx()],
+  integrations: [mdx(), languages()],
   redirects: {
     '/terms-of-service': '/terms',
   },

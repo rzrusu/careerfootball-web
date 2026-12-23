@@ -13,7 +13,7 @@ export const shortDescription =
 export const description = [
   'Pro Footballer Life is a football career game where you are one player, not the manager. Create your footballer, impress the scouts at an open trial, sign your first deal and fight your way from the bench into the first team.',
   'The big moments are yours to play. Take the shot, bend the free kick, step up for the penalty, thread the pass or win the tackle, each as a quick one-thumb mini-game. Play well and your match rating climbs. Miss and the fans will remember it.',
-  'Football is only half of it. Date, marry and raise a family, make friends and fall out with them, and spend your wages on homes, cars and more. With over 800 clubs in 24 countries, no two careers play out the same way.',
+  'Football is only half of it. Date, marry and raise a family, make friends and fall out with them, and spend your wages on homes, cars and more. With over 1,000 clubs in 34 countries, no two careers play out the same way.',
 ];
 
 export const facts: [string, string][] = [
@@ -31,9 +31,9 @@ export const facts: [string, string][] = [
 ];
 
 export const stats: [string, string][] = [
-  ['50+', 'Leagues'],
-  ['800+', 'Clubs'],
-  ['24', 'Countries'],
+  ['60+', 'Leagues'],
+  ['1000+', 'Clubs'],
+  ['34', 'Countries'],
 ];
 
 export const features: [string, string][] = [
@@ -48,7 +48,7 @@ export const features: [string, string][] = [
 ];
 
 export const business =
-  'Pro Footballer Life is free to play, with no ads during matches. Players can watch an optional ad for a small in-game help, buy No Ads to remove the rest, or get Wonderkid Mode to start as a top talent with no ads. XP and in-game money are never sold.';
+  'Pro Footballer Life is free to play, with no ads during matches. Players can watch an optional ad for a small in-game help, buy No Ads to remove the rest, or get Premium to also pick their starting club, get a better agent and use save points. XP and in-game money are never sold.';
 
 export const about =
   'Half Lantern is an independent studio making games for mobile. Pro Footballer Life is its football career game.';

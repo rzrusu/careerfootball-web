@@ -5863,6 +5863,1553 @@
       "logo": "",
       "city": "Al-Ahsa",
       "league": "Saudi First Division"
+    },
+    "bra_flamengo": {
+      "name": "Rio Vermelho",
+      "shortName": "Rio Vermelho",
+      "logo": "",
+      "city": "Rio de Janeiro",
+      "league": "Liga Brasil"
+    },
+    "bra_palmeiras": {
+      "name": "São Paulo Verde",
+      "shortName": "SP Verde",
+      "logo": "",
+      "city": "São Paulo",
+      "league": "Liga Brasil"
+    },
+    "bra_cruzeiro": {
+      "name": "Belo Horizonte Azul",
+      "shortName": "BH Azul",
+      "logo": "",
+      "city": "Belo Horizonte",
+      "league": "Liga Brasil"
+    },
+    "bra_fluminense": {
+      "name": "Rio Grená",
+      "shortName": "Rio Grená",
+      "logo": "",
+      "city": "Rio de Janeiro",
+      "league": "Liga Brasil"
+    },
+    "bra_atletico_mg": {
+      "name": "Belo Horizonte Preto",
+      "shortName": "BH Preto",
+      "logo": "",
+      "city": "Belo Horizonte",
+      "league": "Liga Brasil"
+    },
+    "bra_sao_paulo": {
+      "name": "São Paulo",
+      "shortName": "São Paulo",
+      "logo": "",
+      "city": "São Paulo",
+      "league": "Liga Brasil"
+    },
+    "bra_bahia": {
+      "name": "Salvador Azul",
+      "shortName": "Salvador Azul",
+      "logo": "",
+      "city": "Salvador",
+      "league": "Liga Brasil"
+    },
+    "bra_corinthians": {
+      "name": "São Paulo Leste",
+      "shortName": "SP Leste",
+      "logo": "",
+      "city": "São Paulo",
+      "league": "Liga Brasil"
+    },
+    "bra_gremio": {
+      "name": "Porto Alegre Azul",
+      "shortName": "POA Azul",
+      "logo": "",
+      "city": "Porto Alegre",
+      "league": "Liga Brasil"
+    },
+    "bra_bragantino": {
+      "name": "Bragança Paulista",
+      "shortName": "Bragança",
+      "logo": "",
+      "city": "Bragança Paulista",
+      "league": "Liga Brasil"
+    },
+    "bra_santos": {
+      "name": "Santos",
+      "shortName": "Santos",
+      "logo": "",
+      "city": "Santos",
+      "league": "Liga Brasil"
+    },
+    "bra_vasco": {
+      "name": "Rio Norte",
+      "shortName": "Rio Norte",
+      "logo": "",
+      "city": "Rio de Janeiro",
+      "league": "Liga Brasil"
+    },
+    "bra_athletico_pr": {
+      "name": "Curitiba Vermelho",
+      "shortName": "CWB Vermelho",
+      "logo": "",
+      "city": "Curitiba",
+      "league": "Liga Brasil"
+    },
+    "bra_fortaleza": {
+      "name": "Fortaleza",
+      "shortName": "Fortaleza",
+      "logo": "",
+      "city": "Fortaleza",
+      "league": "Liga Brasil"
+    },
+    "bra_coritiba": {
+      "name": "Curitiba Verde",
+      "shortName": "Curitiba Verde",
+      "logo": "",
+      "city": "Curitiba",
+      "league": "Liga Brasil"
+    },
+    "bra_vitoria": {
+      "name": "Salvador Vermelho",
+      "shortName": "SSA Vermelho",
+      "logo": "",
+      "city": "Salvador",
+      "league": "Liga Brasil"
+    },
+    "bra_mirassol": {
+      "name": "Mirassol",
+      "shortName": "Mirassol",
+      "logo": "",
+      "city": "Mirassol",
+      "league": "Liga Brasil"
+    },
+    "bra_juventude": {
+      "name": "Caxias do Sul Verde",
+      "shortName": "Caxias Verde",
+      "logo": "",
+      "city": "Caxias do Sul",
+      "league": "Liga Brasil"
+    },
+    "bra_novorizontino": {
+      "name": "Novo Horizonte",
+      "shortName": "Novo Horizonte",
+      "logo": "",
+      "city": "Novo Horizonte",
+      "league": "Liga Brasil"
+    },
+    "bra_vila_nova": {
+      "name": "Goiânia Vermelho",
+      "shortName": "GYN Vermelho",
+      "logo": "",
+      "city": "Goiânia",
+      "league": "Liga Brasil"
+    },
+    "bra_botafogo": {
+      "name": "Rio Sul",
+      "shortName": "Rio Sul",
+      "logo": "",
+      "city": "Rio de Janeiro",
+      "league": "Liga Brasil 2"
+    },
+    "bra_internacional": {
+      "name": "Porto Alegre Vermelho",
+      "shortName": "POA Vermelho",
+      "logo": "",
+      "city": "Porto Alegre",
+      "league": "Liga Brasil 2"
+    },
+    "bra_sport": {
+      "name": "Recife Vermelho",
+      "shortName": "REC Vermelho",
+      "logo": "",
+      "city": "Recife",
+      "league": "Liga Brasil 2"
+    },
+    "bra_ceara": {
+      "name": "Fortaleza Preto",
+      "shortName": "Ftz Preto",
+      "logo": "",
+      "city": "Fortaleza",
+      "league": "Liga Brasil 2"
+    },
+    "bra_atletico_go": {
+      "name": "Goiânia Oeste",
+      "shortName": "Goiânia Oeste",
+      "logo": "",
+      "city": "Goiânia",
+      "league": "Liga Brasil 2"
+    },
+    "bra_remo": {
+      "name": "Belém Azul",
+      "shortName": "Belém Azul",
+      "logo": "",
+      "city": "Belém",
+      "league": "Liga Brasil 2"
+    },
+    "bra_chapecoense": {
+      "name": "Chapecó",
+      "shortName": "Chapecó",
+      "logo": "",
+      "city": "Chapecó",
+      "league": "Liga Brasil 2"
+    },
+    "bra_criciuma": {
+      "name": "Criciúma",
+      "shortName": "Criciúma",
+      "logo": "",
+      "city": "Criciúma",
+      "league": "Liga Brasil 2"
+    },
+    "bra_goias": {
+      "name": "Goiânia Verde",
+      "shortName": "Goiânia Verde",
+      "logo": "",
+      "city": "Goiânia",
+      "league": "Liga Brasil 2"
+    },
+    "bra_cuiaba": {
+      "name": "Cuiabá",
+      "shortName": "Cuiabá",
+      "logo": "",
+      "city": "Cuiabá",
+      "league": "Liga Brasil 2"
+    },
+    "bra_crb": {
+      "name": "Maceió",
+      "shortName": "Maceió",
+      "logo": "",
+      "city": "Maceió",
+      "league": "Liga Brasil 2"
+    },
+    "bra_operario_pr": {
+      "name": "Ponta Grossa",
+      "shortName": "Ponta Grossa",
+      "logo": "",
+      "city": "Ponta Grossa",
+      "league": "Liga Brasil 2"
+    },
+    "bra_nautico": {
+      "name": "Recife Branco",
+      "shortName": "Recife Branco",
+      "logo": "",
+      "city": "Recife",
+      "league": "Liga Brasil 2"
+    },
+    "bra_sao_bernardo": {
+      "name": "São Bernardo",
+      "shortName": "São Bernardo",
+      "logo": "",
+      "city": "São Bernardo do Campo",
+      "league": "Liga Brasil 2"
+    },
+    "bra_botafogo_sp": {
+      "name": "Ribeirão Preto",
+      "shortName": "Ribeirão Preto",
+      "logo": "",
+      "city": "Ribeirão Preto",
+      "league": "Liga Brasil 2"
+    },
+    "bra_athletic_mg": {
+      "name": "São João del-Rei",
+      "shortName": "São João",
+      "logo": "",
+      "city": "São João del-Rei",
+      "league": "Liga Brasil 2"
+    },
+    "bra_santa_cruz": {
+      "name": "Recife Norte",
+      "shortName": "Recife Norte",
+      "logo": "",
+      "city": "Recife",
+      "league": "Liga Brasil 2"
+    },
+    "bra_ferroviaria": {
+      "name": "Araraquara",
+      "shortName": "Araraquara",
+      "logo": "",
+      "city": "Araraquara",
+      "league": "Liga Brasil 2"
+    },
+    "bra_maringa": {
+      "name": "Maringá",
+      "shortName": "Maringá",
+      "logo": "",
+      "city": "Maringá",
+      "league": "Liga Brasil 2"
+    },
+    "bra_inter_limeira": {
+      "name": "Limeira",
+      "shortName": "Limeira",
+      "logo": "",
+      "city": "Limeira",
+      "league": "Liga Brasil 2"
+    },
+    "bra_america_mg": {
+      "name": "Belo Horizonte Verde",
+      "shortName": "BH Verde",
+      "logo": "",
+      "city": "Belo Horizonte",
+      "league": "Liga Brasil 3"
+    },
+    "bra_avai": {
+      "name": "Florianópolis Azul",
+      "shortName": "Floripa Azul",
+      "logo": "",
+      "city": "Florianópolis",
+      "league": "Liga Brasil 3"
+    },
+    "bra_ponte_preta": {
+      "name": "Campinas Leste",
+      "shortName": "Campinas Leste",
+      "logo": "",
+      "city": "Campinas",
+      "league": "Liga Brasil 3"
+    },
+    "bra_paysandu": {
+      "name": "Belém Celeste",
+      "shortName": "Belém Celeste",
+      "logo": "",
+      "city": "Belém",
+      "league": "Liga Brasil 3"
+    },
+    "bra_londrina": {
+      "name": "Londrina",
+      "shortName": "Londrina",
+      "logo": "",
+      "city": "Londrina",
+      "league": "Liga Brasil 3"
+    },
+    "bra_guarani": {
+      "name": "Campinas Verde",
+      "shortName": "Campinas Verde",
+      "logo": "",
+      "city": "Campinas",
+      "league": "Liga Brasil 3"
+    },
+    "bra_figueirense": {
+      "name": "Florianópolis Preto",
+      "shortName": "Floripa Preto",
+      "logo": "",
+      "city": "Florianópolis",
+      "league": "Liga Brasil 3"
+    },
+    "bra_botafogo_pb": {
+      "name": "João Pessoa",
+      "shortName": "João Pessoa",
+      "logo": "",
+      "city": "João Pessoa",
+      "league": "Liga Brasil 3"
+    },
+    "bra_brusque": {
+      "name": "Brusque",
+      "shortName": "Brusque",
+      "logo": "",
+      "city": "Brusque",
+      "league": "Liga Brasil 3"
+    },
+    "bra_amazonas": {
+      "name": "Manaus Amarelo",
+      "shortName": "Manaus Amarelo",
+      "logo": "",
+      "city": "Manaus",
+      "league": "Liga Brasil 3"
+    },
+    "bra_ituano": {
+      "name": "Itu",
+      "shortName": "Itu",
+      "logo": "",
+      "city": "Itu",
+      "league": "Liga Brasil 3"
+    },
+    "bra_volta_redonda": {
+      "name": "Volta Redonda",
+      "shortName": "Volta Redonda",
+      "logo": "",
+      "city": "Volta Redonda",
+      "league": "Liga Brasil 3"
+    },
+    "bra_abc": {
+      "name": "Natal",
+      "shortName": "Natal",
+      "logo": "",
+      "city": "Natal",
+      "league": "Liga Brasil 3"
+    },
+    "bra_caxias": {
+      "name": "Caxias Grená",
+      "shortName": "Caxias Grená",
+      "logo": "",
+      "city": "Caxias do Sul",
+      "league": "Liga Brasil 3"
+    },
+    "bra_floresta": {
+      "name": "Fortaleza Verde",
+      "shortName": "Ftz Verde",
+      "logo": "",
+      "city": "Fortaleza",
+      "league": "Liga Brasil 3"
+    },
+    "bra_ypiranga_rs": {
+      "name": "Erechim",
+      "shortName": "Erechim",
+      "logo": "",
+      "city": "Erechim",
+      "league": "Liga Brasil 3"
+    },
+    "bra_maranhao": {
+      "name": "São Luís",
+      "shortName": "São Luís",
+      "logo": "",
+      "city": "São Luís",
+      "league": "Liga Brasil 3"
+    },
+    "bra_barra": {
+      "name": "Balneário Camboriú",
+      "shortName": "Camboriú",
+      "logo": "",
+      "city": "Balneário Camboriú",
+      "league": "Liga Brasil 3"
+    },
+    "bra_anapolis": {
+      "name": "Anápolis",
+      "shortName": "Anápolis",
+      "logo": "",
+      "city": "Anápolis",
+      "league": "Liga Brasil 3"
+    },
+    "bra_uberlandia": {
+      "name": "Uberlândia",
+      "shortName": "Uberlândia",
+      "logo": "",
+      "city": "Uberlândia",
+      "league": "Liga Brasil 3"
+    },
+    "bra_asa": {
+      "name": "Arapiraca",
+      "shortName": "Arapiraca",
+      "logo": "",
+      "city": "Arapiraca",
+      "league": "Liga Brasil 3"
+    },
+    "bra_gama": {
+      "name": "Gama",
+      "shortName": "Gama",
+      "logo": "",
+      "city": "Gama",
+      "league": "Liga Brasil 3"
+    },
+    "bra_nacional_am": {
+      "name": "Manaus Azul",
+      "shortName": "Manaus Azul",
+      "logo": "",
+      "city": "Manaus",
+      "league": "Liga Brasil 3"
+    },
+    "bra_goiatuba": {
+      "name": "Goiatuba",
+      "shortName": "Goiatuba",
+      "logo": "",
+      "city": "Goiatuba",
+      "league": "Liga Brasil 3"
+    },
+    "arg_river_plate": {
+      "name": "Buenos Aires Norte",
+      "shortName": "BA Norte",
+      "logo": "",
+      "city": "Buenos Aires",
+      "league": "Liga Argentina"
+    },
+    "arg_boca_juniors": {
+      "name": "Buenos Aires Azul",
+      "shortName": "BA Azul",
+      "logo": "",
+      "city": "Buenos Aires",
+      "league": "Liga Argentina"
+    },
+    "arg_racing_club": {
+      "name": "Avellaneda Celeste",
+      "shortName": "AV Celeste",
+      "logo": "",
+      "city": "Avellaneda",
+      "league": "Liga Argentina"
+    },
+    "arg_estudiantes_lp": {
+      "name": "La Plata Rojo",
+      "shortName": "La Plata Rojo",
+      "logo": "",
+      "city": "La Plata",
+      "league": "Liga Argentina"
+    },
+    "arg_velez_sarsfield": {
+      "name": "Buenos Aires Oeste",
+      "shortName": "BA Oeste",
+      "logo": "",
+      "city": "Buenos Aires",
+      "league": "Liga Argentina"
+    },
+    "arg_talleres": {
+      "name": "Córdoba Azul",
+      "shortName": "Córdoba Azul",
+      "logo": "",
+      "city": "Córdoba",
+      "league": "Liga Argentina"
+    },
+    "arg_rosario_central": {
+      "name": "Rosario Azul",
+      "shortName": "Rosario Azul",
+      "logo": "",
+      "city": "Rosario",
+      "league": "Liga Argentina"
+    },
+    "arg_independiente": {
+      "name": "Avellaneda Rojo",
+      "shortName": "AV Rojo",
+      "logo": "",
+      "city": "Avellaneda",
+      "league": "Liga Argentina"
+    },
+    "arg_san_lorenzo": {
+      "name": "Buenos Aires Azulgrana",
+      "shortName": "BA Azulgrana",
+      "logo": "",
+      "city": "Buenos Aires",
+      "league": "Liga Argentina"
+    },
+    "arg_lanus": {
+      "name": "Lanús",
+      "shortName": "Lanús",
+      "logo": "",
+      "city": "Lanús",
+      "league": "Liga Argentina"
+    },
+    "arg_belgrano": {
+      "name": "Córdoba Celeste",
+      "shortName": "CBA Celeste",
+      "logo": "",
+      "city": "Córdoba",
+      "league": "Liga Argentina"
+    },
+    "arg_argentinos_juniors": {
+      "name": "Buenos Aires Rojo",
+      "shortName": "BA Rojo",
+      "logo": "",
+      "city": "Buenos Aires",
+      "league": "Liga Argentina"
+    },
+    "arg_newells_old_boys": {
+      "name": "Rosario Rojo",
+      "shortName": "Rosario Rojo",
+      "logo": "",
+      "city": "Rosario",
+      "league": "Liga Argentina"
+    },
+    "arg_independiente_rivadavia": {
+      "name": "Mendoza Azul",
+      "shortName": "Mendoza Azul",
+      "logo": "",
+      "city": "Mendoza",
+      "league": "Liga Argentina"
+    },
+    "arg_huracan": {
+      "name": "Buenos Aires Blanco",
+      "shortName": "BA Blanco",
+      "logo": "",
+      "city": "Buenos Aires",
+      "league": "Liga Argentina"
+    },
+    "arg_godoy_cruz": {
+      "name": "Mendoza Sur",
+      "shortName": "Mendoza Sur",
+      "logo": "",
+      "city": "Mendoza",
+      "league": "Liga Argentina"
+    },
+    "arg_banfield": {
+      "name": "Lomas de Zamora",
+      "shortName": "Lomas",
+      "logo": "",
+      "city": "Lomas de Zamora",
+      "league": "Liga Argentina"
+    },
+    "arg_platense": {
+      "name": "Vicente López",
+      "shortName": "Vicente López",
+      "logo": "",
+      "city": "Vicente López",
+      "league": "Liga Argentina"
+    },
+    "arg_gimnasia_lp": {
+      "name": "La Plata Azul",
+      "shortName": "La Plata Azul",
+      "logo": "",
+      "city": "La Plata",
+      "league": "Liga Argentina"
+    },
+    "arg_union_sf": {
+      "name": "Santa Fe",
+      "shortName": "Santa Fe",
+      "logo": "",
+      "city": "Santa Fe",
+      "league": "Liga Argentina"
+    },
+    "arg_instituto": {
+      "name": "Córdoba Rojo",
+      "shortName": "Córdoba Rojo",
+      "logo": "",
+      "city": "Córdoba",
+      "league": "Liga Argentina"
+    },
+    "arg_defensa_y_justicia": {
+      "name": "Florencio Varela",
+      "shortName": "F. Varela",
+      "logo": "",
+      "city": "Florencio Varela",
+      "league": "Liga Argentina"
+    },
+    "arg_atletico_tucuman": {
+      "name": "Tucumán",
+      "shortName": "Tucumán",
+      "logo": "",
+      "city": "San Miguel de Tucumán",
+      "league": "Liga Argentina"
+    },
+    "arg_barracas_central": {
+      "name": "Buenos Aires Sur",
+      "shortName": "BA Sur",
+      "logo": "",
+      "city": "Buenos Aires",
+      "league": "Liga Argentina"
+    },
+    "arg_central_cordoba_sde": {
+      "name": "Santiago del Estero",
+      "shortName": "Sgo del Estero",
+      "logo": "",
+      "city": "Santiago del Estero",
+      "league": "Liga Argentina"
+    },
+    "arg_tigre": {
+      "name": "Victoria",
+      "shortName": "Victoria",
+      "logo": "",
+      "city": "Victoria",
+      "league": "Liga Argentina"
+    },
+    "arg_sarmiento_junin": {
+      "name": "Junín",
+      "shortName": "Junín",
+      "logo": "",
+      "city": "Junín",
+      "league": "Liga Argentina"
+    },
+    "arg_deportivo_riestra": {
+      "name": "Buenos Aires Negro",
+      "shortName": "BA Negro",
+      "logo": "",
+      "city": "Buenos Aires",
+      "league": "Liga Argentina"
+    },
+    "arg_gimnasia_mendoza": {
+      "name": "Mendoza Negro",
+      "shortName": "Mendoza Negro",
+      "logo": "",
+      "city": "Mendoza",
+      "league": "Liga Argentina"
+    },
+    "col_atletico_nacional": {
+      "name": "Medellín Verde",
+      "shortName": "Medellín Verde",
+      "logo": "",
+      "city": "Medellín",
+      "league": "Liga Colombia"
+    },
+    "col_millonarios": {
+      "name": "Bogotá Azul",
+      "shortName": "Bogotá Azul",
+      "logo": "",
+      "city": "Bogotá",
+      "league": "Liga Colombia"
+    },
+    "col_america_cali": {
+      "name": "Cali Rojo",
+      "shortName": "Cali Rojo",
+      "logo": "",
+      "city": "Cali",
+      "league": "Liga Colombia"
+    },
+    "col_junior": {
+      "name": "Barranquilla",
+      "shortName": "Barranquilla",
+      "logo": "",
+      "city": "Barranquilla",
+      "league": "Liga Colombia"
+    },
+    "col_tolima": {
+      "name": "Ibagué",
+      "shortName": "Ibagué",
+      "logo": "",
+      "city": "Ibagué",
+      "league": "Liga Colombia"
+    },
+    "col_independiente_medellin": {
+      "name": "Medellín Rojo",
+      "shortName": "Medellín Rojo",
+      "logo": "",
+      "city": "Medellín",
+      "league": "Liga Colombia"
+    },
+    "col_santa_fe": {
+      "name": "Bogotá Rojo",
+      "shortName": "Bogotá Rojo",
+      "logo": "",
+      "city": "Bogotá",
+      "league": "Liga Colombia"
+    },
+    "col_deportivo_cali": {
+      "name": "Cali Verde",
+      "shortName": "Cali Verde",
+      "logo": "",
+      "city": "Cali",
+      "league": "Liga Colombia"
+    },
+    "col_bucaramanga": {
+      "name": "Bucaramanga",
+      "shortName": "Bucaramanga",
+      "logo": "",
+      "city": "Bucaramanga",
+      "league": "Liga Colombia"
+    },
+    "col_once_caldas": {
+      "name": "Manizales",
+      "shortName": "Manizales",
+      "logo": "",
+      "city": "Manizales",
+      "league": "Liga Colombia"
+    },
+    "col_aguilas_doradas": {
+      "name": "Rionegro",
+      "shortName": "Rionegro",
+      "logo": "",
+      "city": "Rionegro",
+      "league": "Liga Colombia"
+    },
+    "col_pasto": {
+      "name": "Pasto",
+      "shortName": "Pasto",
+      "logo": "",
+      "city": "Pasto",
+      "league": "Liga Colombia"
+    },
+    "col_cucuta": {
+      "name": "Cúcuta",
+      "shortName": "Cúcuta",
+      "logo": "",
+      "city": "Cúcuta",
+      "league": "Liga Colombia"
+    },
+    "col_alianza": {
+      "name": "Valledupar",
+      "shortName": "Valledupar",
+      "logo": "",
+      "city": "Valledupar",
+      "league": "Liga Colombia"
+    },
+    "col_pereira": {
+      "name": "Pereira",
+      "shortName": "Pereira",
+      "logo": "",
+      "city": "Pereira",
+      "league": "Liga Colombia"
+    },
+    "col_llaneros": {
+      "name": "Villavicencio",
+      "shortName": "Villavicencio",
+      "logo": "",
+      "city": "Villavicencio",
+      "league": "Liga Colombia"
+    },
+    "col_fortaleza_ceif": {
+      "name": "Bogotá Sur",
+      "shortName": "Bogotá Sur",
+      "logo": "",
+      "city": "Bogotá",
+      "league": "Liga Colombia"
+    },
+    "col_internacional_bogota": {
+      "name": "Bogotá Norte",
+      "shortName": "Bogotá Norte",
+      "logo": "",
+      "city": "Bogotá",
+      "league": "Liga Colombia"
+    },
+    "col_quindio": {
+      "name": "Armenia",
+      "shortName": "Armenia",
+      "logo": "",
+      "city": "Armenia",
+      "league": "Liga Colombia"
+    },
+    "col_real_cartagena": {
+      "name": "Cartagena",
+      "shortName": "Cartagena",
+      "logo": "",
+      "city": "Cartagena",
+      "league": "Liga Colombia"
+    },
+    "chl_colo_colo": {
+      "name": "Santiago Blanco",
+      "shortName": "Stgo Blanco",
+      "logo": "",
+      "city": "Santiago",
+      "league": "Liga Chile"
+    },
+    "chl_universidad_de_chile": {
+      "name": "Santiago Azul",
+      "shortName": "Stgo Azul",
+      "logo": "",
+      "city": "Santiago",
+      "league": "Liga Chile"
+    },
+    "chl_universidad_catolica": {
+      "name": "Las Condes",
+      "shortName": "Las Condes",
+      "logo": "",
+      "city": "Santiago",
+      "league": "Liga Chile"
+    },
+    "chl_coquimbo_unido": {
+      "name": "Coquimbo",
+      "shortName": "Coquimbo",
+      "logo": "",
+      "city": "Coquimbo",
+      "league": "Liga Chile"
+    },
+    "chl_everton": {
+      "name": "Viña del Mar",
+      "shortName": "Viña del Mar",
+      "logo": "",
+      "city": "Viña del Mar",
+      "league": "Liga Chile"
+    },
+    "chl_deportes_limache": {
+      "name": "Limache",
+      "shortName": "Limache",
+      "logo": "",
+      "city": "Limache",
+      "league": "Liga Chile"
+    },
+    "chl_nublense": {
+      "name": "Chillán",
+      "shortName": "Chillán",
+      "logo": "",
+      "city": "Chillán",
+      "league": "Liga Chile"
+    },
+    "chl_deportes_la_serena": {
+      "name": "La Serena",
+      "shortName": "La Serena",
+      "logo": "",
+      "city": "La Serena",
+      "league": "Liga Chile"
+    },
+    "chl_ohiggins": {
+      "name": "Rancagua",
+      "shortName": "Rancagua",
+      "logo": "",
+      "city": "Rancagua",
+      "league": "Liga Chile"
+    },
+    "chl_palestino": {
+      "name": "La Cisterna",
+      "shortName": "La Cisterna",
+      "logo": "",
+      "city": "Santiago",
+      "league": "Liga Chile"
+    },
+    "chl_huachipato": {
+      "name": "Talcahuano",
+      "shortName": "Talcahuano",
+      "logo": "",
+      "city": "Talcahuano",
+      "league": "Liga Chile"
+    },
+    "chl_audax_italiano": {
+      "name": "La Florida",
+      "shortName": "La Florida",
+      "logo": "",
+      "city": "Santiago",
+      "league": "Liga Chile"
+    },
+    "chl_cobreloa": {
+      "name": "Calama",
+      "shortName": "Calama",
+      "logo": "",
+      "city": "Calama",
+      "league": "Liga Chile"
+    },
+    "chl_cobresal": {
+      "name": "El Salvador Naranja",
+      "shortName": "El Salvador",
+      "logo": "",
+      "city": "El Salvador",
+      "league": "Liga Chile"
+    },
+    "chl_deportes_concepcion": {
+      "name": "Concepción",
+      "shortName": "Concepción",
+      "logo": "",
+      "city": "Concepción",
+      "league": "Liga Chile"
+    },
+    "chl_san_luis": {
+      "name": "Quillota",
+      "shortName": "Quillota",
+      "logo": "",
+      "city": "Quillota",
+      "league": "Liga Chile"
+    },
+    "ury_penarol": {
+      "name": "Montevideo Amarillo",
+      "shortName": "Mvd Amarillo",
+      "logo": "",
+      "city": "Montevideo",
+      "league": "Liga Uruguay"
+    },
+    "ury_nacional": {
+      "name": "Montevideo Blanco",
+      "shortName": "Mvd Blanco",
+      "logo": "",
+      "city": "Montevideo",
+      "league": "Liga Uruguay"
+    },
+    "ury_defensor_sporting": {
+      "name": "Montevideo Violeta",
+      "shortName": "Mvd Violeta",
+      "logo": "",
+      "city": "Montevideo",
+      "league": "Liga Uruguay"
+    },
+    "ury_montevideo_city_torque": {
+      "name": "Montevideo Celeste",
+      "shortName": "Mvd Celeste",
+      "logo": "",
+      "city": "Montevideo",
+      "league": "Liga Uruguay"
+    },
+    "ury_liverpool_mvd": {
+      "name": "Montevideo Negro",
+      "shortName": "Mvd Negro",
+      "logo": "",
+      "city": "Montevideo",
+      "league": "Liga Uruguay"
+    },
+    "ury_montevideo_wanderers": {
+      "name": "Montevideo Norte",
+      "shortName": "Mvd Norte",
+      "logo": "",
+      "city": "Montevideo",
+      "league": "Liga Uruguay"
+    },
+    "ury_plaza_colonia": {
+      "name": "Colonia del Sacramento",
+      "shortName": "Colonia",
+      "logo": "",
+      "city": "Colonia del Sacramento",
+      "league": "Liga Uruguay"
+    },
+    "ury_deportivo_maldonado": {
+      "name": "Maldonado",
+      "shortName": "Maldonado",
+      "logo": "",
+      "city": "Maldonado",
+      "league": "Liga Uruguay"
+    },
+    "ury_racing_mvd": {
+      "name": "Montevideo Verde",
+      "shortName": "Mvd Verde",
+      "logo": "",
+      "city": "Montevideo",
+      "league": "Liga Uruguay"
+    },
+    "ury_boston_river": {
+      "name": "Florida",
+      "shortName": "Florida",
+      "logo": "",
+      "city": "Florida",
+      "league": "Liga Uruguay"
+    },
+    "ury_juventud_las_piedras": {
+      "name": "Las Piedras",
+      "shortName": "Las Piedras",
+      "logo": "",
+      "city": "Las Piedras",
+      "league": "Liga Uruguay"
+    },
+    "ury_central_espanol": {
+      "name": "Montevideo Rojo",
+      "shortName": "Mvd Rojo",
+      "logo": "",
+      "city": "Montevideo",
+      "league": "Liga Uruguay"
+    },
+    "ury_cerro": {
+      "name": "Montevideo Oeste",
+      "shortName": "Mvd Oeste",
+      "logo": "",
+      "city": "Montevideo",
+      "league": "Liga Uruguay"
+    },
+    "ury_albion": {
+      "name": "Montevideo Sur",
+      "shortName": "Mvd Sur",
+      "logo": "",
+      "city": "Montevideo",
+      "league": "Liga Uruguay"
+    },
+    "ury_rentistas": {
+      "name": "Montevideo Este",
+      "shortName": "Mvd Este",
+      "logo": "",
+      "city": "Montevideo",
+      "league": "Liga Uruguay"
+    },
+    "ury_colon_mvd": {
+      "name": "Brazo Oriental",
+      "shortName": "Brazo Oriental",
+      "logo": "",
+      "city": "Montevideo",
+      "league": "Liga Uruguay"
+    },
+    "ecu_independiente_del_valle": {
+      "name": "Sangolquí",
+      "shortName": "Sangolquí",
+      "logo": "",
+      "city": "Sangolquí",
+      "league": "Liga Ecuador"
+    },
+    "ecu_ldu_quito": {
+      "name": "Quito Blanco",
+      "shortName": "Quito Blanco",
+      "logo": "",
+      "city": "Quito",
+      "league": "Liga Ecuador"
+    },
+    "ecu_barcelona_sc": {
+      "name": "Guayaquil Amarillo",
+      "shortName": "GYE Amarillo",
+      "logo": "",
+      "city": "Guayaquil",
+      "league": "Liga Ecuador"
+    },
+    "ecu_emelec": {
+      "name": "Guayaquil Azul",
+      "shortName": "Guayaquil Azul",
+      "logo": "",
+      "city": "Guayaquil",
+      "league": "Liga Ecuador"
+    },
+    "ecu_aucas": {
+      "name": "Quito Amarillo",
+      "shortName": "Quito Amarillo",
+      "logo": "",
+      "city": "Quito",
+      "league": "Liga Ecuador"
+    },
+    "ecu_macara": {
+      "name": "Ambato Celeste",
+      "shortName": "Ambato Celeste",
+      "logo": "",
+      "city": "Ambato",
+      "league": "Liga Ecuador"
+    },
+    "ecu_universidad_catolica": {
+      "name": "Quito Azul",
+      "shortName": "Quito Azul",
+      "logo": "",
+      "city": "Quito",
+      "league": "Liga Ecuador"
+    },
+    "ecu_guayaquil_city": {
+      "name": "Guayaquil Norte",
+      "shortName": "GYE Norte",
+      "logo": "",
+      "city": "Guayaquil",
+      "league": "Liga Ecuador"
+    },
+    "ecu_libertad": {
+      "name": "Loja",
+      "shortName": "Loja",
+      "logo": "",
+      "city": "Loja",
+      "league": "Liga Ecuador"
+    },
+    "ecu_leones": {
+      "name": "Atuntaqui",
+      "shortName": "Atuntaqui",
+      "logo": "",
+      "city": "Atuntaqui",
+      "league": "Liga Ecuador"
+    },
+    "ecu_deportivo_cuenca": {
+      "name": "Cuenca",
+      "shortName": "Cuenca",
+      "logo": "",
+      "city": "Cuenca",
+      "league": "Liga Ecuador"
+    },
+    "ecu_mushuc_runa": {
+      "name": "Ambato Oeste",
+      "shortName": "Ambato Oeste",
+      "logo": "",
+      "city": "Ambato",
+      "league": "Liga Ecuador"
+    },
+    "ecu_tecnico_universitario": {
+      "name": "Ambato Rojo",
+      "shortName": "Ambato Rojo",
+      "logo": "",
+      "city": "Ambato",
+      "league": "Liga Ecuador"
+    },
+    "ecu_orense": {
+      "name": "Machala",
+      "shortName": "Machala",
+      "logo": "",
+      "city": "Machala",
+      "league": "Liga Ecuador"
+    },
+    "ecu_atletico_fc": {
+      "name": "Guayaquil Sur",
+      "shortName": "Guayaquil Sur",
+      "logo": "",
+      "city": "Guayaquil",
+      "league": "Liga Ecuador"
+    },
+    "ecu_vinotinto": {
+      "name": "Cayambe",
+      "shortName": "Cayambe",
+      "logo": "",
+      "city": "Cayambe",
+      "league": "Liga Ecuador"
+    },
+    "pry_olimpia": {
+      "name": "Asunción Blanco",
+      "shortName": "Asu Blanco",
+      "logo": "",
+      "city": "Asunción",
+      "league": "Liga Paraguay"
+    },
+    "pry_cerro_porteno": {
+      "name": "Asunción Azulgrana",
+      "shortName": "Asu Azulgrana",
+      "logo": "",
+      "city": "Asunción",
+      "league": "Liga Paraguay"
+    },
+    "pry_libertad": {
+      "name": "Asunción Norte",
+      "shortName": "Asu Norte",
+      "logo": "",
+      "city": "Asunción",
+      "league": "Liga Paraguay"
+    },
+    "pry_nacional_asu": {
+      "name": "Asunción Sur",
+      "shortName": "Asu Sur",
+      "logo": "",
+      "city": "Asunción",
+      "league": "Liga Paraguay"
+    },
+    "pry_guarani": {
+      "name": "Asunción Amarillo",
+      "shortName": "Asu Amarillo",
+      "logo": "",
+      "city": "Asunción",
+      "league": "Liga Paraguay"
+    },
+    "pry_trinidense": {
+      "name": "Asunción Este",
+      "shortName": "Asu Este",
+      "logo": "",
+      "city": "Asunción",
+      "league": "Liga Paraguay"
+    },
+    "pry_ameliano": {
+      "name": "Villeta",
+      "shortName": "Villeta",
+      "logo": "",
+      "city": "Villeta",
+      "league": "Liga Paraguay"
+    },
+    "pry_luqueno": {
+      "name": "Luque",
+      "shortName": "Luque",
+      "logo": "",
+      "city": "Luque",
+      "league": "Liga Paraguay"
+    },
+    "pry_recoleta": {
+      "name": "Asunción Negro",
+      "shortName": "Asu Negro",
+      "logo": "",
+      "city": "Asunción",
+      "league": "Liga Paraguay"
+    },
+    "pry_dos_de_mayo": {
+      "name": "Pedro Juan Caballero",
+      "shortName": "PJ Caballero",
+      "logo": "",
+      "city": "Pedro Juan Caballero",
+      "league": "Liga Paraguay"
+    },
+    "pry_santani": {
+      "name": "San Estanislao",
+      "shortName": "San Estanislao",
+      "logo": "",
+      "city": "San Estanislao",
+      "league": "Liga Paraguay"
+    },
+    "pry_general_caballero_jlm": {
+      "name": "Juan León Mallorquín",
+      "shortName": "Mallorquín",
+      "logo": "",
+      "city": "Juan León Mallorquín",
+      "league": "Liga Paraguay"
+    },
+    "per_universitario": {
+      "name": "Lima Este",
+      "shortName": "Lima Este",
+      "logo": "",
+      "city": "Lima",
+      "league": "Liga Perú"
+    },
+    "per_alianza_lima": {
+      "name": "Lima Azul",
+      "shortName": "Lima Azul",
+      "logo": "",
+      "city": "Lima",
+      "league": "Liga Perú"
+    },
+    "per_sporting_cristal": {
+      "name": "Rímac Celeste",
+      "shortName": "Rímac",
+      "logo": "",
+      "city": "Lima",
+      "league": "Liga Perú"
+    },
+    "per_melgar": {
+      "name": "Arequipa",
+      "shortName": "Arequipa",
+      "logo": "",
+      "city": "Arequipa",
+      "league": "Liga Perú"
+    },
+    "per_cienciano": {
+      "name": "Cusco Rojo",
+      "shortName": "Cusco Rojo",
+      "logo": "",
+      "city": "Cusco",
+      "league": "Liga Perú"
+    },
+    "per_deportivo_garcilaso": {
+      "name": "Cusco Oeste",
+      "shortName": "Cusco Oeste",
+      "logo": "",
+      "city": "Cusco",
+      "league": "Liga Perú"
+    },
+    "per_sport_boys": {
+      "name": "Callao",
+      "shortName": "Callao",
+      "logo": "",
+      "city": "Callao",
+      "league": "Liga Perú"
+    },
+    "per_sport_huancayo": {
+      "name": "Huancayo",
+      "shortName": "Huancayo",
+      "logo": "",
+      "city": "Huancayo",
+      "league": "Liga Perú"
+    },
+    "per_cusco_fc": {
+      "name": "Cusco",
+      "shortName": "Cusco",
+      "logo": "",
+      "city": "Cusco",
+      "league": "Liga Perú"
+    },
+    "per_atletico_grau": {
+      "name": "Piura",
+      "shortName": "Piura",
+      "logo": "",
+      "city": "Piura",
+      "league": "Liga Perú"
+    },
+    "per_alianza_atletico": {
+      "name": "Sullana",
+      "shortName": "Sullana",
+      "logo": "",
+      "city": "Sullana",
+      "league": "Liga Perú"
+    },
+    "per_universidad_san_martin": {
+      "name": "Lima Norte",
+      "shortName": "Lima Norte",
+      "logo": "",
+      "city": "Lima",
+      "league": "Liga Perú"
+    },
+    "per_carlos_mannucci": {
+      "name": "Trujillo",
+      "shortName": "Trujillo",
+      "logo": "",
+      "city": "Trujillo",
+      "league": "Liga Perú"
+    },
+    "per_adt": {
+      "name": "Tarma",
+      "shortName": "Tarma",
+      "logo": "",
+      "city": "Tarma",
+      "league": "Liga Perú"
+    },
+    "per_los_chankas": {
+      "name": "Andahuaylas",
+      "shortName": "Andahuaylas",
+      "logo": "",
+      "city": "Andahuaylas",
+      "league": "Liga Perú"
+    },
+    "per_comerciantes_unidos": {
+      "name": "Cutervo",
+      "shortName": "Cutervo",
+      "logo": "",
+      "city": "Cutervo",
+      "league": "Liga Perú"
+    },
+    "per_deportivo_moquegua": {
+      "name": "Moquegua",
+      "shortName": "Moquegua",
+      "logo": "",
+      "city": "Moquegua",
+      "league": "Liga Perú"
+    },
+    "per_juan_pablo_ii": {
+      "name": "Chongoyape",
+      "shortName": "Chongoyape",
+      "logo": "",
+      "city": "Chongoyape",
+      "league": "Liga Perú"
+    },
+    "bol_bolivar": {
+      "name": "La Paz Celeste",
+      "shortName": "La Paz Celeste",
+      "logo": "",
+      "city": "La Paz",
+      "league": "Liga Bolivia"
+    },
+    "bol_the_strongest": {
+      "name": "La Paz Amarilla",
+      "shortName": "LPZ Amarilla",
+      "logo": "",
+      "city": "La Paz",
+      "league": "Liga Bolivia"
+    },
+    "bol_always_ready": {
+      "name": "El Alto Rojo",
+      "shortName": "El Alto Rojo",
+      "logo": "",
+      "city": "El Alto",
+      "league": "Liga Bolivia"
+    },
+    "bol_oriente_petrolero": {
+      "name": "Santa Cruz Verde",
+      "shortName": "SC Verde",
+      "logo": "",
+      "city": "Santa Cruz de la Sierra",
+      "league": "Liga Bolivia"
+    },
+    "bol_blooming": {
+      "name": "Santa Cruz Celeste",
+      "shortName": "SC Celeste",
+      "logo": "",
+      "city": "Santa Cruz de la Sierra",
+      "league": "Liga Bolivia"
+    },
+    "bol_aurora": {
+      "name": "Cochabamba",
+      "shortName": "Cochabamba",
+      "logo": "",
+      "city": "Cochabamba",
+      "league": "Liga Bolivia"
+    },
+    "bol_real_potosi": {
+      "name": "Potosí Morado",
+      "shortName": "Potosí Morado",
+      "logo": "",
+      "city": "Potosí",
+      "league": "Liga Bolivia"
+    },
+    "bol_nacional_potosi": {
+      "name": "Potosí Blanco",
+      "shortName": "Potosí Blanco",
+      "logo": "",
+      "city": "Potosí",
+      "league": "Liga Bolivia"
+    },
+    "bol_independiente_petrolero": {
+      "name": "Sucre",
+      "shortName": "Sucre",
+      "logo": "",
+      "city": "Sucre",
+      "league": "Liga Bolivia"
+    },
+    "bol_guabira": {
+      "name": "Montero",
+      "shortName": "Montero",
+      "logo": "",
+      "city": "Montero",
+      "league": "Liga Bolivia"
+    },
+    "bol_abb": {
+      "name": "El Alto Norte",
+      "shortName": "El Alto Norte",
+      "logo": "",
+      "city": "El Alto",
+      "league": "Liga Bolivia"
+    },
+    "bol_real_oruro": {
+      "name": "Oruro",
+      "shortName": "Oruro",
+      "logo": "",
+      "city": "Oruro",
+      "league": "Liga Bolivia"
+    },
+    "bol_universitario_de_vinto": {
+      "name": "Vinto",
+      "shortName": "Vinto",
+      "logo": "",
+      "city": "Vinto",
+      "league": "Liga Bolivia"
+    },
+    "bol_real_tomayapo": {
+      "name": "Tarija",
+      "shortName": "Tarija",
+      "logo": "",
+      "city": "Tarija",
+      "league": "Liga Bolivia"
+    },
+    "bol_san_antonio_bulo_bulo": {
+      "name": "Bulo Bulo",
+      "shortName": "Bulo Bulo",
+      "logo": "",
+      "city": "Bulo Bulo",
+      "league": "Liga Bolivia"
+    },
+    "bol_san_juan": {
+      "name": "Warnes",
+      "shortName": "Warnes",
+      "logo": "",
+      "city": "Warnes",
+      "league": "Liga Bolivia"
+    },
+    "ven_metropolitanos": {
+      "name": "Caracas Norte",
+      "shortName": "Caracas Norte",
+      "logo": "",
+      "city": "Caracas",
+      "league": "Liga Venezuela"
+    },
+    "ven_deportivo_tachira": {
+      "name": "San Cristóbal",
+      "shortName": "San Cristóbal",
+      "logo": "",
+      "city": "San Cristóbal",
+      "league": "Liga Venezuela"
+    },
+    "ven_caracas": {
+      "name": "Caracas Rojo",
+      "shortName": "Caracas Rojo",
+      "logo": "",
+      "city": "Caracas",
+      "league": "Liga Venezuela"
+    },
+    "ven_universidad_central": {
+      "name": "Caracas Oeste",
+      "shortName": "Caracas Oeste",
+      "logo": "",
+      "city": "Caracas",
+      "league": "Liga Venezuela"
+    },
+    "ven_deportivo_la_guaira": {
+      "name": "La Guaira",
+      "shortName": "La Guaira",
+      "logo": "",
+      "city": "La Guaira",
+      "league": "Liga Venezuela"
+    },
+    "ven_carabobo": {
+      "name": "Valencia Granate",
+      "shortName": "Valencia Grana",
+      "logo": "",
+      "city": "Valencia",
+      "league": "Liga Venezuela"
+    },
+    "ven_academia_puerto_cabello": {
+      "name": "Puerto Cabello",
+      "shortName": "Puerto Cabello",
+      "logo": "",
+      "city": "Puerto Cabello",
+      "league": "Liga Venezuela"
+    },
+    "ven_portuguesa": {
+      "name": "Acarigua",
+      "shortName": "Acarigua",
+      "logo": "",
+      "city": "Acarigua",
+      "league": "Liga Venezuela"
+    },
+    "ven_estudiantes_merida": {
+      "name": "Mérida",
+      "shortName": "Mérida",
+      "logo": "",
+      "city": "Mérida",
+      "league": "Liga Venezuela"
+    },
+    "ven_monagas": {
+      "name": "Maturín",
+      "shortName": "Maturín",
+      "logo": "",
+      "city": "Maturín",
+      "league": "Liga Venezuela"
+    },
+    "ven_zamora": {
+      "name": "Barinas",
+      "shortName": "Barinas",
+      "logo": "",
+      "city": "Barinas",
+      "league": "Liga Venezuela"
+    },
+    "ven_rayo_zuliano": {
+      "name": "Maracaibo",
+      "shortName": "Maracaibo",
+      "logo": "",
+      "city": "Maracaibo",
+      "league": "Liga Venezuela"
+    },
+    "ven_trujillanos": {
+      "name": "Valera",
+      "shortName": "Valera",
+      "logo": "",
+      "city": "Valera",
+      "league": "Liga Venezuela"
+    },
+    "ven_barquisimeto": {
+      "name": "Barquisimeto",
+      "shortName": "Barquisimeto",
+      "logo": "",
+      "city": "Barquisimeto",
+      "league": "Liga Venezuela"
     }
   },
   "competitions": {
@@ -6319,6 +7866,138 @@
     "sau_u18_cup": {
       "name": "U18 Saudi Royal Cup"
     },
+    "bra_seriea": {
+      "name": "Liga Brasil"
+    },
+    "bra_serieb": {
+      "name": "Liga Brasil 2"
+    },
+    "bra_seriec": {
+      "name": "Liga Brasil 3"
+    },
+    "bra_u18_seriea": {
+      "name": "U18 Liga Brasil"
+    },
+    "bra_u18_serieb": {
+      "name": "U18 Liga Brasil 2"
+    },
+    "bra_u18_seriec": {
+      "name": "U18 Liga Brasil 3"
+    },
+    "bra_copa_do_brasil": {
+      "name": "Brazilian Cup"
+    },
+    "bra_u18_cup": {
+      "name": "U18 Brazilian Cup"
+    },
+    "arg_primera": {
+      "name": "Liga Argentina"
+    },
+    "arg_u18_primera": {
+      "name": "U18 Liga Argentina"
+    },
+    "arg_copa_argentina": {
+      "name": "Argentine Cup"
+    },
+    "arg_u18_cup": {
+      "name": "U18 Argentine Cup"
+    },
+    "col_primera": {
+      "name": "Liga Colombia"
+    },
+    "col_u18_primera": {
+      "name": "U18 Liga Colombia"
+    },
+    "col_copa_colombia": {
+      "name": "Colombian Cup"
+    },
+    "col_u18_cup": {
+      "name": "U18 Colombian Cup"
+    },
+    "chl_primera": {
+      "name": "Liga Chile"
+    },
+    "chl_u18_primera": {
+      "name": "U18 Liga Chile"
+    },
+    "chl_copa_chile": {
+      "name": "Chilean Cup"
+    },
+    "chl_u18_cup": {
+      "name": "U18 Chilean Cup"
+    },
+    "ury_primera": {
+      "name": "Liga Uruguay"
+    },
+    "ury_u18_primera": {
+      "name": "U18 Liga Uruguay"
+    },
+    "ury_copa_auf": {
+      "name": "Uruguayan Cup"
+    },
+    "ury_u18_cup": {
+      "name": "U18 Uruguayan Cup"
+    },
+    "ecu_ligapro": {
+      "name": "Liga Ecuador"
+    },
+    "ecu_u18_ligapro": {
+      "name": "U18 Liga Ecuador"
+    },
+    "ecu_copa_ecuador": {
+      "name": "Ecuadorian Cup"
+    },
+    "ecu_u18_cup": {
+      "name": "U18 Ecuadorian Cup"
+    },
+    "pry_primera": {
+      "name": "Liga Paraguay"
+    },
+    "pry_u18_primera": {
+      "name": "U18 Liga Paraguay"
+    },
+    "pry_copa_paraguay": {
+      "name": "Paraguayan Cup"
+    },
+    "pry_u18_cup": {
+      "name": "U18 Paraguayan Cup"
+    },
+    "per_liga1": {
+      "name": "Liga Perú"
+    },
+    "per_u18_liga1": {
+      "name": "U18 Liga Perú"
+    },
+    "per_copa": {
+      "name": "Peruvian Cup"
+    },
+    "per_u18_cup": {
+      "name": "U18 Peruvian Cup"
+    },
+    "bol_primera": {
+      "name": "Liga Bolivia"
+    },
+    "bol_u18_primera": {
+      "name": "U18 Liga Bolivia"
+    },
+    "bol_copa": {
+      "name": "Bolivian Cup"
+    },
+    "bol_u18_cup": {
+      "name": "U18 Bolivian Cup"
+    },
+    "ven_primera": {
+      "name": "Liga Venezuela"
+    },
+    "ven_u18_primera": {
+      "name": "U18 Liga Venezuela"
+    },
+    "ven_copa": {
+      "name": "Venezuelan Cup"
+    },
+    "ven_u18_cup": {
+      "name": "U18 Venezuelan Cup"
+    },
     "uefa_champions_league": {
       "name": "Champions Cup"
     },
@@ -6327,6 +8006,12 @@
     },
     "uefa_conference_league": {
       "name": "Conference Cup"
+    },
+    "conmebol_libertadores": {
+      "name": "Copa Continental"
+    },
+    "conmebol_sudamericana": {
+      "name": "Copa del Sur"
     }
   }
 }

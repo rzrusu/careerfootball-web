@@ -50,7 +50,7 @@ const dl = 'inline-flex items-center gap-1.5 text-[15px] font-black text-[#1a6ff
 
   <main>
     <section class="px-4 py-14 lg:py-24">
-      <div class="max-w-[1200px] mx-auto grid lg:grid-cols-[1fr_420px] gap-10 lg:gap-16 items-start">
+      <div class="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_420px] gap-10 lg:gap-16 items-start">
         <div class="flex flex-col gap-4 lg:gap-5">
           <p class:list={[eyebrow, 'text-[#1f8a2c]']}>The Game</p>
           <h2 class={h2}>{tagline}</h2>
@@ -93,10 +93,10 @@ const dl = 'inline-flex items-center gap-1.5 text-[15px] font-black text-[#1a6ff
           </div>
           <dl class="mt-6 divide-y divide-black/10">
             {facts.slice(1).map(([k, v]) => (
-              <div class="py-3 grid grid-cols-[120px_1fr] gap-3">
-                <dt class="text-[14px] font-extrabold uppercase tracking-[0.04em] text-[#7c7f88] pt-px">{k}</dt>
+              <div class="py-3 grid grid-cols-[120px_minmax(0,1fr)] gap-3">
+                <dt class="text-[14px] font-extrabold uppercase tracking-[0.04em] text-[#7c7f88] pt-px break-words">{k}</dt>
                 <dd class="text-[15px] font-bold leading-[1.4] break-words">
-                  {k === 'Press Contact' ? <a href={`mailto:${v}`} class="text-[#1a6ff0] hover:underline">{v}</a>
+                  {k === 'Press Contact' ? <a href={`mailto:${v}`} class="text-[13px] sm:text-[15px] text-[#1a6ff0] hover:underline">{v}</a>
                     : k === 'Website' ? <a href="/" class="text-[#1a6ff0] hover:underline">{v}</a>
                     : v}
                 </dd>

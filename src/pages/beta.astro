@@ -3,9 +3,11 @@ import Base from '../layouts/Base.astro';
 import Container from '../components/Container.astro';
 import PageHeader from '../components/PageHeader.astro';
 import { BETA_SIGNUP_URL, DISCORD_URL } from '../consts';
+import { LOCALES, splitPath } from '../i18n/locales.mjs';
 
 // The sign-up worker (halflantern-web repo, beta/src/signup.js) accepts the same list
 const languages = ['English', 'Deutsch', 'Español', 'Français', 'Português', 'Türkçe', 'Other'];
+const pageLanguage = LOCALES[splitPath(Astro.url.pathname).locale].name;
 
 const label = 'block font-black text-[#1a1a1a] text-[17px]';
 const hint = 'mt-1 text-[15px] text-[#5d636b]';
@@ -39,7 +41,7 @@ const error = 'mt-1.5 text-[15px] font-bold text-[#c0271d]';
 
         <div>
           <label class={label} for="email">Email</label>
-          <p class={hint} id="email-hint">Use the email of your App Store or Google Play account.</p>
+          <p class={hint} id="email-hint" data-text-iphone="Your TestFlight invite goes to this email." data-text-android="Use the email of your Google Play account.">Use the email of your App Store or Google Play account.</p>
           <input class={input} id="email" name="email" type="email" maxlength="200" autocomplete="email" aria-describedby="email-hint" />
           <p class={error} data-error="email" hidden>Check your email address.</p>
         </div>
@@ -54,7 +56,7 @@ const error = 'mt-1.5 text-[15px] font-bold text-[#c0271d]';
         <div>
           <label class={label} for="language">Game Language</label>
           <select class={input} id="language" name="language">
-            {languages.map((language) => <option>{language}</option>)}
+            {languages.map((language) => <option value={language} selected={language === pageLanguage} translate={language === 'Other' ? undefined : 'no'}>{language}</option>)}
           </select>
         </div>
 
@@ -74,7 +76,7 @@ const error = 'mt-1.5 text-[15px] font-bold text-[#c0271d]';
 
         <div>
           <button class="btn btn-primary w-full px-8 py-[18px] text-lg disabled:opacity-60">Sign Up</button>
-          <p class={`${error} text-center`} id="beta-fail" role="alert" hidden></p>
+          <p class={`${error} text-center`} id="beta-fail" role="alert" data-text-slow="Too many tries. Wait a minute and try again." data-text-broken="That did not work. Try again later." data-text-offline="No connection. Try again." hidden></p>
         </div>
       </form>
 
@@ -94,11 +96,6 @@ const error = 'mt-1.5 text-[15px] font-bold text-[#c0271d]';
   const button = form.querySelector('button')!;
   const errors = form.querySelectorAll<HTMLElement>('[data-error]');
 
-  const hints: Record<string, [string, string]> = {
-    iphone: ['iPhone 14', 'Your TestFlight invite goes to this email.'],
-    android: ['Samsung Galaxy A54', 'Use the email of your Google Play account.'],
-  };
-
   function showError(name: string | null) {
     errors.forEach((error) => {
       const wrong = error.dataset.error === name;
@@ -111,9 +108,10 @@ const error = 'mt-1.5 text-[15px] font-bold text-[#c0271d]';
   form.addEventListener('change', (event) => {
     const field = event.target as HTMLInputElement;
     if (field.name !== 'platform') return;
-    const [phone, email] = hints[field.value];
-    (form.elements.namedItem('phone') as HTMLInputElement).placeholder = phone;
-    document.getElementById('email-hint')!.textContent = email;
+    const iphone = field.value === 'iphone';
+    const hint = document.getElementById('email-hint')!;
+    (form.elements.namedItem('phone') as HTMLInputElement).placeholder = iphone ? 'iPhone 14' : 'Samsung Galaxy A54';
+    hint.textContent = (iphone ? hint.dataset.textIphone : hint.dataset.textAndroid)!;
   });
 
   form.addEventListener('submit', async (event) => {
@@ -136,10 +134,10 @@ const error = 'mt-1.5 text-[15px] font-bold text-[#c0271d]';
       }
       const { error } = await response.json();
       if (response.status === 400) return showError(error);
-      fail.textContent = response.status === 429 ? 'Too many tries. Wait a minute and try again.' : 'That did not work. Try again later.';
+      fail.textContent = (response.status === 429 ? fail.dataset.textSlow : fail.dataset.textBroken)!;
       fail.hidden = false;
     } catch {
-      fail.textContent = 'No connection. Try again.';
+      fail.textContent = fail.dataset.textOffline!;
       fail.hidden = false;
     } finally {
       button.disabled = false;

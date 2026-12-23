@@ -34,7 +34,7 @@ The big moments are yours to play. Take the shot, bend the free kick, step up fo
 
 Football is only half of it. Date, marry and raise a family, make friends and fall out with them. Spend your wages on homes, cars and more. Clubs are watching every game too, so read the rumours, weigh up the offers and decide whether to stay loyal or chase the move of a lifetime.
 
-With over 800 clubs in 24 countries, no two careers play out the same way. Earn your first cap, lead your country at the biggest tournaments, and fill your trophy room with league titles, cups and Golden Boots.
+With over 1,000 clubs in 34 countries, no two careers play out the same way. Earn your first cap, lead your country at the biggest tournaments, and fill your trophy room with league titles, cups and Golden Boots.
 
 ![Store screenshots: training, playing for your country, spending your millions and the trophy room](../../assets/blog/out-now-screens-2.webp)
 <small>Train hard, play for your country, spend your millions and lift every trophy.</small>
@@ -45,7 +45,7 @@ The game is free, and it stays fair:
 
 - **No ads during matches.** You can watch an optional ad for a small boost when you want one.
 - **No Ads** removes the rest with a one-off purchase.
-- **Wonderkid Mode** lets you start as a top talent, with no ads.
+- **Premium** also lets you pick your starting club, get a better agent and save before a big move.
 - **You can never buy XP or in-game money.** Skills and wages are earned on the pitch.
 
 ## Tell Us What You Think
