@@ -4,7 +4,7 @@ import { LOCALES, localPath } from '../i18n/locales.mjs';
 
 export const GET: APIRoute = async ({ site }) => {
   const posts = await getCollection('blog');
-  const paths = ['/', '/blog', '/press-kit', '/privacy-policy', '/support', '/terms', ...posts.map((post) => `/blog/${post.id}`)];
+  const paths = ['/', '/beta', '/blog', '/press-kit', '/privacy-policy', '/support', '/terms', ...posts.map((post) => `/blog/${post.id}`)];
   const urls = Object.keys(LOCALES)
     .flatMap((code) => paths.map((path) => `  <url><loc>${new URL(localPath(code, path), site).href}</loc></url>`))
     .join('\n');
