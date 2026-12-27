@@ -11,12 +11,14 @@ interface Props {
   description?: string;
   ogImage?: { src: string; type: string; width: number; height: number };
   noindex?: boolean;
+  /** Facts about the page for search engines (schema.org) */
+  jsonLd?: Record<string, unknown>;
 }
 
 const siteName = 'Pro Footballer Life';
 const defaultOgImage = { src: '/og-image.png', type: 'image/png', width: 1200, height: 630 };
 
-const { title, description, ogImage = defaultOgImage, noindex = false } = Astro.props;
+const { title, description, ogImage = defaultOgImage, noindex = false, jsonLd } = Astro.props;
 
 const fullTitle = Astro.props.fullTitle ?? `${title} | ${siteName}`;
 const ogTitle = Astro.props.ogTitle ?? fullTitle;
@@ -48,6 +50,11 @@ const ogImageUrl = new URL(ogImage.src, Astro.site).href;
         }
       </script>
     )}
+    <!-- Which phone this is, so the page can show one store's button (see [data-store] in global.css) -->
+    <script is:inline>
+      if (/iPhone|iPad|iPod/.test(navigator.userAgent)) document.documentElement.dataset.phone = 'apple';
+      else if (/Android/i.test(navigator.userAgent)) document.documentElement.dataset.phone = 'play';
+    </script>
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
     <meta name="apple-itunes-app" content={`app-id=${APP_STORE_ID}`} />
 
@@ -68,6 +75,8 @@ const ogImageUrl = new URL(ogImage.src, Astro.site).href;
     <meta name="twitter:title" content={ogTitle} />
     {description && <meta name="twitter:description" content={description} />}
     <meta name="twitter:image" content={ogImageUrl} />
+
+    {jsonLd && <script is:inline type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', ...jsonLd }).replaceAll('<', '\\u003c')} />}
 
     <!-- Cloudflare Web Analytics -->
     <script is:inline type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "adc1ea569887461faeb32fb3c2d927bb"}'></script>

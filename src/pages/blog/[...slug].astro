@@ -30,13 +30,23 @@ const ogImage = cover && {
   width: cover.width,
   height: cover.height,
 };
+
+const jsonLd = {
+  '@type': 'BlogPosting',
+  headline: title,
+  description,
+  datePublished: new Date(`${date} UTC`).toISOString().slice(0, 10),
+  image: ogImage && new URL(ogImage.src, Astro.site).href,
+  author: { '@type': 'Organization', name: author },
+  publisher: { '@type': 'Organization', name: 'Half Lantern', url: 'https://halflantern.com' },
+};
 ---
 
-<Base {title} ogTitle={title} {description} {ogImage}>
+<Base {title} ogTitle={title} {description} {ogImage} {jsonLd}>
   <PageHeader {title} subtitle={description} class={cover ? 'pb-[110px] lg:pb-[206px]' : 'pb-14 lg:pb-20'}>
     <Fragment slot="before">
       <a href="/blog" class="text-sm lg:text-base font-bold text-[#c9d6ea] hover:text-white">← All News</a>
-      <span class="rounded-full bg-[#e4f4d7] px-3 py-[5px] text-xs font-extrabold uppercase tracking-[0.06em] text-[#2e7d0f]">{type}</span>
+      <span class="rounded-full bg-[#e4f4d7] px-3 py-[5px] text-xs font-extrabold uppercase tracking-[0.06em] text-[#2a740d]">{type}</span>
     </Fragment>
     <p class="text-[13px] lg:text-[15px] font-bold text-[#aebbd0]">
       {date} · {minutes} min read<br class="lg:hidden" /><span class="hidden lg:inline"> · </span>By {author}
@@ -68,7 +78,7 @@ const ogImage = cover && {
         <div class="flex flex-col gap-2 rounded-[18px] bg-[#0a1838] p-5">
           <p class="text-xl font-black text-white leading-[1.1]">Get the Game</p>
           <p class="mb-2 text-[15px] font-medium text-[#c4cfe2]">Free on iPhone and Android.</p>
-          <StoreBadges size="sm" />
+          <StoreBadges place="blog" size="sm" />
           <a href={DISCORD_URL} class="mt-2 text-[15px] font-bold text-[#c4cfe2] hover:text-white">Join us on Discord →</a>
         </div>
       </aside>

@@ -2,7 +2,9 @@
 import Base from '../layouts/Base.astro';
 import PageHeader from '../components/PageHeader.astro';
 import StoreBadges from '../components/StoreBadges.astro';
-import { APP_STORE_URL, PLAY_STORE_URL } from '../consts';
+import { APP_STORE_URL, playStoreUrl } from '../consts';
+
+const PLAY_STORE_URL = playStoreUrl('play');
 ---
 
 <Base title="Download" description="Get Pro Footballer Life on the App Store or Google Play." noindex>
@@ -17,6 +19,6 @@ import { APP_STORE_URL, PLAY_STORE_URL } from '../consts';
   </script>
 
   <PageHeader title="Get the Game" subtitle="Pro Footballer Life is out now on iPhone, iPad and Android.">
-    <StoreBadges class="justify-center mt-4" />
+    <StoreBadges place="play" class="justify-center mt-4" />
   </PageHeader>
 </Base>

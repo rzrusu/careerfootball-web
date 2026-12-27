@@ -88,9 +88,43 @@ html {
   border-radius: 12.3% / 5.7%;
 }
 
+/* The other store's badge, on a phone that can't use it */
+[data-phone='apple'] [data-store='play'],
+[data-phone='play'] [data-store='apple'] {
+  display: none;
+}
+
+/* Gameplay clip in a phone */
+.phone .screen {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12.3% / 5.7%;
+  aspect-ratio: 540 / 1170;
+}
+
+.phone video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.phone .island {
+  position: absolute;
+  top: 1.6%;
+  left: 50%;
+  width: 31%;
+  aspect-ratio: 3.4;
+  translate: -50%;
+  border-radius: 99px;
+  background: #000;
+}
+
+/* Message and comment cards, drawn as text so they translate */
 .float-card {
-  border-radius: 16px;
-  box-shadow: 0 16px 32px rgba(0, 5, 26, 0.3);
+  border-radius: 20px;
+  background: #fff;
+  color: #1a1a1a;
+  box-shadow: 0 14px 28px rgba(0, 5, 26, 0.28);
 }
 
 /* Cut-out cards and art from the store screenshots; the shadow follows their shape */

@@ -5,14 +5,27 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Button from '../components/Button.astro';
 import Nav from '../components/Nav.astro';
+import Clip from '../components/Clip.astro';
+import DownloadBar from '../components/DownloadBar.astro';
+import NewsPhone from '../components/NewsPhone.astro';
 import Phone from '../components/Phone.astro';
 import PostCard from '../components/PostCard.astro';
 import StoreBadges from '../components/StoreBadges.astro';
-import matchEngine from '../assets/site/store/match-engine.webp';
-import matchOneTwo from '../assets/site/store/match-one-two.webp';
-import goal from '../assets/site/store/goal.webp';
+import { APP_STORE_URL, PLAY_STORE_URL } from '../consts';
+import { LOCALES } from '../i18n/locales.mjs';
+import goalClip from '../assets/site/clips/goal.mp4';
+import goalPoster from '../assets/site/clips/goal.webp';
+import passClip from '../assets/site/clips/pass.mp4';
+import passPoster from '../assets/site/clips/pass.webp';
+import keeperClip from '../assets/site/clips/keeper.mp4';
+import keeperPoster from '../assets/site/clips/keeper.webp';
+import mum from '../assets/site/mum.svg?url';
+import kickfeed from '../assets/site/news/kickfeed.webp';
+import ledger from '../assets/site/news/ledger.webp';
+import numbers from '../assets/site/news/numbers.webp';
+import roar from '../assets/site/news/roar.webp';
+import terrace from '../assets/site/news/terrace.webp';
 import matchRating from '../assets/site/store/match-rating.webp';
-import ratingStar from '../assets/site/store/rating-star.webp';
 import card16 from '../assets/site/store/card-16.webp';
 import card24 from '../assets/site/store/card-24.webp';
 import training from '../assets/site/store/training.webp';
@@ -23,28 +36,14 @@ import traitQuickFeet from '../assets/site/store/trait-quick-feet.webp';
 import shirt from '../assets/site/store/shirt.webp';
 import offer from '../assets/site/store/offer.webp';
 import life from '../assets/site/store/life.webp';
-import dateEvent from '../assets/site/store/date-event.webp';
-import heart from '../assets/site/store/heart.webp';
 import loveChip from '../assets/site/store/love-chip.webp';
-import country from '../assets/site/store/country.webp';
 import england from '../assets/site/store/england.webp';
-import win from '../assets/site/store/win.webp';
-import shopping from '../assets/site/store/shopping.webp';
 import mansion from '../assets/site/store/mansion.webp';
-import hypercar from '../assets/site/store/hypercar.webp';
-import netWorth from '../assets/site/store/net-worth.webp';
 import trophyRoom from '../assets/site/store/trophy-room.webp';
 import cup from '../assets/site/store/cup.webp';
 import goldenBoot from '../assets/site/store/golden-boot.webp';
-import goldenCrown from '../assets/site/store/golden-crown.webp';
-import post1 from '../assets/site/post1.webp';
-import post2 from '../assets/site/post2.webp';
-import post3 from '../assets/site/post3.webp';
-import post4 from '../assets/site/post4.webp';
-import post5 from '../assets/site/post5.webp';
-import post6 from '../assets/site/post6.webp';
 
-const description = 'Become a pro footballer and live out your dream of being a superstar. Play for the biggest clubs, score goals, win awards and build a fortune along the way.';
+const description = "A free football career game for iPhone and Android. Start at 16, play the big moments yourself, sign for bigger clubs and live a footballer's whole life.";
 
 const posts = (await getCollection('blog')).sort((a, b) => Date.parse(b.data.date) - Date.parse(a.data.date));
 const [latest, ...older] = posts;
@@ -56,72 +55,89 @@ const stats = [['60+', 'Leagues'], ['1000+', 'Clubs'], ['34', 'Countries']];
 const widths = (img: ImageMetadata) => [Math.round(img.width / 2), img.width];
 
 const matchFeatures = [
-  { title: 'Take the Shot', text: 'Line it up, pick your corner and beat the keeper yourself.' },
-  { title: 'Link Up Play', text: 'Play one-twos and time your runs into the box.' },
-  { title: 'Earn Your Rating', text: 'Every big moment counts towards your match rating.' },
+  { title: 'Pick Your Pass', text: 'Rings show the teammates you can reach. Arrows show the runs you can find.' },
+  { title: 'Bend It', text: 'Aim, then curl the ball round the wall or chip the keeper.' },
+  { title: 'Any Position', text: 'Striker, midfielder, defender or goalkeeper. In goal, nobody scores without beating you first.' },
 ];
 
 const lifeTiles = [
-  { title: 'Your People', text: "Partners, family, friends and teammates. Look after them, or don't.", bg: '#fbd9e3', fg: '#b8254f' },
-  { title: 'Things to Do', text: 'Dates, gifts, nights out, holidays and the big life steps.', bg: '#dcebff', fg: '#1558c0' },
-  { title: 'Your Head', text: 'Morale, well-being and even a new language when you move abroad.', bg: '#fbebc8', fg: '#9a6500' },
+  { title: 'Your People', text: 'Mum, friends, your agent. They text you about what really happened, and every reply does something.', bg: '#fbd9e3', fg: '#b8254f' },
+  { title: 'Your Love Life', text: 'Go on dates, get married, start a family. Or win back an ex.', bg: '#dcebff', fg: '#1558c0' },
+  { title: 'Your Millions', text: 'Buy a mansion, a hypercar or a yacht, or rent out homes for money every month.', bg: '#fbebc8', fg: '#8a5a00' },
 ];
 
-const awards = ['League Titles', 'Domestic Cups', 'Golden Boot', 'Team of the Season', 'Player of the Season', 'Golden Crown'];
-const confetti = [
+// Lines from the game's own fans, about the match in the news pages next to them
+const fans = [
+  { name: 'Maya Martin', initials: 'MM', color: '#2d7d8f', text: 'My daughter wants a Marlowe shirt now. She wanted to be a vet this morning.' },
+  { name: 'Michael Silva', initials: 'MS', color: '#4a2a86', text: 'One goal. Small sample size, big mood.' },
+];
+
+const trophyConfetti = [
   ['3%', '19%', '#fff', 20], ['82%', '23%', '#fff', 60], ['97%', '24%', '#fff', 15], ['95%', '32%', '#27c4ff', 150],
   ['24%', '59%', '#8ce000', 130], ['23%', '61%', '#ffd23f', 100], ['92%', '-1%', '#ff7a1a', 160],
 ];
 
 const faqs = [
   ['Where can I get it?', "It's out now on the App Store for iPhone and on Google Play for Android phones."],
+  ['Can I play as a goalkeeper?', 'Yes. You pick your position when you make your player: striker, midfielder, defender or goalkeeper.'],
   ['How much does it cost?', 'Nothing. The core game is free to play, and always will be.'],
   ['Do I need to buy anything?', 'No. Purchases are optional and never needed to enjoy the full game. You can never buy XP or in-game money.'],
-  ['Are there ads?', 'Never during matches. You can watch an optional ad for a small boost, and a one-off purchase removes the rest for good.'],
+  ['Are there ads?', "Never during matches. In the breaks between them you'll sometimes see a full-screen ad, and you can choose to watch one for a small boost. No Ads is a one-off purchase that removes the full-screen ads and gives you every boost without watching."],
   ['Do I need an internet connection?', 'No. You only need one for optional extras like leaderboards.'],
   ['I bought something on an old phone. How do I get it back?', 'Open the Store in the game and tap Restore Purchases, signed in with the same Apple ID or Google account you used to buy it.'],
   ['I found a bug. How do I report it?', 'Email us at hello@halflantern.com or post it on our Discord. Tell us which phone you use and which version of the game you have.'],
 ];
 
-const heroSizes = '(min-width: 1024px) 270px, 190px';
-const eyebrow = 'text-[13px] lg:text-[15px] font-extrabold uppercase tracking-[0.08em]';
 const lead = 'text-[17px] lg:text-xl font-medium leading-[1.45]';
+const jsonLd = {
+  '@type': ['VideoGame', 'MobileApplication'],
+  name: 'Pro Footballer Life',
+  url: Astro.site!.href,
+  image: new URL('/og-image.png', Astro.site).href,
+  applicationCategory: 'GameApplication',
+  genre: ['Football career game', 'Sports', 'Life simulation'],
+  operatingSystem: 'iOS, Android',
+  gamePlatform: ['iPhone', 'iPad', 'Android'],
+  playMode: 'SinglePlayer',
+  datePublished: '2026-12-14',
+  inLanguage: Object.values(LOCALES).map(({ lang }) => lang),
+  installUrl: [APP_STORE_URL, PLAY_STORE_URL],
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  publisher: { '@type': 'Organization', name: 'Half Lantern', url: 'https://halflantern.com' },
+};
 ---
 
-<Base title="From Prospect to Legend" {description}>
-  <section class="stadium relative overflow-hidden px-4 pt-[38px] lg:pt-[58px]" style="--shade: linear-gradient(90deg, rgba(5,23,59,.86), rgba(5,23,59,.68) 45%, rgba(5,23,59,.2));">
+<Base title="Football Career Game for iPhone and Android" ogTitle="Pro Footballer Life: From Prospect to Legend" {description} {jsonLd}>
+  <section data-has-download class="stadium relative overflow-hidden px-4 pt-[38px] lg:pt-[58px]" style="--shade: linear-gradient(90deg, rgba(5,23,59,.86), rgba(5,23,59,.68) 45%, rgba(5,23,59,.2));">
     <Nav />
     <div class="relative max-w-[1200px] mx-auto mt-[76px] lg:mt-16 grid grid-cols-1 lg:grid-cols-[minmax(0,648fr)_minmax(0,520fr)] gap-9 lg:gap-8 items-center">
       <div class="relative z-10 flex flex-col gap-6 lg:gap-8">
         <div class="flex flex-col gap-2.5 lg:gap-3.5">
-          <p class="text-[13px] lg:text-base font-extrabold uppercase tracking-[0.08em] text-[#ffd140]">Out Now on iOS and Android</p>
+          {latest && <a href={`/blog/${latest.id}`} class="self-start mb-1 lg:mb-2 rounded-full bg-[#ffd140] px-4 py-2 text-sm lg:text-base font-black text-[#1a1a1a] hover:brightness-105">{latest.data.title}</a>}
           <h1 class="text-[44px] lg:text-[82px] font-black text-white leading-[0.96] [text-shadow:0_3px_18px_rgba(5,23,59,.55)]">From Prospect<br />to Legend.</h1>
         </div>
-        <p class="text-[17px] lg:text-[21px] font-medium text-[#ccd4de] leading-[1.35] [text-shadow:0_1px_8px_rgba(5,23,59,.6)]">{description}</p>
-        <StoreBadges />
+        <p class="text-[17px] lg:text-[21px] font-medium text-[#ccd4de] leading-[1.35] [text-shadow:0_1px_8px_rgba(5,23,59,.6)]">A football career game where you are one player, not the manager. Start at 16, score the goals yourself and live his whole life, on the pitch and off it.</p>
+        <StoreBadges place="top" ownStoreOnly />
         <p class="-mt-2 lg:-mt-4 text-[15px] lg:text-base font-bold text-white/75">Free to play. No ads during matches.</p>
         <dl class="flex items-center gap-[18px] lg:gap-8 pt-1.5 lg:pt-3 text-white">
           {stats.map(([n, l], i) => (
-            <>
-              {i > 0 && <span class="w-px h-[34px] lg:h-11 bg-white/30"></span>}
-              <div class="flex flex-col-reverse gap-0.5">
+            <div class:list={['flex flex-col-reverse gap-0.5', i > 0 && 'border-l border-white/30 pl-[18px] lg:pl-8']}>
                 <dt class="text-[13px] lg:text-[15px] font-medium text-white/80">{l}</dt>
                 <dd class="text-[26px] lg:text-[34px] font-black leading-none">{n}</dd>
               </div>
-            </>
           ))}
         </dl>
       </div>
-      <div class="relative h-[440px] lg:h-[710px] lg:-mb-2" style="--ray: rgba(255, 216, 74, 0.5);">
+      <div class="relative h-[480px] lg:h-[710px] lg:-mb-2" style="--ray: rgba(255, 216, 74, 0.5);">
         <div class="absolute aspect-square w-[860px] lg:w-[1280px] left-1/2 top-[48%] -translate-x-[45%] -translate-y-1/2"><div class="rays anim-spin w-full"></div></div>
         <div class="glow anim-breathe w-4/5 h-3/5 left-[15%] top-[18%] bg-[#ffc21f]/40"></div>
         <div class="glow anim-breathe w-[95%] h-4/5 left-[2%] top-[8%] bg-[#27a4ff]/40" style="animation-delay:-4s"></div>
-        <Phone src={matchEngine} alt="The match engine: lining up a shot at goal in front of a packed stadium" sizes={heroSizes} eager class="anim-hover absolute w-[53%] lg:w-[52%] right-0 top-2 lg:top-[30px] rotate-[6deg]" style="animation-duration:7.5s;animation-delay:-3s" />
+        <Clip src={goalClip} poster={goalPoster} alt="Gameplay: Marlowe gets the ball outside the box, beats his man and shoots low into the corner" class="absolute w-[59%] lg:w-[58%] right-0 top-1 lg:top-[14px] rotate-[4deg]" />
         <!-- Both cards and the arrow float as one group so the arrow stays joined to them -->
         <div class="anim-hover absolute inset-0" style="animation-duration:7s;animation-delay:-1s">
-          <Image src={card16} alt="Ethan Marlowe's player card at age 16, rated 64" widths={widths(card16)} sizes="(min-width: 1024px) 170px, 120px" loading="eager" class="pop absolute w-[30%] left-[1%] top-[2%] lg:top-[4%] -rotate-[6deg]" />
-          <Image src={card24} alt="The same player at age 24, now rated 91" widths={widths(card24)} sizes="(min-width: 1024px) 250px, 180px" loading="eager" class="pop absolute w-[40%] lg:w-[44%] left-[12%] bottom-[3%] lg:bottom-[5%] -rotate-[3deg]" />
-          <svg class="absolute z-10 w-[16%] left-[31%] top-[30%] lg:top-[31%] drop-shadow-[0_4px_10px_rgba(5,23,59,.5)]" viewBox="0 0 100 160" fill="none" aria-hidden="true">
+          <Image src={card16} alt="Ethan Marlowe's player card at age 16, rated 64" widths={widths(card16)} sizes="(min-width: 1024px) 170px, 120px" loading="eager" class="pop absolute w-[29%] left-0 top-[3%] lg:top-[4%] -rotate-[6deg]" />
+          <Image src={card24} alt="The same player at age 24, now rated 91" widths={widths(card24)} sizes="(min-width: 1024px) 250px, 180px" loading="eager" class="pop absolute w-[38%] lg:w-[40%] left-[4%] bottom-[4%] lg:bottom-[4%] -rotate-[3deg]" />
+          <svg class="absolute z-10 w-[16%] left-[23%] lg:left-[24%] top-[29%] lg:top-[32%] drop-shadow-[0_4px_10px_rgba(5,23,59,.5)]" viewBox="0 0 100 160" fill="none" aria-hidden="true">
             <path d="M6 12 C 60 8, 86 52, 72 138" stroke="#ffd23f" stroke-width="10" stroke-linecap="round" />
             <path d="M54 120 L 71 146 L 90 124" stroke="#ffd23f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
@@ -135,33 +151,12 @@ const lead = 'text-[17px] lg:text-xl font-medium leading-[1.45]';
     </div>
   </section>
 
-  {latest && (
-    <section class="px-4 py-14 lg:py-[88px]">
-      <div class="max-w-[1200px] mx-auto">
-        <div class="flex items-center justify-between mb-6 lg:mb-9">
-          <h2 class="text-[32px] lg:text-5xl font-black">Latest News</h2>
-          <Button href="/blog" variant="dark" class="px-4 lg:px-[22px] py-[9px] lg:py-3 text-sm lg:text-base">View All</Button>
-        </div>
-        {sidePosts.length ? (
-          <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,720fr)_minmax(0,456fr)] gap-[18px] lg:gap-6">
-            <PostCard post={latest} sizes="(min-width: 1024px) 720px, 100vw" />
-            <div class="flex flex-col gap-[18px] lg:gap-6">
-              {sidePosts.map((post) => <PostCard {post} layout="row" sizes="150px" />)}
-            </div>
-          </div>
-        ) : (
-          <PostCard post={latest} layout="wide" sizes="(min-width: 1024px) 720px, 100vw" />
-        )}
-      </div>
-    </section>
-  )}
-
+  <main>
   <section id="features" class="bg-[#f3f5f8] px-4 py-14 lg:py-24 scroll-mt-4">
     <div class="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-[minmax(0,468fr)_minmax(0,660fr)] gap-8 lg:gap-[72px] items-center">
       <div class="flex flex-col gap-4 lg:gap-[22px]">
-        <p class:list={[eyebrow, 'text-[#1f8a2c]']}>Match Engine</p>
         <h2 class="text-[38px] lg:text-[56px] font-black leading-[1.02]">Score It Yourself</h2>
-        <p class:list={[lead, 'text-[#555b63]']}>The match engine puts you on the pitch. When a big chance falls to you, take control and finish it yourself, in front of a packed stadium.</p>
+        <p class:list={[lead, 'text-[#555b63]']}>Play stops when the ball reaches you. Pull back, aim and let go to pass or shoot, or tap the grass to run with it. You choose how hard it is: Easy, Medium or Hard.</p>
         <ul class="flex flex-col gap-3.5 lg:gap-4 pt-1">
           {matchFeatures.map((f) => (
             <li class="flex gap-3.5">
@@ -173,28 +168,25 @@ const lead = 'text-[17px] lg:text-xl font-medium leading-[1.45]';
           ))}
         </ul>
       </div>
-      <div class="relative overflow-hidden rounded-3xl lg:rounded-[36px] aspect-[358/470] lg:aspect-[660/680] bg-gradient-to-br from-[#5fd43c] to-[#137a2a]" style="--ray: rgba(255, 255, 255, 0.22); --ray-blur: 0px;">
+      <div class="relative overflow-hidden rounded-3xl lg:rounded-[36px] aspect-[358/390] lg:aspect-[660/680] bg-gradient-to-br from-[#5fd43c] to-[#137a2a]" style="--ray: rgba(255, 255, 255, 0.22); --ray-blur: 0px;">
         <div class="rays w-[190%] left-1/2 top-[48%] -translate-x-1/2 -translate-y-1/2"></div>
-        <Phone src={matchOneTwo} alt="A one-two on the edge of the box" sizes="(min-width: 1024px) 260px, 160px" class="absolute w-[44%] lg:w-[40%] left-[5%] lg:left-[9%] top-[16%] -rotate-[6deg]" />
-        <Phone src={matchEngine} alt="Lining up a shot at the top corner" sizes="(min-width: 1024px) 300px, 180px" class="absolute w-[50%] lg:w-[45%] right-[5%] lg:right-[9%] top-[6%] rotate-[4deg]" />
-        <Image src={goal} alt="Goal!" widths={widths(goal)} sizes="(min-width: 1024px) 250px, 160px" class="pop absolute w-[44%] lg:w-[38%] left-[3%] lg:left-[5%] top-[5%] -rotate-[6deg]" />
+        <Clip src={passClip} poster={passPoster} alt="Gameplay: finding a teammate's run behind the defence" class="absolute w-[45%] lg:w-[42%] left-[4%] lg:left-[7%] top-[12%] -rotate-[5deg]" />
+        <Clip src={keeperClip} poster={keeperPoster} alt="Gameplay: playing in goal and diving to save a penalty in the rain" class="absolute w-[45%] lg:w-[42%] right-[4%] lg:right-[7%] top-[5%] rotate-[4deg]" />
         <Image src={matchRating} alt="A match rating of 9.4" widths={widths(matchRating)} sizes="(min-width: 1024px) 190px, 120px" class="pop absolute w-[34%] lg:w-[29%] right-[3%] lg:right-[5%] bottom-[6%] rotate-[7deg]" />
-        <Image src={ratingStar} alt="" widths={[ratingStar.width]} sizes="70px" class="pop absolute w-[12%] lg:w-[10%] right-[30%] lg:right-[28%] bottom-[7%] -rotate-[10deg]" />
       </div>
     </div>
   </section>
 
   <section class="px-4 py-14 lg:py-[104px]">
     <div class="max-w-[940px] mx-auto text-center flex flex-col gap-3.5 lg:gap-[18px] mb-7 lg:mb-12">
-      <p class:list={[eyebrow, 'text-[#0f8a7e]']}>Training</p>
       <h2 class="text-[38px] lg:text-6xl font-black leading-[1.02]">Train Hard. Become a Star.</h2>
-      <p class:list={[lead, 'text-[#555b63]']}>Earn XP from matches and training, then spend it on the skills that suit your game. Unlock traits like Finisher and Dead Ball to stand out from the rest.</p>
+      <p class:list={[lead, 'text-[#555b63]']}>Earn XP from matches and training, then spend it on the skills that suit your game. Unlock traits like Finisher and Dead Ball, and change how he looks whenever you like.</p>
     </div>
-    <div class="relative overflow-hidden max-w-[1200px] mx-auto rounded-3xl lg:rounded-[36px] h-[540px] lg:h-[600px] bg-gradient-to-b from-[#2fd0a4] to-[#0a7a72]" style="--ray: rgba(255, 255, 255, 0.16); --ray-blur: 0px;">
+    <div class="relative overflow-hidden max-w-[1200px] mx-auto rounded-3xl lg:rounded-[36px] h-[400px] lg:h-[560px] bg-gradient-to-b from-[#2fd0a4] to-[#0a7a72]" style="--ray: rgba(255, 255, 255, 0.16); --ray-blur: 0px;">
       <div class="rays w-[1100px] lg:w-[1600px] left-1/2 top-[30%] -translate-x-1/2 -translate-y-1/2"></div>
       <Phone src={training} alt="The skills screen with skill levels, XP costs and unlocked traits" sizes="(min-width: 1024px) 320px, 215px" class="absolute w-[60%] lg:w-[320px] left-1/2 -translate-x-1/2 top-6 lg:top-[24px]" />
       <Image src={skillUp} alt="Shooting goes up to 91" widths={widths(skillUp)} sizes="(min-width: 1024px) 380px, 230px" class="pop absolute w-[66%] lg:w-[32%] right-2 lg:right-[6%] top-[22%] lg:top-[14%] -rotate-[4deg]" />
-      <Image src={traitUnlocked} alt="Trait unlocked: Dead Ball, you take your side's free kicks and penalties" widths={widths(traitUnlocked)} sizes="(min-width: 1024px) 300px, 180px" class="pop absolute w-[50%] lg:w-[26%] left-2 lg:left-[7%] bottom-4 lg:bottom-auto lg:top-[30%] rotate-[4deg]" />
+      <Image src={traitUnlocked} alt="Trait unlocked: Dead Ball, you take your side's free kicks and penalties" widths={widths(traitUnlocked)} sizes="(min-width: 1024px) 300px, 180px" class="pop absolute w-[44%] lg:w-[26%] left-2 lg:left-[7%] bottom-4 lg:bottom-auto lg:top-[30%] rotate-[4deg]" />
       <Image src={traitFinisher} alt="" widths={[traitFinisher.width]} sizes="100px" class="pop hidden lg:block absolute w-[8%] right-[12%] bottom-[12%] rotate-[12deg]" />
       <Image src={traitQuickFeet} alt="" widths={[traitQuickFeet.width]} sizes="100px" class="pop absolute w-[18%] lg:w-[7%] right-[6%] lg:right-auto bottom-[8%] lg:bottom-auto lg:left-[12%] lg:top-[9%] -rotate-[10deg]" />
     </div>
@@ -203,11 +195,10 @@ const lead = 'text-[17px] lg:text-xl font-medium leading-[1.45]';
   <section class="relative overflow-hidden bg-gradient-to-b from-[#0a1838] to-[#123a8c] px-4 py-14 lg:py-24">
     <div class="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-[minmax(0,576fr)_minmax(0,560fr)] gap-8 lg:gap-16 items-center">
       <div class="relative z-10 flex flex-col gap-3.5 lg:gap-5">
-        <p class:list={[eyebrow, 'text-[#6fb4ff]']}>Transfers</p>
         <h2 class="text-[38px] lg:text-[64px] font-black text-white leading-none">Sign for Your Dream Club</h2>
         <p class:list={[lead, 'text-[#c4cfe2]']}>Play well and bigger clubs come calling. Weigh up the fee, the wages and your place in the squad, then sign the deal and pull on the shirt.</p>
       </div>
-      <div class="relative w-full max-w-[420px] lg:max-w-none mx-auto aspect-[560/770]">
+      <div class="relative w-full max-w-[290px] lg:max-w-[500px] mx-auto aspect-[560/770]">
         {[['8%', '6%', '#ffd23f', 40], ['88%', '2%', '#27c4ff', 120], ['96%', '44%', '#ff7a1a', 70], ['2%', '52%', '#fff', 150], ['50%', '-2%', '#8ce000', 20]].map(([left, top, color, rotate]) => (
           <span class="confetti" style={`left:${left};top:${top};background:${color};rotate:${rotate}deg`}></span>
         ))}
@@ -217,13 +208,42 @@ const lead = 'text-[17px] lg:text-xl font-medium leading-[1.45]';
     </div>
   </section>
 
+  <section class="relative overflow-hidden bg-gradient-to-br from-[#e32636] to-[#6f0d2b] px-4 pt-14 lg:pt-24">
+    <div class="max-w-[1200px] mx-auto">
+      <div class="lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,440px)] lg:gap-16 lg:items-end">
+        <div class="flex flex-col gap-3.5 lg:gap-5">
+          <h2 class="text-[38px] lg:text-[64px] font-black text-white leading-none">Everyone Has an Opinion</h2>
+          <p class:list={[lead, 'text-[#ffe1e4]']}>Five news sites write about your career, each in its own way. The fans talk about every match, and there is always a rival to beat.</p>
+        </div>
+        <ul class="mt-6 lg:mt-0 flex flex-col gap-3">
+          {fans.map((fan) => (
+            <li class="float-card flex gap-3 p-3.5 lg:p-4">
+              <span class="grid place-items-center w-10 h-10 shrink-0 rounded-full text-sm font-black text-white" style={`background:${fan.color}`} aria-hidden="true" translate="no">{fan.initials}</span>
+              <div class="min-w-0">
+                <p class="text-[15px] font-black" translate="no">{fan.name}</p>
+                <p class="mt-0.5 text-[15px] font-medium leading-[1.35]">{fan.text}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <!-- The phones run off the bottom edge; on a phone the middle three show -->
+      <div class="relative mt-9 lg:mt-14 h-[270px] lg:h-[430px] flex justify-center items-start">
+        <NewsPhone src={ledger} alt="The Ledger, a serious newspaper: Hounslow sign Ethan Marlowe from Preston for £4.2m" class="hidden lg:block w-[238px] shrink-0 mt-16 -mr-5 -rotate-[8deg]" />
+        <NewsPhone src={terrace} alt="Terrace Talk, a fan site with marks out of 10 for the players" class="w-[150px] lg:w-[250px] shrink-0 mt-9 lg:mt-7 -mr-7 lg:-mr-5 -rotate-[5deg] lg:-rotate-[4deg]" />
+        <NewsPhone src={roar} alt="The Daily Roar, a tabloid: Marlowe breaks Preston hearts in the 88th" class="z-10 w-[176px] lg:w-[270px] shrink-0" />
+        <NewsPhone src={numbers} dark alt="Numbers/Game, a stats site: Marlowe rated 8.6 against Preston" class="w-[150px] lg:w-[250px] shrink-0 mt-9 lg:mt-7 -ml-7 lg:-ml-5 rotate-[5deg] lg:rotate-[4deg]" />
+        <NewsPhone src={kickfeed} alt="Kickfeed, a live feed: Marlowe gets the last word against the club he left in July" class="hidden lg:block w-[238px] shrink-0 mt-16 -ml-5 rotate-[8deg]" />
+      </div>
+    </div>
+  </section>
+
   <section class="bg-[#fff9f2] px-4 py-14 lg:py-[104px]">
     <div class="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-[minmax(0,600fr)_minmax(0,528fr)] gap-8 lg:gap-[72px] items-center">
       <div class="lg:order-2 flex flex-col gap-4 lg:gap-6">
         <div class="flex flex-col gap-3.5 lg:gap-4">
-          <p class:list={[eyebrow, 'text-[#b8254f]']}>Life Off the Pitch</p>
           <h2 class="text-[38px] lg:text-[54px] font-black leading-[1.02]">Football Is Only Half of It</h2>
-          <p class:list={[lead, 'text-[#555b63]']}>Fall in love, plan the perfect date and start a family. Life throws curveballs too, and what you do between matches matters.</p>
+          <p class:list={[lead, 'text-[#555b63]']}>What you do between matches matters. Look after the people around you, and enjoy the money while it lasts.</p>
         </div>
         <div class="flex flex-col gap-3">
           {lifeTiles.map((t) => (
@@ -234,63 +254,19 @@ const lead = 'text-[17px] lg:text-xl font-medium leading-[1.45]';
           ))}
         </div>
       </div>
-      <div class="relative overflow-hidden rounded-3xl lg:rounded-[36px] aspect-[358/470] lg:aspect-[600/700] bg-gradient-to-br from-[#ff6fae] to-[#c01a5c]" style="--ray: rgba(255, 255, 255, 0.18); --ray-blur: 0px;">
+      <div class="relative overflow-hidden rounded-3xl lg:rounded-[36px] aspect-[358/440] lg:aspect-[600/700] bg-gradient-to-br from-[#ff6fae] to-[#c01a5c]" style="--ray: rgba(255, 255, 255, 0.18); --ray-blur: 0px;">
         <div class="rays w-[190%] left-1/2 top-[40%] -translate-x-1/2 -translate-y-1/2"></div>
         <Phone src={life} alt="Your partner Chloe, things to do together and past events" sizes="(min-width: 1024px) 290px, 180px" class="absolute w-[50%] lg:w-[48%] left-[8%] top-[6%] -rotate-[3deg]" />
-        <Image src={heart} alt="" widths={[heart.width]} sizes="80px" class="pop absolute w-[15%] lg:w-[13%] right-[10%] top-[5%] -rotate-[14deg]" />
-        <Image src={loveChip} alt="Plus 12 love" widths={[loveChip.width]} sizes="(min-width: 1024px) 130px, 90px" class="pop absolute w-[25%] lg:w-[22%] right-[6%] top-[21%] -rotate-[6deg]" />
-        <Image src={dateEvent} alt="The table you booked has gone to someone else. Take the stools at the bar, or use your name to get one?" widths={widths(dateEvent)} sizes="(min-width: 1024px) 340px, 210px" class="pop absolute w-[60%] lg:w-[57%] right-[3%] bottom-[5%] rotate-[4deg]" />
-      </div>
-    </div>
-  </section>
-
-  <section class="relative overflow-hidden px-4 py-14 lg:py-[104px]">
-    <div class="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-[minmax(0,528fr)_minmax(0,600fr)] gap-8 lg:gap-[72px] items-center">
-      <div class="flex flex-col gap-3.5 lg:gap-5">
-        <p class:list={[eyebrow, 'text-[#d42a3c]']}>International</p>
-        <h2 class="text-[38px] lg:text-[56px] font-black leading-[1.02]">Play for Your Country</h2>
-        <p class:list={[lead, 'text-[#555b63]']}>Get called up to your country's youth teams and work your way into the senior squad. Earn a starting spot, rack up the caps and shine on the biggest stage.</p>
-      </div>
-      <div class="relative overflow-hidden rounded-3xl lg:rounded-[36px] aspect-[358/470] lg:aspect-[600/700] bg-gradient-to-b from-[#2b5cff] to-[#0b1f7a]">
-        <div class="absolute -left-[20%] top-[56%] w-[140%] h-[26%] -rotate-[14deg] bg-gradient-to-r from-[#c8102e] to-[#e8364c] opacity-90"></div>
-        <Phone src={country} alt="The England screen: expected to start, games for your country and recent results" sizes="(min-width: 1024px) 270px, 180px" class="absolute w-[50%] lg:w-[45%] left-1/2 -translate-x-1/2 top-[7%]" />
-        <Image src={england} alt="England: called up again, and expected to start up front" widths={widths(england)} sizes="(min-width: 1024px) 440px, 300px" class="pop absolute w-[86%] lg:w-[76%] left-[7%] lg:left-[12%] top-[25%] -rotate-[2deg]" />
-        <Image src={win} alt="Won 3-0 against France with 2 goals and a 9.1 rating" widths={widths(win)} sizes="(min-width: 1024px) 420px, 290px" class="pop absolute w-[82%] lg:w-[72%] left-[9%] lg:left-[14%] bottom-[8%] rotate-[2deg]" />
-      </div>
-    </div>
-  </section>
-
-  <section class="bg-[#f4efff] px-4 py-14 lg:py-[104px]">
-    <div class="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-[minmax(0,600fr)_minmax(0,528fr)] gap-8 lg:gap-[72px] items-center">
-      <div class="lg:order-2 flex flex-col gap-3.5 lg:gap-5">
-        <p class:list={[eyebrow, 'text-[#6a35d9]']}>Money</p>
-        <h2 class="text-[38px] lg:text-[56px] font-black leading-[1.02]">Spend Your Millions</h2>
-        <p class:list={[lead, 'text-[#555b63]']}>Big wages mean big decisions. Buy a mansion, a hypercar or a yacht, or build a property portfolio that pays you every month. Then move clubs and do it all again.</p>
-      </div>
-      <div class="relative overflow-hidden rounded-3xl lg:rounded-[36px] aspect-[358/470] lg:aspect-[600/700] bg-gradient-to-br from-[#9d63ff] to-[#4316b0]" style="--ray: rgba(255, 255, 255, 0.14); --ray-blur: 0px;">
-        <div class="rays w-[190%] left-1/2 top-[45%] -translate-x-1/2 -translate-y-1/2"></div>
-        <Phone src={shopping} alt="The shopping screen: homes, cars, jewellery, watches, art, boats, planes and collectables" sizes="(min-width: 1024px) 270px, 170px" class="absolute w-[48%] lg:w-[45%] left-[5%] top-[9%] -rotate-[3deg]" />
-        <Image src={mansion} alt="A gated mansion with pool on Lake Como for £9,470,000" widths={widths(mansion)} sizes="(min-width: 1024px) 250px, 160px" class="pop absolute w-[44%] lg:w-[41%] right-[4%] top-[4%] rotate-[5deg]" />
-        <Image src={hypercar} alt="A 2024 Moretti Eterna GT for £1,510,000" widths={widths(hypercar)} sizes="(min-width: 1024px) 230px, 150px" class="pop absolute w-[41%] lg:w-[38%] right-[6%] bottom-[5%] -rotate-[5deg]" />
-        <Image src={netWorth} alt="Net worth: £18.5M" widths={widths(netWorth)} sizes="(min-width: 1024px) 200px, 130px" class="pop absolute w-[36%] lg:w-[33%] left-[4%] bottom-[7%] -rotate-[4deg]" />
-      </div>
-    </div>
-  </section>
-
-  <section class="relative overflow-hidden bg-gradient-to-br from-[#7a2be2] to-[#e0307e] px-4 pt-12 lg:pt-0 h-[760px] lg:h-[720px]">
-    <div class="max-w-[1200px] mx-auto h-full lg:flex lg:items-center">
-      <div class="relative z-10 flex flex-col gap-3.5 lg:gap-5 lg:w-[500px]">
-        <p class:list={[eyebrow, 'text-[#ffd23f]']}>Social Media</p>
-        <h2 class="text-[38px] lg:text-[64px] font-black text-white leading-none">Everyone Has an Opinion</h2>
-        <p class:list={[lead, 'text-[#f5e3f5]']}>Fans, journalists, even your family. Have a good week and they love you. Have a bad one and you'll hear about it.</p>
-      </div>
-    </div>
-    <div class="absolute flex gap-3 lg:gap-[22px] -left-3.5 top-[300px] lg:left-1/2 lg:-translate-x-[120px] lg:top-0" aria-hidden="true">
-      <div class="flex flex-col gap-3 lg:gap-[22px] w-[229px] lg:w-[344px] lg:-mt-[70px]">
-        {[post1, post2, post3, post4].map((src) => <Image src={src} alt="" widths={[229, 344, 716]} sizes="(min-width: 1024px) 344px, 229px" class="float-card w-full h-auto" />)}
-      </div>
-      <div class="flex flex-col gap-3 lg:gap-[22px] w-[229px] lg:w-[344px] -mt-[46px] lg:-mt-[170px]">
-        {[post5, post6, post1, post2].map((src) => <Image src={src} alt="" widths={[229, 344, 716]} sizes="(min-width: 1024px) 344px, 229px" class="float-card w-full h-auto" />)}
+        <Image src={loveChip} alt="Plus 12 love" widths={[loveChip.width]} sizes="(min-width: 1024px) 130px, 90px" class="hidden lg:block pop absolute w-[25%] lg:w-[22%] left-[63%] top-[52%] -rotate-[6deg]" />
+        <Image src={mansion} alt="A gated mansion with pool on Lake Como for £9,470,000" widths={widths(mansion)} sizes="(min-width: 1024px) 230px, 140px" class="pop absolute w-[39%] lg:w-[37%] right-[4%] top-[4%] rotate-[5deg]" />
+        <div class="float-card absolute w-[68%] lg:w-[59%] right-[4%] bottom-[4%] rotate-[2deg] p-3 lg:p-4">
+          <p class="flex items-center gap-2 text-[15px] lg:text-lg font-black"><img src={mum} alt="" width="40" height="40" loading="lazy" class="w-9 h-9 rounded-full bg-[#ffe3ec]" />Mum</p>
+          <div class="mt-2 flex flex-col gap-1.5 text-[13px] lg:text-[15px] font-medium leading-[1.3]">
+            <p class="self-start max-w-[88%] rounded-2xl rounded-bl-md bg-[#f0f1f4] px-3 py-2">How are you, really?</p>
+            <p class="self-end max-w-[88%] rounded-2xl rounded-br-md bg-[#1a6ff0] px-3 py-2 text-white">Can we talk about home instead?</p>
+            <p class="self-start max-w-[88%] rounded-2xl rounded-bl-md bg-[#f0f1f4] px-3 py-2">Of course. Your dad tried to fix the tap. We've got a fountain now.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -298,24 +274,15 @@ const lead = 'text-[17px] lg:text-xl font-medium leading-[1.45]';
   <section class="relative overflow-hidden bg-gradient-to-b from-[#05241a] to-[#0c5a3a] px-4 pt-16 lg:pt-28" style="--ray: rgba(255, 216, 74, 0.1); --ray-blur: 5px;">
     <div class="rays w-[1100px] lg:w-[1700px] left-1/2 bottom-[-30%] lg:bottom-[-60%] -translate-x-1/2"></div>
     <div class="glow w-[360px] lg:w-[760px] h-[300px] lg:h-[460px] left-1/2 -translate-x-1/2 bottom-0 bg-[#ffc21f]/15"></div>
-    {confetti.map(([left, top, color, rotate]) => <span class="confetti hidden lg:block" style={`left:${left};top:${top};background:${color};rotate:${rotate}deg`}></span>)}
+    {trophyConfetti.map(([left, top, color, rotate]) => <span class="confetti hidden lg:block" style={`left:${left};top:${top};background:${color};rotate:${rotate}deg`}></span>)}
     <div class="relative max-w-[1200px] mx-auto text-center">
-      <p class:list={[eyebrow, 'text-[#f5b700]']}>Awards</p>
-      <h2 class="mt-3.5 lg:mt-[18px] text-[40px] lg:text-7xl font-black text-white leading-none">Lift Every Trophy</h2>
-      <p class="mt-3.5 lg:mt-[18px] mx-auto max-w-[800px] text-[17px] lg:text-xl font-medium text-[#d3e6db] leading-[1.45]">Win the league, lift the cups and collect the individual awards. Then fill your trophy room and become the best in the world.</p>
-      <ul class="mt-6 lg:mt-8 mx-auto max-w-[860px] flex flex-wrap justify-center gap-x-4 gap-y-2 lg:gap-x-7 lg:gap-y-3">
-        {awards.map((award) => (
-          <li class="flex items-center gap-1.5 lg:gap-2.5 text-[14px] lg:text-[19px] font-black text-white whitespace-nowrap">
-            <svg class="w-3.5 h-3.5 lg:w-5 lg:h-5 shrink-0" viewBox="0 0 24 24" fill="#f5b700" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z" /></svg>
-            {award}
-          </li>
-        ))}
-      </ul>
-      <div class="relative mx-auto mt-8 lg:mt-12 max-w-[900px] h-[420px] lg:h-[600px] overflow-hidden">
+      <h2 class="text-[40px] lg:text-7xl font-black text-white leading-none">Lift Every Trophy</h2>
+      <p class="mt-3.5 lg:mt-[18px] mx-auto max-w-[800px] text-[17px] lg:text-xl font-medium text-[#d3e6db] leading-[1.45]">Win the league, the cups and the Golden Boot. Earn your first cap, lead your country at the biggest tournaments and fill your trophy room.</p>
+      <div class="relative mx-auto mt-8 lg:mt-12 max-w-[1000px] h-[360px] lg:h-[560px] overflow-hidden">
         <Image src={cup} alt="" widths={widths(cup)} sizes="(min-width: 1024px) 200px, 110px" class="pop absolute w-[28%] lg:w-[22%] left-0 lg:left-[3%] top-[2%] -rotate-[6deg]" />
         <Phone src={trophyRoom} alt="The trophy room, with League Champions on display" sizes="(min-width: 1024px) 300px, 180px" class="absolute w-[50%] lg:w-[34%] left-1/2 -translate-x-1/2 top-0" />
         <Image src={goldenBoot} alt="Golden Boot, won 5 seasons" widths={widths(goldenBoot)} sizes="(min-width: 1024px) 220px, 120px" class="pop absolute w-[32%] lg:w-[24%] left-[1%] lg:left-[9%] bottom-[6%] -rotate-[6deg]" />
-        <Image src={goldenCrown} alt="Golden Crown, won twice" widths={widths(goldenCrown)} sizes="(min-width: 1024px) 220px, 120px" class="pop absolute w-[32%] lg:w-[24%] right-[1%] lg:right-[9%] bottom-[16%] rotate-[5deg]" />
+        <Image src={england} alt="England: called up again, and expected to start up front" widths={widths(england)} sizes="(min-width: 1024px) 400px, 210px" class="pop absolute w-[52%] lg:w-[38%] right-[2%] bottom-[9%] lg:bottom-[14%] rotate-[4deg]" />
       </div>
     </div>
     <div class="relative -mx-4 h-11 lg:h-16 bg-gradient-to-b from-[#f5b700] to-[#a86f00] border-t-4 border-[#ffe48a]" aria-hidden="true">
@@ -323,15 +290,14 @@ const lead = 'text-[17px] lg:text-xl font-medium leading-[1.45]';
     </div>
   </section>
 
-  <section id="download" class="bg-gradient-to-br from-[#2a8bff] to-[#0a2e7a] px-4 py-14 lg:py-24 scroll-mt-4">
+  <section id="download" data-has-download class="bg-gradient-to-br from-[#2a8bff] to-[#0a2e7a] px-4 py-14 lg:py-24 scroll-mt-4">
     <div class="max-w-[640px] mx-auto">
       <div class="text-center flex flex-col items-center gap-3.5 lg:gap-[18px]">
-        <p class:list={[eyebrow, 'text-[#ffd23f]']}>Out Now</p>
         <h2 class="text-[38px] lg:text-[56px] font-black text-white leading-[1.02]">Start Your Career Today</h2>
         <p class:list={[lead, 'text-[#d6e4fb]']}>Pro Footballer Life is free on iPhone and Android. Create your player, impress the scouts at your trial and see how far you can go.</p>
-        <StoreBadges class="justify-center mt-3 lg:mt-4" />
+        <StoreBadges place="bottom" ownStoreOnly class="justify-center mt-3 lg:mt-4" />
       </div>
-      <div class="mt-12 lg:mt-16 pt-10 lg:pt-12 border-t border-white/20 text-center">
+      <div class="mt-9 lg:mt-16 pt-8 lg:pt-12 border-t border-white/20 text-center">
         <h3 class="text-2xl lg:text-[30px] font-black text-white">Get the News by Email</h3>
         <p class="mt-2 text-[15px] lg:text-[17px] font-medium text-[#d6e4fb]">Hear about updates and new features as soon as they land.</p>
       </div>
@@ -347,6 +313,27 @@ const lead = 'text-[17px] lg:text-xl font-medium leading-[1.45]';
     </div>
   </section>
 
+  {latest && (
+    <section class="px-4 py-14 lg:py-[88px]">
+      <div class="max-w-[1200px] mx-auto">
+        <div class="flex items-center justify-between mb-6 lg:mb-9">
+          <h2 class="text-[32px] lg:text-5xl font-black">Latest News</h2>
+          <Button href="/blog" variant="dark" class="px-4 lg:px-[22px] py-[9px] lg:py-3 text-sm lg:text-base">View All</Button>
+        </div>
+        {sidePosts.length ? (
+          <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,720fr)_minmax(0,456fr)] gap-[18px] lg:gap-6">
+            <PostCard post={latest} sizes="(min-width: 1024px) 720px, 100vw" />
+            <div class="hidden lg:flex flex-col gap-6">
+              {sidePosts.map((post) => <PostCard {post} layout="row" sizes="150px" />)}
+            </div>
+          </div>
+        ) : (
+          <PostCard post={latest} layout="wide" sizes="(min-width: 1024px) 720px, 100vw" />
+        )}
+      </div>
+    </section>
+  )}
+
   <section class="px-4 py-14 lg:py-24">
     <h2 class="text-center text-[38px] lg:text-[56px] font-black mb-6 lg:mb-10">FAQ</h2>
     <div class="max-w-[800px] mx-auto flex flex-col gap-3 lg:gap-4">
@@ -361,6 +348,9 @@ const lead = 'text-[17px] lg:text-xl font-medium leading-[1.45]';
       ))}
     </div>
   </section>
+  </main>
+
+  <DownloadBar />
 </Base>
 
 <script>

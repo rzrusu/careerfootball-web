@@ -1,0 +1,21 @@
+---
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+
+interface Props {
+  src: ImageMetadata;
+  alt: string;
+  dark?: boolean;
+  class?: string;
+}
+
+const { src, alt, dark = false, class: className } = Astro.props;
+---
+
+<!-- A page of the in-game news reader; the strip behind the camera takes the colour of its address bar -->
+<div class:list={['phone', className]}>
+  <div class="screen pt-[13%]" style={`background:${dark ? '#0e1117' : '#f7f7f8'}`}>
+    <Image {src} {alt} widths={[240, 390, 520, 780]} sizes="(min-width: 1024px) 260px, 180px" class="!rounded-none" />
+    <span class="island" aria-hidden="true"></span>
+  </div>
+</div>

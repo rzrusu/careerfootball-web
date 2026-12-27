@@ -1,17 +1,21 @@
 ---
-import { APP_STORE_URL, PLAY_STORE_URL } from '../consts';
+import { APP_STORE_URL, playStoreUrl } from '../consts';
 
 interface Props {
+  /** Where on the site the badges are; Play Console shows installs by it. */
+  place: string;
+  /** On a phone, show only the badge of its own store. */
+  ownStoreOnly?: boolean;
   size?: 'lg' | 'sm';
   class?: string;
 }
 
-const { size = 'lg', class: className } = Astro.props;
+const { place, ownStoreOnly = false, size = 'lg', class: className } = Astro.props;
 const lg = size === 'lg';
 
 const stores = [
   { href: APP_STORE_URL, top: 'Download on the', name: 'App Store', icon: 'apple', label: 'Download Pro Footballer Life on the App Store' },
-  { href: PLAY_STORE_URL, top: 'Get it on', name: 'Google Play', icon: 'play', label: 'Get Pro Footballer Life on Google Play' },
+  { href: playStoreUrl(place), top: 'Get it on', name: 'Google Play', icon: 'play', label: 'Get Pro Footballer Life on Google Play' },
 ];
 ---
 
@@ -22,6 +26,7 @@ const stores = [
       target="_blank"
       rel="noopener"
       aria-label={store.label}
+      data-store={ownStoreOnly ? store.icon : undefined}
       class:list={['btn btn-dark gap-3 text-left border border-white/20', lg ? 'pl-4 pr-5 py-2.5 lg:pl-5 lg:pr-7 lg:py-3.5' : 'pl-4 pr-5 py-2.5']}
     >
       {store.icon === 'apple' ? (

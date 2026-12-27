@@ -1,0 +1,40 @@
+---
+import { Image } from 'astro:assets';
+import icon from '../assets/press/icon.png';
+import { APP_STORE_URL, playStoreUrl } from '../consts';
+
+const stores = [
+  { store: 'apple', href: APP_STORE_URL, name: 'the App Store' },
+  { store: 'play', href: playStoreUrl('bar'), name: 'Google Play' },
+];
+---
+
+<!-- Phones only: a download button that stays in reach once the top of the page is gone, and leaves when the page shows its own -->
+<div id="download-bar" class="fixed inset-x-0 bottom-0 z-30 hidden [[data-phone]_&]:block translate-y-full transition-transform duration-200 bg-white px-4 pt-2.5 pb-[max(0.75rem,env(safe-area-inset-bottom))] shadow-[0_-6px_24px_rgba(0,5,26,.18)]" inert>
+  <div class="max-w-[600px] mx-auto flex items-center gap-3">
+    <Image src={icon} alt="" width={96} class="w-12 h-12 rounded-xl" />
+    {stores.map(({ store, href, name }) => (
+      <div data-store={store} class="contents">
+        <p class="flex-1 min-w-0 leading-tight">
+          <span class="block text-[15px] font-black" translate="no">Pro Footballer Life</span>
+          <span class="block text-[13px] font-medium text-[#55595e]">Free on {name}</span>
+        </p>
+        <a {href} target="_blank" rel="noopener" class="btn btn-primary shrink-0 px-5 py-3 text-[15px]">Download</a>
+      </div>
+    ))}
+  </div>
+</div>
+
+<script>
+  const bar = document.getElementById('download-bar')!;
+  const covered = new Set<Element>();
+  const places = document.querySelectorAll('[data-has-download], footer');
+
+  const watch = new IntersectionObserver((entries) => {
+    for (const { target, isIntersecting } of entries) covered[isIntersecting ? 'add' : 'delete'](target);
+    const show = covered.size === 0;
+    bar.classList.toggle('translate-y-full', !show);
+    bar.inert = !show;
+  });
+  places.forEach((place) => watch.observe(place));
+</script>

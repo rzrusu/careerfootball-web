@@ -1,0 +1,62 @@
+---
+import type { ImageMetadata } from 'astro';
+import { getImage } from 'astro:assets';
+
+interface Props {
+  src: string;
+  /** The clip's first frame: shown until it plays, and to anyone who asked for less motion */
+  poster: ImageMetadata;
+  alt: string;
+  class?: string;
+  style?: string;
+}
+
+const { src, poster, alt, class: className, style } = Astro.props;
+const still = await getImage({ src: poster, width: 540, format: 'webp' });
+---
+
+<!-- A phone playing a silent loop of the game. It loads and plays only while on screen; a tap pauses it. -->
+<div class:list={['phone', className]} {style} data-clip>
+  <div class="screen">
+    <video {src} poster={still.src} width="540" height="1170" muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true"></video>
+    <span class="island" aria-hidden="true"></span>
+    <button type="button" class="group absolute inset-0 grid place-items-center focus-visible:outline focus-visible:outline-4 focus-visible:-outline-offset-4 focus-visible:outline-[#ffd23f]" aria-label={alt} aria-pressed="true">
+      <span class="grid place-items-center w-14 h-14 rounded-full bg-black/60 text-white opacity-0 transition-opacity group-aria-[pressed=false]:opacity-100" aria-hidden="true">
+        <svg class="w-7 h-7 ml-1" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.9l12-7.5a1 1 0 0 0 0-1.8l-12-7.5A1 1 0 0 0 7 4.5Z" /></svg>
+      </span>
+    </button>
+  </div>
+</div>
+
+<script>
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  document.querySelectorAll<HTMLElement>('[data-clip]').forEach((phone) => {
+    const video = phone.querySelector('video')!;
+    const button = phone.querySelector('button')!;
+    let stopped = calm;
+
+    // The play mark shows only while the clip stands still by choice
+    const mark = () => button.setAttribute('aria-pressed', String(!stopped));
+    mark();
+    button.addEventListener('click', () => {
+      stopped = !video.paused;
+      mark();
+      if (stopped) video.pause();
+      else video.play().catch(() => {});
+    });
+
+    new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) video.pause();
+        // A phone saving power refuses to autoplay: show the play mark instead
+        else if (!stopped) video.play().catch((error) => {
+          if (error.name !== 'NotAllowedError') return;
+          stopped = true;
+          mark();
+        });
+      },
+      { threshold: 0.25 },
+    ).observe(phone);
+  });
+</script>
